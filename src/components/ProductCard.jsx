@@ -45,8 +45,8 @@ export default function ProductCard({ product, onSelect, index = 0 }) {
       </div>
 
       {/* Bottom: Compact Title & Action Bar */}
-      <div className="p-3.5 sm:p-4 flex-grow flex items-center justify-between gap-3">
-        <h3 className="font-bold text-[#0F172A] text-[15px] sm:text-base leading-snug tracking-tight group-hover:text-[#21409A] transition-colors line-clamp-2">
+      <div className="p-4 sm:p-5 flex-grow flex items-center justify-between gap-4">
+        <h3 className="font-bold text-[#0F172A] text-[15.5px] sm:text-[16.5px] leading-[1.45] tracking-[0.015em] [word-spacing:0.08em] group-hover:text-[#21409A] transition-colors line-clamp-2">
           {product.name}
         </h3>
 

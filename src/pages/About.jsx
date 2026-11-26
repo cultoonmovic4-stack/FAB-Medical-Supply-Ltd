@@ -13,79 +13,116 @@ import serviceRepairTechImg from '../assets/about/about-service-repair.webp';
 export default function About() {
   return (
     <div>
-      {/* Section 1: Hero Section — Swiss Gallery Minimalist */}
+      {/* Section 1: Hero Section — Architectural Showcase matching Home & Product Detail */}
       <section
-        className="bg-white border-b border-slate-200 py-16 sm:py-20 lg:py-24"
+        className="bg-white border-b border-slate-200 py-14 sm:py-20 lg:py-24"
         aria-labelledby="about-hero-heading"
       >
-        <Container>
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <div className="w-full max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-14">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 xl:gap-20 items-center">
             
-            {/* Left Column (6 Cols): Restrained, commanding prose */}
-            <div className="lg:col-span-6 space-y-6 text-center lg:text-left">
-              <div className="text-[11px] font-mono font-bold tracking-[0.25em] text-brand-red uppercase">
-                FAB MEDICAL SUPPLIES &bull; UGANDA
+            {/* Left Column (6 Cols): Typography & Solid Flat Action Buttons */}
+            <div className="lg:col-span-6 space-y-7">
+              <div className="flex items-center space-x-3">
+                <span className="w-8 h-[2.5px] bg-[#ED1C24]" aria-hidden="true" />
+                <span className="text-xs font-mono font-bold tracking-[0.22em] uppercase text-[#21409A]">
+                  FAB MEDICAL SUPPLIES &bull; UGANDA
+                </span>
               </div>
 
               <h1
                 id="about-hero-heading"
-                className="text-4xl sm:text-5xl lg:text-[54px] font-black tracking-tight text-[#0F172A] leading-[1.04]"
+                className="text-4xl sm:text-5xl lg:text-[54px] font-bold text-[#111827] tracking-[0.01em] leading-[1.2] [word-spacing:0.06em]"
               >
-                Equipping healthcare with{' '}
-                <span className="text-brand-blue">clinical certainty.</span>
+                Equipping healthcare with <br className="hidden sm:inline" />
+                <span className="text-[#21409A]">clinical certainty.</span>
               </h1>
 
-              <p className="text-base text-slate-600 leading-relaxed max-w-xl mx-auto lg:mx-0">
+              <p className="text-base sm:text-lg text-slate-600 leading-[1.85] tracking-[0.01em] [word-spacing:0.05em] max-w-xl">
                 We support hospitals, diagnostic laboratories, and medical practices across Uganda with vetted clinical technology—bridging global standards with frontline healthcare delivery.
               </p>
 
-              <div className="pt-2 flex items-center justify-center lg:justify-start space-x-4">
+              {/* Flat Rectangular Action Buttons Matching Home & Product Details */}
+              <div className="pt-2 flex flex-wrap items-center gap-4">
                 <a
                   href="#the-company-heading"
-                  className="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-wider bg-[#0F172A] text-white hover:bg-brand-blue px-5 py-3 rounded transition-colors"
+                  className="px-7 py-3.5 bg-[#21409A] hover:bg-[#1B3580] text-white text-sm font-semibold tracking-wide transition-colors inline-flex items-center space-x-2"
                 >
                   <span>Read Our Story</span>
                   <span aria-hidden="true">&darr;</span>
                 </a>
+                <Link
+                  to="/contact"
+                  className="px-7 py-3.5 bg-[#ED1C24] hover:bg-[#C8141B] text-white text-sm font-semibold tracking-wide transition-colors"
+                >
+                  Request Quotation
+                </Link>
               </div>
             </div>
 
-            {/* Right Column (6 Cols): Gallery Frame with Crosshair Corners */}
+            {/* Right Column (6 Cols): Static Architectural Showcase Card (No Carousel) */}
             <div className="lg:col-span-6">
-              <div className="relative p-2 bg-slate-50 border border-slate-200/90 rounded-2xl">
-                {/* Swiss crosshair markers on corners */}
-                <span className="absolute -top-1.5 -left-1.5 text-xs text-slate-400 font-mono font-light select-none" aria-hidden="true">+</span>
-                <span className="absolute -top-1.5 -right-1.5 text-xs text-slate-400 font-mono font-light select-none" aria-hidden="true">+</span>
-                <span className="absolute -bottom-1.5 -left-1.5 text-xs text-slate-400 font-mono font-light select-none" aria-hidden="true">+</span>
-                <span className="absolute -bottom-1.5 -right-1.5 text-xs text-slate-400 font-mono font-light select-none" aria-hidden="true">+</span>
-
-                <div className="overflow-hidden rounded-xl bg-slate-200 aspect-[16/11]">
+              <article className="group bg-white border border-slate-200 hover:border-[#21409A] transition-all duration-200 rounded-xs overflow-hidden shadow-xs hover:shadow-md flex flex-col">
+                {/* 16:10 Clinical Stage */}
+                <div className="w-full aspect-[16/10] bg-white relative overflow-hidden border-b border-slate-100 select-none flex items-center justify-center">
                   <img
                     src={companyOperatingRoomImg}
-                    alt="Operating theatre clinical infrastructure"
-                    className="w-full h-full object-cover object-center block"
+                    alt="Operating theatre clinical infrastructure in Uganda"
                     width="720"
-                    height="495"
+                    height="450"
                     fetchpriority="high"
-                    loading="eager"
                     decoding="async"
+                    className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
                   />
+
+                  {/* Floating Department Pill matching Home & Product Cards */}
+                  <div className="absolute top-3.5 left-3.5 max-w-[85%] bg-white/95 backdrop-blur-xs border border-slate-200 px-3 py-1.5 text-[10.5px] font-mono font-bold uppercase tracking-wider text-[#21409A] flex items-center space-x-2 rounded-xs shadow-xs z-10">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#ED1C24] flex-shrink-0" aria-hidden="true" />
+                    <span className="truncate">Surgical Infrastructure &bull; Operating Theatres</span>
+                  </div>
                 </div>
-              </div>
+
+                {/* Bottom Context Bar */}
+                <div className="p-5 sm:p-6 flex items-center justify-between gap-5 bg-white">
+                  <div>
+                    <div className="text-xs font-mono font-semibold uppercase tracking-wider text-slate-500 mb-1">
+                      Frontline Healthcare Infrastructure
+                    </div>
+                    <div className="font-bold text-[#0F172A] text-lg sm:text-xl leading-[1.3] tracking-[0.01em]">
+                      Clinical Operating Theatres &bull; Uganda
+                    </div>
+                  </div>
+
+                  <div className="flex items-center gap-2.5 flex-shrink-0">
+                    <Link
+                      to="/products"
+                      className="inline-flex items-center space-x-1.5 px-4 py-2.5 bg-[#21409A] hover:bg-[#1B3580] text-white text-xs font-mono font-bold uppercase tracking-wider transition-colors shadow-xs rounded-xs"
+                    >
+                      <span>EXPLORE</span>
+                      <span
+                        className="text-white font-bold transition-transform duration-200 group-hover:translate-x-0.5"
+                        aria-hidden="true"
+                      >
+                        &rarr;
+                      </span>
+                    </Link>
+                  </div>
+                </div>
+              </article>
             </div>
 
           </div>
 
           {/* Micro Monospace Architectural Ledger */}
-          <div className="mt-16 pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between text-xs font-mono text-slate-500 gap-3">
+          <div className="mt-14 sm:mt-16 pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between text-xs font-mono text-slate-500 gap-3">
             <div className="flex items-center space-x-2">
-              <span className="w-1.5 h-1.5 rounded-full bg-brand-red" />
-              <span className="font-bold text-[#0F172A]">FAB MEDICAL SUPPLIES LIMITED</span>
+              <span className="w-1.5 h-1.5 rounded-full bg-[#ED1C24]" />
+              <span className="font-bold text-[#111827]">FAB MEDICAL SUPPLIES LIMITED</span>
             </div>
             <div>IMPORTATION &bull; WAREHOUSE DISTRIBUTION &bull; NATIONWIDE LOGISTICS</div>
             <div className="text-slate-400">KAMPALA, UGANDA</div>
           </div>
-        </Container>
+        </div>
       </section>
 
       {/* Section 2: CORPORATE PROFILE — Scene 2B-1: The Seamless Feathered Clinical Horizon */}

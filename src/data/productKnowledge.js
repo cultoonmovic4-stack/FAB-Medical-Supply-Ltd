@@ -20,10 +20,10 @@ const equipmentKnowledge = {
     overview: 'The Computed Tomography (CT) Scanner is an advanced diagnostic imaging system designed to provide high-resolution, volumetric anatomical imaging. It enables rapid acquisition of cross-sectional slices across all bodily regions with exceptional contrast resolution and spatial clarity.',
     howItWorks: 'The system utilizes a high-frequency X-ray tube mounted on a balanced rotating gantry opposite a curved solid-state detector array. As the gantry rotates rapidly around the patient, fan-beam X-ray pulses attenuate through bodily tissue. Sophisticated computational algorithms reconstruct the resulting attenuation profiles into 2D axial tomograms and 3D volumetric clinical reconstructions.',
     whatItIsUsedFor: [
-      'Rapid head and neurovascular trauma evaluation including acute intracranial hemorrhage',
-      'Whole-body contrast-enhanced oncology staging and anatomical lesion monitoring',
-      'Thoracic high-resolution evaluation for pulmonary embolism and interstitial lung disease',
-      'Complex musculoskeletal and polytrauma skeletal fracture assessment',
+      'Neurovascular & Head Trauma: Rapid evaluation of acute skull fractures and intracranial hemorrhage.',
+      'Oncology Staging & Monitoring: Whole-body contrast-enhanced tumor staging and anatomical lesion tracking.',
+      'Thoracic & Pulmonary Imaging: High-resolution evaluation for pulmonary embolism and interstitial lung disease.',
+      'Musculoskeletal & Polytrauma: Detailed 3D assessment of complex orthopedic and spinal fractures.',
     ],
     features: [
       {
@@ -66,10 +66,10 @@ const equipmentKnowledge = {
     overview: 'The Ultrasound Scanner is a mobile clinical diagnostic console designed for high-resolution non-invasive imaging across outpatient clinics, imaging suites, and point-of-care departments. It delivers real-time anatomical visualization with intuitive workflow controls.',
     howItWorks: 'Piezoelectric crystals within connected multi-frequency probes emit high-frequency acoustic waves into human tissue. Acoustic impedance differentials between anatomical structures reflect acoustic echoes back to the transducer, which the digital signal processor converts into real-time grayscale B-mode images.',
     whatItIsUsedFor: [
-      'Comprehensive obstetric gestational age calculation and fetal anatomy scans',
-      'Abdominal diagnostic surveys of liver, gallbladder, kidneys, and spleen',
-      'Pelvic gynecological diagnostic assessments and bladder volume monitoring',
-      'Musculoskeletal soft tissue and superficial organ examinations',
+      'Obstetrics & Prenatal Care: Comprehensive gestational age calculation and fetal anatomy scans.',
+      'Abdominal Organ Surveys: Diagnostic imaging of the liver, gallbladder, kidneys, pancreas, and spleen.',
+      'Gynecological & Pelvic Exams: Detailed pelvic assessments and non-invasive bladder volume monitoring.',
+      'Soft Tissue & Small Parts: High-frequency examination of thyroid, breast, and musculoskeletal structures.',
     ],
     features: [
       {
@@ -112,10 +112,10 @@ const equipmentKnowledge = {
     overview: 'The Color Doppler Ultrasound Scanner is a specialized clinical imaging console that superimposes real-time hemodynamic flow vectors onto standard grayscale anatomical tissue structures, enabling accurate non-invasive vascular and cardiac diagnostics.',
     howItWorks: 'Utilizes the acoustic Doppler shift principle: when ultrasonic sound waves strike moving erythrocytes (red blood cells), the reflected frequency shifts proportionally to flow velocity and direction. Autocorrelation processors calculate these frequency differentials and color-code flow vectors in real time.',
     whatItIsUsedFor: [
-      'Peripheral arterial and deep vein thrombosis (DVT) diagnostic assessment',
-      'Carotid artery stenosis and cerebral vascular flow velocity measurements',
-      'Transthoracic echocardiography for cardiac valve function and ejection fraction',
-      'Maternal-fetal umbilical and middle cerebral artery resistance indices',
+      'Peripheral Vascular Assessment: Non-invasive diagnosis of peripheral arterial disease and deep vein thrombosis (DVT).',
+      'Carotid & Cerebral Flow: Measurement of carotid artery stenosis and cerebrovascular blood flow velocity.',
+      'Transthoracic Echocardiography: Real-time evaluation of cardiac valve function and ventricular ejection fraction.',
+      'High-Risk Obstetric Doppler: Monitoring maternal-fetal umbilical and middle cerebral artery resistance indices.',
     ],
     features: [
       {
@@ -157,10 +157,10 @@ const equipmentKnowledge = {
     overview: 'The ICU Patient Monitor is an essential clinical surveillance instrument designed for the continuous, uninterrupted monitoring of critically ill patients. It provides clear, configurable waveform tracings and numerical vital sign data with programmable audible and visual clinical alarm boundaries.',
     howItWorks: 'Detects biological physiological signals through specialized transcutaneous sensors, including silver/silver-chloride ECG leads, optical pulse oximeter finger probes, pneumatic oscillometric blood pressure cuffs, and thermistor temperature probes. Embedded microcontrollers filter bio-noise and compute live cardiac rates, perfusion indexes, and oxygenation levels.',
     whatItIsUsedFor: [
-      'Continuous 3-lead or 5-lead electrocardiography (ECG) rhythm surveillance',
-      'Non-invasive blood pressure (NIBP) automated cyclic interval measurement',
-      'Continuous arterial blood oxygen saturation (SpO2) and plethysmogram monitoring',
-      'Core body temperature, respiratory rate, and optional invasive pressure monitoring',
+      'Continuous ECG Surveillance: Real-time 3-lead or 5-lead electrocardiography and arrhythmia detection.',
+      'Automated Blood Pressure (NIBP): Programmable cyclic non-invasive systolic, diastolic, and mean arterial readings.',
+      'Arterial Oxygenation (SpO2): Continuous pulse oximetry and peripheral perfusion plethysmogram tracking.',
+      'Multi-Channel Vital Telemetry: Simultaneous core body temperature, respiration rate, and critical care alarm monitoring.',
     ],
     features: [
       {
@@ -203,10 +203,10 @@ const equipmentKnowledge = {
     overview: 'The Medical Oxygen Concentrator is a continuous respiratory therapy unit that extracts medical-grade oxygen directly from ambient room air, providing a safe, reliable, and cost-effective alternative to pressurized oxygen cylinders for clinical care facilities.',
     howItWorks: 'Operates on Pressure Swing Adsorption (PSA) technology. Ambient air is drawn through high-efficiency particulate air filters, compressed, and directed into dual zeolite molecular sieve beds. Under pressure, zeolite minerals selectively adsorb atmospheric nitrogen molecules, allowing high-purity medical oxygen (93% ± 3%) to flow through to the delivery regulator.',
     whatItIsUsedFor: [
-      'Supplemental oxygenation for patients suffering from acute hypoxia or respiratory distress',
-      'Supportive oxygen therapy in chronic obstructive pulmonary disease (COPD) management',
-      'Pediatric and neonatal pneumonia stabilization in regional hospital wards',
-      'Emergency supplementary oxygen supply during centralized gas distribution outages',
+      'Acute Hypoxia & Respiratory Distress: Continuous supplemental oxygen delivery for hypoxic inpatient and emergency cases.',
+      'Chronic Pulmonary Support: Long-term oxygen therapy in chronic obstructive pulmonary disease (COPD) management.',
+      'Pediatric & Neonatal Wards: Controlled low-flow oxygenation for pediatric pneumonia and neonatal stabilization.',
+      'Backup Ward Oxygen Supply: Independent bedside oxygen generation during cylinder or pipeline shortages.',
     ],
     features: [
       {
@@ -249,10 +249,10 @@ const equipmentKnowledge = {
     overview: 'The Benchtop Autoclave is a compact, high-precision Class B steam sterilizer engineered for the complete microbial eradication of surgical instruments, hollow lumens, dental handpieces, and heat-resistant medical apparatus.',
     howItWorks: 'Employs a fractionated pre-vacuum air removal pump to evacuate ambient air from the sealed pressure chamber, ensuring complete penetration of saturated steam into porous and hollow instrument loads. The chamber maintains pressurized saturated steam at 134°C or 121°C for a validated duration, followed by post-vacuum drying.',
     whatItIsUsedFor: [
-      'Sterilization of wrapped and unwrapped surgical metal instrument trays',
-      'Dental handpieces, burrs, orthodontic pliers, and surgical extraction kits',
-      'Laboratory microbiological glassware, pipettes, and heat-stable media preparation',
-      'Hospital dressing packs, swabs, and minor surgical procedure sets',
+      'Surgical Instrument Trays: High-pressure steam sterilization of wrapped and unwrapped metal surgical instruments.',
+      'Dental & Minor Theatre Kits: Rapid turnaround sterilization for dental handpieces, extraction sets, and probes.',
+      'Laboratory Glassware & Media: Microbiological decontamination of culture flasks, pipettes, and heat-stable labware.',
+      'Sterile Dressings & Packs: Preparation of hospital gauze packs, surgical drapes, and maternity procedure kits.',
     ],
     features: [
       {
@@ -295,10 +295,10 @@ const equipmentKnowledge = {
     overview: 'The Blood Pressure Monitor is a clinical diagnostic instrument engineered for precise, rapid, and repeatable non-invasive measurement of systolic and diastolic blood pressure across adult and pediatric patients.',
     howItWorks: 'Utilizes precision inflatable cuffs coupled with a sensitive aneroid gauge mechanism or high-accuracy digital oscillometric pressure transducer to detect arterial pulse wave dynamics and acoustic Korotkoff sounds, yielding validated systolic and diastolic pressure readings.',
     whatItIsUsedFor: [
-      'Routine outpatient clinical consultations and vital sign screenings',
-      'Hypertension screening, clinical diagnosis, and therapeutic management',
-      'Emergency department triage and patient hemodynamic monitoring',
-      'Pre-operative evaluation and bedside post-procedural monitoring',
+      'Outpatient Consultations: Routine arterial blood pressure checks and vital sign screenings.',
+      'Hypertension Management: Clinical diagnosis, therapeutic monitoring, and patient follow-up.',
+      'Emergency Department Triage: Rapid hemodynamic assessment during acute patient admission.',
+      'Pre- & Post-Operative Care: Bedside blood pressure monitoring before and after clinical procedures.',
     ],
     features: [
       {
@@ -340,10 +340,10 @@ const equipmentKnowledge = {
     overview: 'The Sphygmomanometer is a standard clinical manual blood pressure instrument designed for reliable auscultatory systolic and diastolic pressure assessment in hospital and clinical settings.',
     howItWorks: 'A calibrated inflation cuff compresses the brachial artery while the clinician listens for Korotkoff sounds through a stethoscope, reading exact pressure thresholds from a precision aneroid manometer gauge.',
     whatItIsUsedFor: [
-      'Gold-standard manual arterial blood pressure verification',
-      'General practice patient physical examination and health screenings',
-      'Emergency medical triage and hemodynamic assessment',
-      'Cardiovascular risk factor evaluation and treatment follow-up',
+      'Manual Auscultatory Verification: Gold-standard manual systolic and diastolic blood pressure measurement.',
+      'General Practice Examinations: Physical health screenings across outpatient consultation rooms.',
+      'Emergency Triage Assessment: Rapid bedside hemodynamic evaluation without electrical power.',
+      'Cardiovascular Follow-Up: Ongoing monitoring of hypertensive and cardiac patients.',
     ],
     features: [
       {
@@ -392,10 +392,10 @@ function getGenericKnowledge(product) {
       overview: `The ${name} is a high-precision medical laboratory instrument engineered for routine and specialized diagnostic clinical workflows in pathology and testing laboratories across healthcare facilities.`,
       howItWorks: `Engineered using laboratory-grade optical, thermal, or mechanical drive systems to deliver consistent, reproducible diagnostic testing and analytical sample processing in accordance with national clinical laboratory standards.`,
       whatItIsUsedFor: [
-        'Routine diagnostic specimen evaluation and pathology sample processing',
-        'Standardized clinical testing in hospital laboratories and referral centers',
-        'Quality-controlled separation, magnification, or containment of diagnostic specimens',
-        'Support of infection screening and chronic disease monitoring protocols',
+        'Diagnostic Specimen Analysis: Routine evaluation and pathology sample processing in hospital laboratories.',
+        'Clinical Referral Testing: Standardized microbiological, hematological, and biochemical assays.',
+        'Sample Preparation & Control: Precision separation, magnification, or sterile containment of specimens.',
+        'Disease Screening Protocols: Laboratory support for infection control and chronic condition monitoring.',
       ],
       features: [
         {
@@ -437,10 +437,10 @@ function getGenericKnowledge(product) {
       overview: `The ${name} is an essential operating theatre system engineered to support surgical teams during sterile intraoperative procedures, prioritizing patient safety, ergonomics, and sterile boundary compliance.`,
       howItWorks: `Operates utilizing precision electro-mechanical or surgical-grade mechanical engineering designed for sterile theatre durability, intuitive intraoperative adjustment, and compatibility with hospital theatre hygiene standards.`,
       whatItIsUsedFor: [
-        'Intraoperative patient positioning and sterile surgical field maintenance',
-        'Surgical support across elective, specialized, and emergency trauma procedures',
-        'Hospital theatre integration compliant with national surgical safety protocols',
-        'Reliable operational performance throughout high-volume surgical operating schedules',
+        'Intraoperative Surgical Support: Maintaining patient stability and sterile field precision during surgery.',
+        'Elective & Emergency Procedures: Supporting general, orthopedic, obstetric, and trauma operations.',
+        'Operating Suite Integration: Seamless deployment within modern hospital surgical theatres.',
+        'High-Volume Theatre Schedules: Dependable daily operation across demanding clinical caseloads.',
       ],
       features: [
         {
@@ -482,10 +482,10 @@ function getGenericKnowledge(product) {
       overview: product.summary || `The ${name} is a precision diagnostic and clinical examination instrument supplied by FAB Medical Supplies Ltd. for general practitioners, outpatient consultation suites, and community health centers.`,
       howItWorks: `Engineered for clinical reliability, allowing healthcare professionals to conduct non-invasive patient assessment, diagnostic screening, or routine physical examination with high repeatability.`,
       whatItIsUsedFor: [
-        'Routine outpatient clinical consultations and vital sign screenings',
-        'Physical diagnosis, patient screening, and health assessment',
-        'Outpatient procedural support and triage evaluation',
-        'Primary healthcare delivery across public and private clinics',
+        'Outpatient Consultations: Routine clinical examination and baseline vital sign screenings.',
+        'Physical Diagnosis & Triage: Accurate patient evaluation during primary care visits.',
+        'Minor Procedural Support: Assisting clinicians during outpatient treatments and assessments.',
+        'Primary Healthcare Delivery: Everyday diagnostic utility across public and private clinics.',
       ],
       features: [
         {
@@ -527,10 +527,10 @@ function getGenericKnowledge(product) {
       overview: `The ${name} is durable medical ward and hospital furniture manufactured to withstand heavy clinical duty cycles while ensuring optimal patient comfort and caregiver ergonomics.`,
       howItWorks: `Constructed from heavy-gauge tubular steel and medical-grade upholstery engineered to provide stable mechanical support, adjustable patient articulation, and complete resistance to medical hospital disinfectants.`,
       whatItIsUsedFor: [
-        'Inpatient ward accommodation, safe recovery, and patient transfer',
-        'Patient positioning and comfort during clinical procedures',
-        'Ergonomic clinical support for healthcare workers during patient care',
-        'Hygienic, easy-to-sanitize patient support within public and private health facilities',
+        'Inpatient Ward Care: Comfortable patient accommodation, recovery, and safe bedside transfer.',
+        'Clinical Positioning: Smooth adjustment to support medical procedures, feeding, and respiration.',
+        'Caregiver Ergonomics: Assisting nursing staff during daily bedside care and ward mobility.',
+        'Infection-Controlled Facilities: Easy-to-sanitize surfaces suited for hospital wards and clinics.',
       ],
       features: [
         {
@@ -572,10 +572,10 @@ function getGenericKnowledge(product) {
     overview: product.summary || `The ${name} is a verified clinical healthcare equipment system procured and supplied by FAB Medical Supplies Ltd. for hospitals, clinics, and medical facilities across Uganda.`,
     howItWorks: `Operates in accordance with standardized international clinical specifications to deliver safe, reliable diagnostic or supportive healthcare utility in modern healthcare delivery contexts.`,
     whatItIsUsedFor: [
-      `Clinical healthcare delivery within ${product.categoryName}`,
-      'Routine diagnostic support or patient care in accredited medical institutions',
-      'Integration into hospital infrastructure and specialty clinical workflows',
-      'Safe, compliant clinical performance verified against importation standards',
+      `Departmental Clinical Care: Primary healthcare deployment within ${product.categoryName}.`,
+      'Hospital & Clinic Operations: Routine diagnostic support and direct patient care workflows.',
+      'Facility Infrastructure: Reliable integration into specialized medical and clinical suites.',
+      'Daily Healthcare Delivery: Dependable operation across hospitals, health centres, and clinics.',
     ],
     features: [
       {

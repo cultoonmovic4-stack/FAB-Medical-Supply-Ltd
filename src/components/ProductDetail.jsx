@@ -1,329 +1,362 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import Container from './Container';
 import ProductCard from './ProductCard';
 import { products } from '../data/products';
 import { getProductDetails } from '../data/productKnowledge';
 
-/**
- * ProductDetail Component — Streamlined Swiss Architectural Medical Equipment Dossier
- * 
- * Refined Editorial Architecture:
- * - Part 01: Frameless equipment photography on pure white + unified technical specifications & quotation actions
- * - Part 02: Clinical & Engineering Dossier ("How the Equipment Works" + "Clinical Indications")
- * - Part 03: Related Clinical Inventory (3 synchronized hairline cards)
- * - Zero duplicated overview text, zero redundant card strips, zero rigid box traps
- */
+/* Wide Full-Screen Container for Product Details */
+function WideContainer({ children, className = '' }) {
+  return (
+    <div className={`w-full max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-14 ${className}`}>
+      {children}
+    </div>
+  );
+}
+
+/* Build 6-8 clean "Title: Description" highlight bullets for any product */
+function getHighlightsList(product, details) {
+  if (details.highlights) return details.highlights;
+
+  const list = [];
+  if (details.features && details.features.length > 0) {
+    details.features.forEach((f) => {
+      list.push({ title: f.title, description: f.description });
+    });
+  }
+  if (details.specifications && details.specifications.length > 0) {
+    details.specifications
+      .filter((s) => !/supply\s*&\s*verification|supply\s*partner/i.test(s.label))
+      .forEach((s) => {
+        list.push({ title: s.label, description: s.value });
+      });
+  }
+  if (details.application) {
+    list.push({ title: 'Primary Clinical Application', description: details.application });
+  }
+  if (details.clinicalUse) {
+    list.push({ title: 'Departmental Scope', description: details.clinicalUse });
+  }
+  return list.slice(0, 8);
+}
+
+/* Build 3-step progression for How It Works */
+function getHowSteps(details) {
+  if (details.howSteps) return details.howSteps;
+  const sentences = (details.howItWorks || '')
+    .split(/(?<=\.)\s+/)
+    .map((s) => s.trim())
+    .filter(Boolean);
+
+  return [
+    {
+      num: '01',
+      title: 'System Activation',
+      desc: sentences[0] || 'Initializes calibrated clinical operation.',
+    },
+    {
+      num: '02',
+      title: 'Controlled Processing',
+      desc: sentences[1] || 'Maintains precision output and operational stability.',
+    },
+    {
+      num: '03',
+      title: 'Clinical Delivery',
+      desc: sentences[2] || details.application || 'Delivers reliable results for frontline patient care.',
+    },
+  ];
+}
+
+/* Parse "Title: Description" or derive structured title + description for What It Is Used For */
+function parseUseCases(whatItIsUsedFor = []) {
+  return whatItIsUsedFor.map((item, idx) => {
+    const colonIdx = item.indexOf(':');
+    if (colonIdx > 0 && colonIdx < 45) {
+      return {
+        num: `0${idx + 1}`,
+        title: item.slice(0, colonIdx).trim(),
+        desc: item.slice(colonIdx + 1).trim(),
+      };
+    }
+    const words = item.split(' ');
+    return {
+      num: `0${idx + 1}`,
+      title: words.slice(0, 3).join(' '),
+      desc: item,
+    };
+  });
+}
+
+function ProductHighlightsList({ highlights }) {
+  const [expanded, setExpanded] = useState(true);
+  const visibleItems = expanded ? highlights : highlights.slice(0, 4);
+
+  return (
+    <div>
+      <h2 className="text-xl sm:text-2xl font-bold text-[#111827] tracking-normal mb-5">
+        Product Highlights
+      </h2>
+
+      <ul className="list-disc pl-5 space-y-4 text-[15.5px] sm:text-base text-[#1F2937] leading-[1.8] tracking-[0.01em] [word-spacing:0.04em]">
+        {visibleItems.map((item, idx) => (
+          <li key={idx} className="pl-1.5">
+            <span>{item.title}: </span>
+            <span>{item.description}</span>
+          </li>
+        ))}
+      </ul>
+
+      {highlights.length > 4 && (
+        <button
+          type="button"
+          onClick={() => setExpanded((prev) => !prev)}
+          className="mt-5 inline-flex items-center space-x-2 text-[15px] text-[#111827] hover:text-[#21409A] transition-colors cursor-pointer"
+        >
+          <span>{expanded ? 'View Less' : 'View More'}</span>
+          <svg
+            className={`w-4 h-4 transition-transform duration-200 ${expanded ? '' : 'rotate-180'}`}
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            strokeWidth={2}
+          >
+            <path strokeLinecap="round" strokeLinejoin="round" d="M5 15l7-7 7 7" />
+          </svg>
+        </button>
+      )}
+    </div>
+  );
+}
+
 export default function ProductDetail({ product, onBack, onSelectProduct }) {
   const topHeadingRef = useRef(null);
 
-  // Scroll to top, update document title, and focus heading on product change
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
     if (topHeadingRef.current) {
       topHeadingRef.current.focus();
     }
     const prevTitle = document.title;
-    document.title = `${product.name} — Technical Equipment Sheet | FAB Medical Supplies Ltd.`;
+    document.title = `${product.name} | FAB Medical Supplies Ltd.`;
     return () => {
       document.title = prevTitle;
     };
   }, [product]);
 
-  // Load clinical knowledge for this equipment
-  const details = getProductDetails(product);
+  const details = product.customDetails || getProductDetails(product);
+  const cleanCategory = product.categoryName?.split('(')[0]?.trim() || product.categoryName;
+  const highlights = getHighlightsList(product, details);
+  const steps = getHowSteps(details);
+  const uses = parseUseCases(details.whatItIsUsedFor);
 
-  // Find 2-3 related products from the same category
   const relatedProducts = products
     .filter((p) => p.categoryId === product.categoryId && p.id !== product.id && Boolean(p.image))
     .slice(0, 3);
 
-  const refCode = `FAB-${product.id.toUpperCase()}`;
-  const cleanCategory = product.categoryName?.split('(')[0]?.trim() || product.categoryName;
+  const fallbackRelated =
+    relatedProducts.length > 0
+      ? relatedProducts
+      : products.filter((p) => p.id !== product.id && Boolean(p.image)).slice(0, 3);
 
-  // WhatsApp quotation inquiry URL pre-filled with product name and reference code
   const whatsappInquiryUrl = `https://wa.me/256704757991?text=${encodeURIComponent(
-    `Hello FAB Medical Supplies Ltd., I am reaching out regarding formal procurement and specifications for the ${product.name} (Ref: ${refCode}).`
+    `Hello FAB Medical Supplies Ltd., I would like to inquire about the ${product.name}.`
   )}`;
 
   return (
-    <div className="bg-[#FAFCFE] min-h-screen text-[#0F172A] antialiased">
-      {/* ========================================================
-          TOP BREADCRUMB STRIP (ARCHITECTURAL LEDGER BAR)
-          ======================================================== */}
-      <div className="bg-[#F8FAFC] border-b border-slate-200 py-3 sm:py-3.5">
-        <Container>
-          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5 sm:gap-4 text-xs font-mono min-w-0">
-            {/* Return Action */}
+    <div className="min-h-screen bg-white text-[#111827] antialiased">
+      {/* Top Breadcrumb Bar */}
+      <div className="border-b border-slate-200 py-4 bg-white">
+        <WideContainer>
+          <div className="flex items-center justify-between gap-4 text-sm text-slate-500 tracking-[0.01em]">
             <button
               type="button"
               onClick={onBack}
-              className="group inline-flex items-center space-x-2 text-xs font-mono font-bold uppercase tracking-wider text-[#0F172A] hover:text-[#21409A] transition-colors py-1 cursor-pointer w-fit"
-              aria-label="Back to equipment catalogue"
+              className="text-[#111827] hover:text-[#21409A] font-medium transition-colors cursor-pointer shrink-0"
             >
-              <span className="text-[#ED1C24] transition-transform duration-200 group-hover:-translate-x-1" aria-hidden="true">
-                ←
-              </span>
-              <span>BACK TO CATALOGUE</span>
+              &larr; Back to Products
             </button>
-
-            {/* Breadcrumb Hierarchy */}
-            <nav className="flex items-center space-x-2 text-[11px] sm:text-xs text-slate-500 min-w-0 max-w-full overflow-hidden" aria-label="Breadcrumb">
-              <span className="uppercase truncate shrink min-w-0 max-w-[45%] sm:max-w-[220px]">
-                {cleanCategory}
-              </span>
-              <span className="text-slate-300 shrink-0">/</span>
-              <span className="text-[#0F172A] font-bold uppercase truncate shrink min-w-0 max-w-[50%] sm:max-w-[260px]">
-                {product.name}
-              </span>
+            <nav className="truncate" aria-label="Breadcrumb">
+              <span>{cleanCategory}</span>
+              <span className="mx-2.5 text-slate-300">/</span>
+              <span className="text-[#111827] font-medium">{product.name}</span>
             </nav>
           </div>
-        </Container>
+        </WideContainer>
       </div>
 
-      {/* ========================================================
-          PART 01: THE MAIN STAGE
-          (Frameless Photography + Unified Specifications & B2B Actions)
-          ======================================================== */}
-      <section className="bg-white border-b border-slate-200 py-8 sm:py-12 lg:py-14">
-        <Container>
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-            
-            {/* Left Column (6-Col): Widescreen Equipment Display */}
-            <div className="lg:col-span-6 space-y-3">
-              <div className="relative bg-[#F8FAFC] border border-slate-200 aspect-[16/10] overflow-hidden select-none rounded-xs shadow-xs">
-                {/* Technical Corner Pins */}
-                <div className="absolute top-2.5 left-2.5 text-[10px] font-mono text-slate-400 select-none z-10">+</div>
-                <div className="absolute top-2.5 right-2.5 text-[10px] font-mono text-slate-400 select-none z-10">+</div>
-                <div className="absolute bottom-2.5 left-2.5 text-[10px] font-mono text-slate-400 select-none z-10">+</div>
-                <div className="absolute bottom-2.5 right-2.5 text-[10px] font-mono text-slate-400 select-none z-10">+</div>
-
+      {/* ==============================================================
+          SECTION 1: LARGE FULL-SCREEN WIDTH SIDE-BY-SIDE
+          (Large Product Photo Left | Product Name First + Product Highlights + Actions Right)
+          ============================================================== */}
+      <section className="py-14 sm:py-20 border-b border-slate-200">
+        <WideContainer>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 xl:gap-20 items-start">
+            {/* Left Side (6 cols): Large Full-Width Product Photo Stage */}
+            <div className="lg:col-span-6">
+              <div className="w-full bg-[#F8FAFC] p-3 sm:p-6 flex items-center justify-center min-h-[380px] sm:min-h-[500px] lg:min-h-[580px]">
                 {product.image ? (
                   <img
                     src={product.image}
                     alt={product.name}
-                    className="w-full h-full object-cover object-center"
-                    width="640"
-                    height="400"
+                    className="w-full h-full max-h-[540px] object-contain"
                     loading="eager"
                   />
                 ) : (
-                  <div className="w-full h-full flex items-center justify-center text-center p-6 text-slate-400 font-mono text-xs">
-                    Official product photography on record
+                  <div className="text-slate-400 text-sm">
+                    Official product photography pending
                   </div>
                 )}
               </div>
-
-              {/* Technical Caption Bar */}
-              <div className="px-1 text-[10px] sm:text-[11px] font-mono text-slate-500 flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2">
-                <span>REF CODE: <strong className="text-[#0F172A]">{refCode}</strong></span>
-                <span className="uppercase text-slate-400">UGANDA HEALTHCARE SPECIFICATION</span>
-              </div>
             </div>
 
-            {/* Right Column (6-Col): Title, Summary, Unified Specs & Quotation Actions */}
-            <div className="lg:col-span-6 space-y-5 sm:space-y-6">
-              <div className="space-y-3">
-                {/* Department Eyebrow */}
-                <div className="flex items-center space-x-2 text-[11px] sm:text-xs font-mono font-bold uppercase tracking-[0.18em] text-[#21409A]">
-                  <span className="w-2 h-2 rounded-full bg-[#ED1C24]" aria-hidden="true" />
-                  <span>{cleanCategory}</span>
-                  <span className="text-slate-300">•</span>
-                  <span className="text-emerald-600 font-semibold">IN STOCK</span>
-                </div>
+            {/* Right Side (6 cols): Product Name First -> Product Highlights -> Actions (No Description) */}
+            <div className="lg:col-span-6 space-y-8">
+              {/* Product Name First */}
+              <h1
+                tabIndex={-1}
+                ref={topHeadingRef}
+                className="text-2xl sm:text-4xl lg:text-[42px] font-bold text-[#111827] leading-[1.3] tracking-[0.015em] [word-spacing:0.08em] focus:outline-none"
+              >
+                {product.name}
+              </h1>
 
-                {/* Large Product Name */}
-                <h1
-                  tabIndex={-1}
-                  ref={topHeadingRef}
-                  className="text-2xl sm:text-3xl lg:text-4xl font-black uppercase text-[#0F172A] tracking-tight leading-tight focus:outline-none"
-                >
-                  {product.name}
-                </h1>
-
-                {/* Concise Clinical Summary */}
-                <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-                  {product.summary || details.overview}
-                </p>
+              {/* Product Highlights */}
+              <div className="border-t border-slate-200 pt-7">
+                <ProductHighlightsList highlights={highlights} />
               </div>
 
-              {/* Unified Technical Specifications Table */}
-              <div className="border border-slate-200 bg-white overflow-hidden rounded-xs shadow-xs">
-                <div className="px-3.5 py-2 bg-slate-50 border-b border-slate-200 flex items-center justify-between text-[10.5px] font-mono font-bold uppercase tracking-wider text-slate-600">
-                  <span>TECHNICAL SPECIFICATIONS</span>
-                  <span>REF: {refCode}</span>
-                </div>
-                <table className="w-full text-left font-mono">
-                  <tbody className="divide-y divide-slate-100">
-                    {details.specifications && details.specifications.length > 0 ? (
-                      details.specifications.map((spec, idx) => (
-                        <tr
-                          key={idx}
-                          className={idx % 2 === 0 ? 'bg-[#FAFCFE]' : 'bg-white'}
-                        >
-                          <td className="py-2.5 px-3.5 font-bold text-[#21409A] uppercase tracking-wider w-5/12 text-xs align-top border-r border-slate-100">
-                            {spec.label}
-                          </td>
-                          <td className="py-2.5 px-3.5 text-slate-800 text-xs leading-relaxed align-top">
-                            {spec.value}
-                          </td>
-                        </tr>
-                      ))
-                    ) : (
-                      <>
-                        <tr className="bg-[#FAFCFE]">
-                          <td className="py-2.5 px-3.5 font-bold text-[#21409A] uppercase tracking-wider w-5/12 text-xs border-r border-slate-100">
-                            Primary Application
-                          </td>
-                          <td className="py-2.5 px-3.5 text-slate-800 text-xs">
-                            {details.application || details.productType}
-                          </td>
-                        </tr>
-                        <tr className="bg-white">
-                          <td className="py-2.5 px-3.5 font-bold text-[#21409A] uppercase tracking-wider w-5/12 text-xs border-r border-slate-100">
-                            Clinical Scope
-                          </td>
-                          <td className="py-2.5 px-3.5 text-slate-800 text-xs">
-                            {details.clinicalUse}
-                          </td>
-                        </tr>
-                      </>
-                    )}
-                  </tbody>
-                </table>
-              </div>
-
-              {/* B2B Procurement Action Buttons */}
-              <div className="pt-1 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
-                {/* Primary: WhatsApp B2B Quotation Button */}
+              {/* Action Buttons (Blue WhatsApp + Red Request Quotation) */}
+              <div className="pt-4 flex flex-wrap gap-4">
                 <a
                   href={whatsappInquiryUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center space-x-2 px-5 py-3.5 bg-[#21409A] hover:bg-[#1B3580] text-white text-xs font-mono font-bold uppercase tracking-wider transition-all shadow-xs flex-1 text-center rounded-xs"
+                  className="px-7 py-3.5 bg-[#21409A] hover:bg-[#1B3580] text-white text-sm font-semibold tracking-wide transition-colors"
                 >
-                  <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.275.072.376-.044c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564c.173.087.289.129.332.202.043.073.043.419-.101.824z" />
-                  </svg>
-                  <span>INQUIRE VIA WHATSAPP</span>
-                  <span aria-hidden="true">→</span>
+                  Inquire via WhatsApp
                 </a>
-
-                {/* Secondary: Formal Tender / Quotation Request Link */}
                 <Link
                   to="/contact"
-                  className="inline-flex items-center justify-center space-x-2 px-5 py-3.5 bg-white hover:bg-slate-50 border border-slate-300 hover:border-slate-400 text-slate-800 text-xs font-mono font-bold uppercase tracking-wider transition-all flex-1 text-center rounded-xs shadow-xs"
+                  className="px-7 py-3.5 bg-[#ED1C24] hover:bg-[#C8141B] text-white text-sm font-semibold tracking-wide transition-colors"
                 >
-                  <span>REQUEST FORMAL QUOTATION</span>
-                  <span aria-hidden="true">&rarr;</span>
+                  Request Quotation
                 </Link>
               </div>
             </div>
-
           </div>
-        </Container>
+        </WideContainer>
       </section>
 
-      {/* ========================================================
-          PART 02: CLINICAL & ENGINEERING DOSSIER
-          (How the Equipment Works + Clinical Indications & Use Cases)
-          ======================================================== */}
-      <section className="bg-[#F8FAFC] border-b border-slate-200 py-10 sm:py-14">
-        <Container>
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-            
-            {/* Left Column (6-Col): How the Equipment Works (Operating Principle) */}
-            <div className="lg:col-span-6 space-y-4">
-              <div>
-                <span className="text-[10px] font-mono uppercase tracking-[0.2em] text-[#21409A] font-bold block mb-1">
-                  OPERATING PRINCIPLE
-                </span>
-                <h2 className="text-xl sm:text-2xl font-black uppercase tracking-tight text-[#0F172A]">
-                  How the Equipment Works
+      {/* ==============================================================
+          SECTION 2 (DIRECTION 1): ARCHITECTURAL SPLIT WITH 3-STEP SPINE & HAIRLINE LEDGER
+          Generous word/line spacing across all texts.
+          ============================================================== */}
+      <section className="bg-[#F8FAFC] border-b border-slate-200 py-20 sm:py-28">
+        <WideContainer>
+          <div className="grid grid-cols-1 lg:grid-cols-12 divide-y lg:divide-y-0 lg:divide-x divide-slate-200/90">
+            {/* Left Side (6 cols): How It Works + 3-Step Spine */}
+            <div className="lg:col-span-6 pb-14 lg:pb-0 lg:pr-14 xl:pr-20 space-y-10">
+              <div className="space-y-4">
+                <div className="flex items-center space-x-3">
+                  <span className="w-8 h-[2.5px] bg-[#21409A]" />
+                  <span className="text-xs font-mono font-bold uppercase tracking-[0.22em] text-[#21409A]">
+                    Operating Principle
+                  </span>
+                </div>
+                <h2 className="text-2xl sm:text-3xl font-bold text-[#0F172A] tracking-normal leading-[1.3]">
+                  How It Works
                 </h2>
-              </div>
-              
-              <div className="bg-white border border-slate-200 p-5 sm:p-6 rounded-xs shadow-xs space-y-3">
-                <p className="text-sm sm:text-[14.5px] text-slate-700 leading-relaxed font-normal">
+                <p className="text-[15.5px] sm:text-base text-slate-700 leading-[1.9] tracking-[0.01em] [word-spacing:0.04em] pt-1">
                   {details.howItWorks}
                 </p>
-                <div className="pt-2 border-t border-slate-100 flex items-center space-x-2 text-[11px] font-mono text-slate-500">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 shrink-0" />
-                  <span>On-site clinical commissioning and biomedical user training provided.</span>
-                </div>
-              </div>
-            </div>
-
-            {/* Right Column (6-Col): Indications & Clinical Applications */}
-            <div className="lg:col-span-6 space-y-4">
-              <div>
-                <span className="text-[10px] font-mono uppercase tracking-[0.2em] text-[#21409A] font-bold block mb-1">
-                  CLINICAL INDICATIONS
-                </span>
-                <h2 className="text-xl sm:text-2xl font-black uppercase tracking-tight text-[#0F172A]">
-                  What It Is Used For
-                </h2>
               </div>
 
-              <div className="border border-slate-200 divide-y divide-slate-200 bg-white rounded-xs shadow-xs">
-                {details.whatItIsUsedFor && details.whatItIsUsedFor.map((useCase, idx) => (
-                  <div key={idx} className="py-3 px-4 flex items-start space-x-3 text-xs sm:text-sm text-slate-700 leading-relaxed">
-                    <span className="text-[#ED1C24] font-black font-mono text-xs mt-0.5 shrink-0">
-                      {String(idx + 1).padStart(2, '0')}.
-                    </span>
-                    <span>{useCase}</span>
+              {/* 3-Step Connected Vertical Progression */}
+              <div className="relative pl-7 border-l-2 border-[#21409A]/30 space-y-8 pt-2">
+                {steps.map((s) => (
+                  <div key={s.num} className="relative space-y-1.5">
+                    <span className="absolute -left-[35px] top-1.5 w-3 h-3 rounded-full bg-[#21409A] ring-4 ring-[#F8FAFC]" />
+                    <div className="text-xs font-mono font-bold uppercase tracking-[0.14em] text-[#21409A]">
+                      Step {s.num} &mdash; {s.title}
+                    </div>
+                    <p className="text-[15px] text-slate-600 leading-[1.8] tracking-[0.01em] [word-spacing:0.04em]">
+                      {s.desc}
+                    </p>
                   </div>
                 ))}
               </div>
             </div>
 
-          </div>
-        </Container>
-      </section>
-
-      {/* ========================================================
-          PART 03: RELATED CLINICAL INVENTORY
-          ======================================================== */}
-      {relatedProducts.length > 0 && (
-        <section className="bg-white py-10 sm:py-12 lg:py-14">
-          <Container>
-            <div className="flex items-center justify-between border-b border-slate-200 pb-4 mb-8">
-              <div>
-                <span className="text-[10px] font-mono uppercase tracking-[0.2em] text-[#21409A] font-bold block mb-1">
-                  RELATED CLINICAL INVENTORY
-                </span>
-                <h2 className="text-xl sm:text-2xl font-black uppercase tracking-tight text-[#0F172A]">
-                  More in {cleanCategory}
+            {/* Right Side (6 cols): What It Is Used For — Open Hairline Ledger */}
+            <div className="lg:col-span-6 pt-14 lg:pt-0 lg:pl-14 xl:pl-20 space-y-8">
+              <div className="space-y-4">
+                <div className="flex items-center space-x-3">
+                  <span className="w-8 h-[2.5px] bg-[#ED1C24]" />
+                  <span className="text-xs font-mono font-bold uppercase tracking-[0.22em] text-[#ED1C24]">
+                    Clinical Applications
+                  </span>
+                </div>
+                <h2 className="text-2xl sm:text-3xl font-bold text-[#0F172A] tracking-normal leading-[1.3]">
+                  What It Is Used For
                 </h2>
               </div>
 
+              <div className="border-t border-slate-300 divide-y divide-slate-200">
+                {uses.map((u) => (
+                  <div key={u.num} className="py-6 sm:py-7 flex items-start space-x-5">
+                    <span className="text-xs font-mono font-black text-[#ED1C24] pt-1.5 shrink-0">
+                      {u.num}
+                    </span>
+                    <div className="space-y-2">
+                      <h3 className="text-base sm:text-[17px] font-bold text-[#0F172A] tracking-normal leading-snug">
+                        {u.title}
+                      </h3>
+                      <p className="text-[15px] sm:text-base text-slate-600 leading-[1.8] tracking-[0.01em] [word-spacing:0.04em]">
+                        {u.desc}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </WideContainer>
+      </section>
+
+      {/* ==============================================================
+          SECTION 3: RELATED PRODUCTS (Matching Main Products Page Card Design)
+          ============================================================== */}
+      {fallbackRelated.length > 0 && (
+        <section className="py-16 sm:py-24">
+          <WideContainer>
+            <div className="flex items-center justify-between mb-10">
+              <h2 className="text-xl sm:text-2xl font-bold text-[#111827] tracking-normal">
+                Related Products
+              </h2>
               <button
                 type="button"
                 onClick={onBack}
-                className="hidden sm:inline-flex items-center space-x-1.5 text-xs font-mono font-bold uppercase tracking-wider text-[#21409A] hover:underline cursor-pointer"
+                className="text-sm font-medium text-[#21409A] hover:underline cursor-pointer tracking-wide"
               >
-                <span>BACK TO ALL</span>
-                <span aria-hidden="true">→</span>
+                View All Products &rarr;
               </button>
             </div>
 
-            {/* Widescreen Full-Bleed Related Product Cards */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
-              {relatedProducts.map((relProduct, idx) => (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+              {fallbackRelated.map((item, idx) => (
                 <ProductCard
-                  key={relProduct.id}
-                  product={relProduct}
+                  key={item.id}
+                  product={item}
                   index={idx}
                   onSelect={(p) => {
                     if (onSelectProduct) {
                       onSelectProduct(p);
                     }
-                    window.scrollTo({ top: 0, behavior: 'instant' });
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
                   }}
                 />
               ))}
             </div>
-          </Container>
+          </WideContainer>
         </section>
       )}
     </div>

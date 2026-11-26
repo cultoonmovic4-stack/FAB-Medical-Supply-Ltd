@@ -1,8 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import Container from '../components/Container';
 
-// Authentic project photography (zero AI generation)
+// Authentic project photography
 import mulagoHospitalImg from '../assets/new images/mulago hospital.jpg';
 import labsImg from '../assets/medical laboratory.jpg';
 import healthCentresImg from '../assets/who-we-serve-medcare.jpg';
@@ -13,311 +12,152 @@ const SECTORS = [
   {
     num: '01',
     title: 'Hospitals & Referral Centres',
-    tagline: 'Advanced solutions for better care.',
+    summary: 'Complete departmental equipment for national, regional, and private hospitals.',
+    bullets: ['Imaging & ICU systems', 'Operating theatre equipment', 'Ward beds & sterilization'],
     image: mulagoHospitalImg,
-    alt: 'Mulago National Referral Hospital and tertiary healthcare infrastructure in Uganda',
+    alt: 'Mulago National Referral Hospital in Uganda',
   },
   {
     num: '02',
     title: 'Diagnostic Laboratories',
-    tagline: 'Precision tools for accurate results.',
+    summary: 'Precision instruments and reagents for clinical and reference laboratories.',
+    bullets: ['Diagnostic analyzers', 'Microscopes & centrifuges', 'Biosafety cabinets & reagents'],
     image: labsImg,
-    alt: 'Clinical laboratory diagnostic reference setting equipped with optical microscope',
+    alt: 'Clinical diagnostic laboratory with microscope',
   },
   {
     num: '03',
     title: 'Health Centres & Clinics',
-    tagline: 'Quality care, closer to communities.',
+    summary: 'Reliable outpatient and maternal care equipment for community clinics.',
+    bullets: ['Examination couches', 'Blood pressure monitors', 'Delivery beds & autoclaves'],
     image: healthCentresImg,
-    alt: 'Community health centre and outpatient facility in Uganda',
+    alt: 'Community health centre in Uganda',
   },
   {
     num: '04',
     title: 'NGOs & Health Programs',
-    tagline: 'Supporting healthier communities.',
+    summary: 'Procurement and nationwide delivery for public health programs.',
+    bullets: ['Outreach equipment', 'Test kits & consumables', 'Regional dispatch'],
     image: ngosImg,
-    alt: 'NGO public health outreach and community medical mission across Uganda',
+    alt: 'NGO public health outreach in Uganda',
   },
   {
     num: '05',
     title: 'Individual Patients',
-    tagline: 'Care for every individual.',
+    summary: 'Home-care and mobility equipment for safe recovery at home.',
+    bullets: ['Wheelchairs', 'Home-care beds', 'BP monitors & oxygen concentrators'],
     image: patientsImg,
-    alt: 'Compassionate individual patient recovery and home care support in Uganda',
+    alt: 'Individual patient home care in Uganda',
   },
 ];
 
-export default function HomeSection4Test() {
-  return (
-    <div className="min-h-screen bg-white text-[#0F172A] antialiased">
-      {/* Testing Console */}
-      <aside aria-label="Testing Console" className="sticky top-0 z-50 bg-[#0F172A] text-white border-b border-slate-800 shadow-md">
-        <Container>
-          <div className="py-2.5 flex items-center justify-between text-xs font-mono">
-            <div className="flex items-center space-x-2">
-              <span className="w-2 h-2 rounded-full bg-[#ED1C24] animate-pulse" />
-              <span className="font-bold uppercase tracking-wider text-white">
-                SECTION 4: COMPLETE HEALTHCARE ECOSYSTEM
-              </span>
-            </div>
-            <span className="text-slate-400 text-[11px] hidden sm:inline">
-              RIGHT-FACING SLANTS (/) &bull; NO WHITE SEPARATING LINES &bull; VERTICAL MOBILE &bull; RED ACCENTS
-            </span>
-          </div>
-        </Container>
-      </aside>
-
-      {/* THE COMPLETE HEALTHCARE ECOSYSTEM SCENE */}
-      <CompleteHealthcareEcosystemScene />
-
-      {/* Page Flow Footer */}
-      <div className="border-t border-slate-200 py-10 bg-white text-center">
-        <Container>
-          <span className="text-[10px] font-mono uppercase tracking-[0.2em] text-[#21409A] font-bold block mb-1">
-            HOME PAGE FLOW CONTEXT
-          </span>
-          <p className="text-xs font-mono text-slate-400">
-            Preceded by Section 3: Core Equipment Scene &bull; Followed by Global Footer
-          </p>
-        </Container>
-      </div>
-    </div>
-  );
-}
-
 /* =========================================================================
-   THE COMPLETE HEALTHCARE ECOSYSTEM SCENE
-   - Full-bleed edge-to-edge cinematic composition
-   - Upper Composition: Hospital building in daylight + African healthcare professional
-   - Oversized editorial serif headline with red script italic "Across Uganda"
-   - Top-right Uganda map outline + "BETTER HEALTH. A HEALTHIER UGANDA."
-   - Lower Composition (Desktop):
-       * 5 full-width interlocking slanted photographic panels
-       * Seams facing RIGHT (/) - bottom left to top right
-       * ZERO white separating lines in between
-   - Lower Composition (Mobile):
-       * 100% VERTICAL stacked layout (one full-width photographic sector after another)
-   - Closing: Deep navy sweeping curved wave with fine red hairline
+   SECTION 4: WHO WE SERVE — HORIZONTAL ROWS (Title | Equipment | Photo)
    ========================================================================= */
 export function CompleteHealthcareEcosystemScene() {
   return (
     <section
-      className="relative w-full overflow-hidden bg-white select-none"
-      aria-labelledby="ecosystem-heading"
+      className="bg-[#F8FAFC] border-b border-slate-200 py-20 sm:py-28"
+      aria-labelledby="who-we-serve-heading"
     >
-      {/* ========================================================
-          1. UPPER VISUAL COMPOSITION (HOSPITAL ARCHITECTURE + DOCTOR)
-          ======================================================== */}
-      <div className="relative w-full min-h-[460px] sm:min-h-[500px] lg:min-h-[540px] flex flex-col justify-between pt-12 sm:pt-16 lg:pt-20 pb-8 sm:pb-12 overflow-hidden">
-        
-        {/* Hospital Architecture Anchored Exclusively to the Right Side (Left Side is 100% Pure Solid White) */}
-        <div className="absolute right-0 top-0 bottom-0 w-full md:w-1/2 lg:w-[50%] pointer-events-none select-none overflow-hidden">
-          <img
-            src={mulagoHospitalImg}
-            alt="Mulago National Referral Hospital"
-            className="w-full h-full object-cover object-center filter brightness-[1.02] contrast-[1.02]"
-            loading="eager"
-          />
-          {/* Soft Left Feathering from pure white into the hospital image */}
-          <div className="absolute inset-y-0 left-0 w-24 sm:w-36 lg:w-48 bg-gradient-to-r from-white via-white/80 to-transparent" />
-          <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-white to-transparent" />
-          {/* Mobile Overlay: Ensures 100% text contrast on phones */}
-          <div className="md:hidden absolute inset-0 bg-white/90" />
-        </div>
-
-        {/* Text Positioned at the Far Left with Clean Edge Padding */}
-        <div className="relative z-20 w-full px-6 sm:px-10 lg:px-14 xl:px-16">
-          <div className="max-w-xl space-y-5">
-            
-            {/* Eyebrow with Red Accent Bar */}
-            <div className="flex items-center space-x-2.5 text-xs font-mono font-bold tracking-[0.2em] text-[#0A192F] uppercase">
-              <span className="w-8 h-[2.5px] bg-[#ED1C24] rounded-full" aria-hidden="true" />
-              <span>SECTORS SERVED</span>
+      <div className="w-full max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-14">
+        {/* Header */}
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-14">
+          <div className="space-y-4 max-w-2xl">
+            <div className="flex items-center space-x-3">
+              <span className="w-8 h-[2.5px] bg-[#ED1C24]" aria-hidden="true" />
+              <span className="text-xs font-mono font-bold uppercase tracking-[0.22em] text-[#21409A]">
+                Who We Serve
+              </span>
             </div>
-
-            {/* Main Headline (Oversized Editorial Serif with Red Italic Accent) */}
             <h2
-              id="ecosystem-heading"
-              className="text-3xl sm:text-4xl md:text-5xl lg:text-[52px] xl:text-[58px] font-serif font-black tracking-tight text-[#0A192F] leading-[1.08]"
+              id="who-we-serve-heading"
+              className="text-3xl sm:text-4xl lg:text-[44px] font-bold text-[#111827] tracking-[0.01em] leading-[1.22] [word-spacing:0.06em]"
             >
-              Supporting Healthcare <br className="hidden sm:inline" />
-              <span className="italic font-serif font-bold text-[#ED1C24]">Across Uganda</span>
+              Supporting Healthcare <span className="text-[#21409A]">Across Uganda.</span>
             </h2>
+          </div>
 
-            {/* Supporting Copy */}
-            <p className="text-sm sm:text-base text-slate-800 leading-relaxed max-w-lg font-normal">
-              From national and private hospitals to diagnostic laboratories, health centres, NGOs and individual patients, we supply medical equipment across diverse healthcare settings.
-            </p>
-
-            {/* Refined Dark-Blue Call-to-Action Pill Button */}
-            <div className="pt-2">
-              <Link
-                to="/who-we-serve"
-                className="group inline-flex items-center space-x-2.5 bg-[#0B1938] hover:bg-[#162850] text-white font-mono font-bold text-xs uppercase tracking-wider px-6 py-3.5 rounded-full shadow-sm hover:shadow-md transition-all duration-200"
-              >
-                <span>EXPLORE OUR SECTORS</span>
-                <span
-                  className="text-[#ED1C24] text-sm transition-transform duration-200 group-hover:translate-x-1"
-                  aria-hidden="true"
-                >
-                  →
-                </span>
-              </Link>
-            </div>
+          <div className="flex flex-wrap gap-4 shrink-0">
+            <Link
+              to="/who-we-serve"
+              className="px-7 py-3.5 bg-[#21409A] hover:bg-[#1B3580] text-white text-sm font-semibold tracking-wide transition-colors"
+            >
+              Explore Who We Serve &rarr;
+            </Link>
+            <Link
+              to="/contact"
+              className="px-7 py-3.5 bg-[#ED1C24] hover:bg-[#C8141B] text-white text-sm font-semibold tracking-wide transition-colors"
+            >
+              Request Quotation
+            </Link>
           </div>
         </div>
-      </div>
 
-      {/* ========================================================
-          2. THE FIVE HEALTHCARE SECTORS
-          ======================================================== */}
-      <div className="relative z-20 w-full">
-        
-        {/* ========================================================
-            DESKTOP (lg:): 5 FULL-WIDTH INTERLOCKING SLANTED PANELS
-            - Seams facing RIGHT (/) from bottom-left to top-right
-            - ZERO separating lines in between (seamless photo transition)
-            ======================================================== */}
-        <div className="hidden lg:flex items-stretch h-[360px] xl:h-[400px] w-full overflow-hidden bg-slate-950">
-          {SECTORS.map((sector, idx) => {
-            // Right-facing slant (/):
-            // Bottom-left starts at 0, top-left is shifted right by 50px (50px 0)
-            // Bottom-right is shifted left by 50px, top-right is at 100% (100% 0)
-            // Adjacent panels overlap by exactly 50px with -ml-[50px] so they touch seamlessly with ZERO gap or white line!
-            const slantOffset = 50;
-
-            let clipStyle = {};
-            if (idx === 0) {
-              // First panel: Left edge is straight (0 0 and 0 100%), right edge slants right (100% 0 down to calc(100% - 50px) 100%)
-              clipStyle = {
-                clipPath: `polygon(0 0, 100% 0, calc(100% - ${slantOffset}px) 100%, 0 100%)`,
-              };
-            } else if (idx === SECTORS.length - 1) {
-              // Last panel: Left edge slants right (50px 0 down to 0 100%), right edge is straight (100% 0 and 100% 100%)
-              clipStyle = {
-                clipPath: `polygon(${slantOffset}px 0, 100% 0, 100% 100%, 0 100%)`,
-              };
-            } else {
-              // Middle panels: Both left and right edges slant right (/)
-              clipStyle = {
-                clipPath: `polygon(${slantOffset}px 0, 100% 0, calc(100% - ${slantOffset}px) 100%, 0 100%)`,
-              };
-            }
-
-            return (
-              <Link
-                key={sector.num}
-                to="/who-we-serve"
-                style={clipStyle}
-                className={`flex-1 relative overflow-hidden group cursor-pointer transition-all duration-500 bg-slate-900 ${
-                  idx > 0 ? '-ml-[50px]' : ''
-                }`}
-              >
-                {/* 100% Clear Authentic Photograph (ZERO white separator line) */}
-                <img
-                  src={sector.image}
-                  alt={sector.alt}
-                  className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-108 opacity-85 group-hover:opacity-100"
-                />
-
-                {/* Legibility Gradient Overlays */}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0A101D] via-[#0A101D]/45 to-transparent transition-opacity duration-300 group-hover:via-[#0A101D]/30" />
-
-                {/* Content Overlay */}
-                <div className="relative z-20 h-full flex flex-col justify-end p-6 xl:p-8 space-y-2 select-none">
-                  
-                  {/* Number in Brand Red with trailing dash */}
-                  <div className="text-base xl:text-lg font-mono font-black text-[#ED1C24] tracking-wider flex items-center space-x-1.5">
-                    <span>{sector.num}</span>
-                    <span className="w-5 h-[1.5px] bg-[#ED1C24]" />
-                  </div>
-
-                  {/* Sector Title in Bold White */}
-                  <h3 className="text-lg xl:text-xl font-bold uppercase text-white tracking-tight leading-snug group-hover:text-slate-100 transition-colors">
-                    {sector.title}
-                  </h3>
-
-                  {/* Supporting Description */}
-                  <p className="text-xs text-slate-300 leading-relaxed font-normal line-clamp-2">
-                    {sector.tagline}
-                  </p>
-                </div>
-              </Link>
-            );
-          })}
-        </div>
-
-        {/* ========================================================
-            MOBILE (< lg): 100% VERTICAL STACK (NOT HORIZONTAL!)
-            ======================================================== */}
-        <div className="lg:hidden flex flex-col divide-y divide-slate-800 bg-slate-950">
+        {/* Horizontal Sector Rows */}
+        <div className="border-t border-slate-300 divide-y divide-slate-200">
           {SECTORS.map((sector) => (
-            <Link
+            <div
               key={sector.num}
-              to="/who-we-serve"
-              className="relative w-full h-[220px] sm:h-[260px] overflow-hidden flex flex-col justify-end p-6 bg-slate-900 group"
+              className="py-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center"
             >
-              {/* Full-Width Authentic Photograph */}
-              <img
-                src={sector.image}
-                alt={sector.alt}
-                className="absolute inset-0 w-full h-full object-cover object-center opacity-75 group-hover:opacity-90 transition-opacity"
-              />
-
-              {/* Gradient for 100% Text Legibility */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0A101D] via-[#0A101D]/65 to-transparent" />
-
-              {/* Content Overlay */}
-              <div className="relative z-10 space-y-1.5">
-                <div className="flex items-center space-x-2 text-base font-mono font-black text-[#ED1C24]">
-                  <span>{sector.num}</span>
-                  <span className="w-6 h-[2px] bg-[#ED1C24]" />
-                </div>
-                <h3 className="text-lg sm:text-xl font-bold uppercase text-white tracking-tight leading-tight">
+              {/* Zone 1: Number, Title & Summary */}
+              <div className="lg:col-span-4 space-y-2.5">
+                <span className="text-xs font-mono font-black text-[#ED1C24] block">
+                  {sector.num}
+                </span>
+                <h3 className="text-2xl font-bold text-[#111827] tracking-[0.015em] [word-spacing:0.08em] leading-snug">
                   {sector.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-slate-300 font-normal leading-relaxed">
-                  {sector.tagline}
+                <p className="text-[15px] text-slate-600 leading-[1.8] tracking-[0.01em] [word-spacing:0.04em]">
+                  {sector.summary}
                 </p>
               </div>
-            </Link>
+
+              {/* Zone 2: Short Equipment Bullets */}
+              <div className="lg:col-span-5 lg:border-l lg:border-slate-200 lg:pl-10 space-y-4">
+                <ul className="list-disc pl-5 space-y-2 text-[15px] text-[#1F2937] leading-[1.75] tracking-[0.01em] [word-spacing:0.04em]">
+                  {sector.bullets.map((b, i) => (
+                    <li key={i} className="pl-1">
+                      {b}
+                    </li>
+                  ))}
+                </ul>
+                <Link
+                  to="/who-we-serve"
+                  className="inline-flex items-center space-x-1.5 text-sm font-semibold text-[#21409A] hover:text-[#ED1C24] transition-colors"
+                >
+                  <span>Explore</span>
+                  <span>&rarr;</span>
+                </Link>
+              </div>
+
+              {/* Zone 3: Sector Photograph */}
+              <div className="lg:col-span-3">
+                <Link
+                  to="/who-we-serve"
+                  className="block w-full aspect-[16/10] bg-white border border-slate-200 overflow-hidden group"
+                >
+                  <img
+                    src={sector.image}
+                    alt={sector.alt}
+                    loading="lazy"
+                    className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  />
+                </Link>
+              </div>
+            </div>
           ))}
-        </div>
-
-      </div>
-
-      {/* ========================================================
-          3. CLOSING COMPOSITION (SWEEPING NAVY CURVE + RED HAIRLINE)
-          ======================================================== */}
-      <div className="relative w-full overflow-hidden leading-none bg-[#0B1938] -mt-1">
-        <svg
-          viewBox="0 0 1440 90"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-          className="w-full h-12 sm:h-16 lg:h-20 block bg-slate-950"
-          preserveAspectRatio="none"
-        >
-          {/* Fine Brand-Red Curved Line following the boundary */}
-          <path
-            d="M0 45 C380 85 1060 5 1440 45 L1440 49 C1060 9 380 89 0 49 Z"
-            fill="#ED1C24"
-          />
-          {/* Deep Navy-Blue Sweeping Curved Boundary */}
-          <path
-            d="M0 47 C380 87 1060 7 1440 47 L1440 90 L0 90 Z"
-            fill="#0B1938"
-          />
-        </svg>
-
-        {/* Central Closing Statement inside Deep Navy Base */}
-        <div className="bg-[#0B1938] py-5 sm:py-6 text-center border-t border-slate-900/40">
-          <Container>
-            <p className="text-xs sm:text-sm font-mono font-bold tracking-[0.25em] text-white uppercase">
-              BETTER HEALTH. <span className="text-[#ED1C24]">A HEALTHIER UGANDA.</span>
-            </p>
-          </Container>
         </div>
       </div>
     </section>
+  );
+}
+
+export default function HomeSection4Test() {
+  return (
+    <div className="min-h-screen bg-white text-[#111827] antialiased">
+      <CompleteHealthcareEcosystemScene />
+    </div>
   );
 }

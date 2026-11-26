@@ -1,420 +1,343 @@
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
-import { Container, LogoLoader, HomeHero } from '../components';
-import envTheatreWideImg from '../assets/env_theatre_wide.webp';
+import { LogoLoader, HomeHero } from '../components';
 
-// Verified high-clarity equipment photography for Section 3
+// Verified high-clarity equipment photography for the 9 Official Departments
 import ctScannerImg from '../assets/products/ct_scanner_siemens.webp';
+import bpMonitorImg from '../assets/products/blood_pressure_monitor.webp';
 import monitorImg from '../assets/products/patient_monitor_icu_ge.webp';
+import operatingTableImg from '../assets/products/operating_table.webp';
 import anesthesiaImg from '../assets/products/anesthesia_machine.webp';
 import microscopeImg from '../assets/products/microscope_optical.webp';
+import wheelchairImg from '../assets/products/wheelchair_manual.webp';
+import endoscopeImg from '../assets/products/endoscope.webp';
+import autoclaveImg from '../assets/products/autoclave_benchtop.webp';
 
 // Section 4: Complete Healthcare Ecosystem Scene
 import { CompleteHealthcareEcosystemScene } from './HomeSection4Test';
 
-const AUTOPLAY_INTERVAL = 5500;
+const DEPARTMENTS = [
+  {
+    num: '01',
+    id: 'radiology-imaging',
+    tag: 'Diagnostic Imaging',
+    title: 'Radiology & Imaging',
+    items: [
+      'CT Scanners (Computed Tomography)',
+      'Ultrasound & Color Doppler Scanners',
+      'Fixed & Mobile Digital X-Ray Systems',
+    ],
+    image: ctScannerImg,
+  },
+  {
+    num: '02',
+    id: 'opd-consultation',
+    tag: 'Outpatient Care',
+    title: 'OPD & Consultation',
+    items: [
+      'Clinical Examination Couches',
+      'Digital & Manual Blood Pressure Monitors',
+      'Sphygmomanometers, Otoscopes & Stethoscopes',
+    ],
+    image: bpMonitorImg,
+  },
+  {
+    num: '03',
+    id: 'emergency-icu',
+    tag: 'Critical Care',
+    title: 'Emergency & ICU',
+    items: [
+      'Multi-Parameter ICU Patient Monitors',
+      'Medical Oxygen Concentrators & Ventilators',
+      'Defibrillators, Infusion & Syringe Pumps',
+    ],
+    image: monitorImg,
+  },
+  {
+    num: '04',
+    id: 'maternity-pediatrics',
+    tag: 'Maternal & Neonatal',
+    title: 'Maternity & Pediatrics',
+    items: [
+      'Obstetric Maternity Delivery Beds',
+      'Neonatal Infant Incubators & Radiant Warmers',
+      'Fetal Heart Rate & Maternal Monitors',
+    ],
+    image: operatingTableImg,
+  },
+  {
+    num: '05',
+    id: 'theatre-room',
+    tag: 'Surgical Suite',
+    title: 'Operating Theatre',
+    items: [
+      'Anesthesia Workstations & Operating Tables',
+      'Electrosurgical Diathermy Generators',
+      'Stainless Steel Surgical Instrument Kits & Trays',
+    ],
+    image: anesthesiaImg,
+  },
+  {
+    num: '06',
+    id: 'laboratory',
+    tag: 'Pathology & Diagnostics',
+    title: 'Clinical Laboratory',
+    items: [
+      'Hematology, Chemistry & Diagnostic Analyzers',
+      'Binocular Optical & Research Microscopes',
+      'Clinical Centrifuges & Class II Biosafety Cabinets',
+    ],
+    image: microscopeImg,
+  },
+  {
+    num: '07',
+    id: 'hospital-furniture',
+    tag: 'Ward Infrastructure',
+    title: 'Hospital Furniture',
+    items: [
+      'Manual & ABS Crank Hospital Ward Beds',
+      'Foldable Manual & Motorized Electric Wheelchairs',
+      'Bedside Lockers, Overbed Tables & Stretchers',
+    ],
+    image: wheelchairImg,
+  },
+  {
+    num: '08',
+    id: 'specialized-departments',
+    tag: 'Specialty Clinics',
+    title: 'Specialized Departments',
+    items: [
+      'Clinical Video Endoscopy Systems',
+      'ENT Examination Units & Scopes',
+      'Dental Chair Units, Dialysis & Physiotherapy',
+    ],
+    image: endoscopeImg,
+  },
+  {
+    num: '09',
+    id: 'utility-services',
+    tag: 'Sterilization & Utility',
+    title: 'Supporting & Utility',
+    items: [
+      'Portable & Benchtop Steam Autoclave Sterilizers',
+      'Medical & Pharmacy Cold-Chain Refrigerators',
+      'Hospital Linen Trolleys & Infection Control',
+    ],
+    image: autoclaveImg,
+  },
+];
 
-function EquipmentDepartmentsScene() {
-  const [selectedZone, setSelectedZone] = useState(0);
-  const [isPaused, setIsPaused] = useState(false);
-  const [isTransitioning, setIsTransitioning] = useState(false);
-
-  const zones = [
+export default function Home({ onNavigate }) {
+  const corePillars = [
     {
       num: '01',
-      code: 'RAD-IMG',
-      title: 'Radiology & Imaging',
-      image: ctScannerImg,
-      link: '/products/radiology-imaging',
-      role: 'Cross-Sectional CT & Ultrasound Doppler Systems',
-      desc: 'High-contrast volumetric imaging enabling clinicians across Uganda to detect acute hemorrhages, evaluate polytrauma, and stage oncological conditions with sub-millimeter precision.',
-      specs: ['16-Slice CT Scanners', 'Color Doppler Ultrasound', 'Mobile X-Ray Units', 'Clinical ECG Analyzers'],
-      stock: '06 Units in Kampala Stock',
+      title: 'Direct Equipment Supply',
+      desc: 'Sourcing verified diagnostic and surgical apparatus from world-leading manufacturers conforming to ISO and NDA guidelines.',
     },
     {
       num: '02',
-      code: 'ICU-CC',
-      title: 'Critical Care & ICU',
-      image: monitorImg,
-      link: '/products/emergency-icu',
-      role: 'Continuous Physiological Telemetry & Life Support',
-      desc: 'Continuous multi-parameter monitoring of ECG, SpO2, and non-invasive blood pressure, coupled with hospital-grade ventilators calibrated for regional referral high-dependency units.',
-      specs: ['Multi-Parameter Telemetry', 'ICU Ventilators', 'High-Output Concentrators', 'Defibrillators'],
-      stock: '05 Units in Kampala Stock',
+      title: 'Secure National Logistics',
+      desc: 'Ensuring uninterrupted, cold-chain compliant delivery of sensitive medical equipment and diagnostic reagents across Uganda.',
     },
     {
       num: '03',
-      code: 'THR-SURG',
-      title: 'Operating Theatre',
-      image: anesthesiaImg,
-      link: '/products/theatre-room',
-      role: 'Surgical Anesthesia & Intraoperative Infrastructure',
-      desc: 'Complete surgical suite installations including multi-gas anesthesia workstations, multi-position hydraulic operating tables, and electrosurgical generators for controlled hemostasis.',
-      specs: ['Anesthesia Workstations', 'Operating Tables', 'Diathermy Generators', 'Sterile Instrument Kits'],
-      stock: '05 Units in Kampala Stock',
-    },
-    {
-      num: '04',
-      code: 'LAB-DIAG',
-      title: 'Clinical Laboratory',
-      image: microscopeImg,
-      link: '/products/laboratory',
-      role: 'Diagnostic Pathology & Bio-Containment Workstations',
-      desc: 'Precision diagnostic equipment engineered for clinical microbiology, hematology, and biochemistry with on-site biomedical calibration and continuous consumable support.',
-      specs: ['Automated Analyzers', 'Binocular Research Optics', 'High-Speed Centrifuges', 'Biosafety Hoods'],
-      stock: '05 Units in Kampala Stock',
+      title: 'On-Site Engineering',
+      desc: 'Comprehensive commissioning, preventative maintenance, rapid calibration, and responsive technical support from Bombo Road.',
     },
   ];
 
-  const current = zones[selectedZone];
-
-  // Auto-scroll timer
-  useEffect(() => {
-    if (isPaused) return;
-
-    const timer = setInterval(() => {
-      setIsTransitioning(true);
-      setTimeout(() => {
-        setSelectedZone((prev) => (prev + 1) % zones.length);
-        setIsTransitioning(false);
-      }, 150);
-    }, AUTOPLAY_INTERVAL);
-
-    return () => clearInterval(timer);
-  }, [isPaused, zones.length]);
-
-  const handleSelectZone = (idx) => {
-    if (idx === selectedZone) return;
-    setIsTransitioning(true);
-    setTimeout(() => {
-      setSelectedZone(idx);
-      setIsTransitioning(false);
-    }, 150);
-  };
-
-  return (
-    <section
-      className="bg-white border-b border-slate-200 py-12 sm:py-16 lg:py-20"
-      onMouseEnter={() => setIsPaused(true)}
-      onMouseLeave={() => setIsPaused(false)}
-      onTouchStart={() => setIsPaused(true)}
-      onTouchEnd={() => setIsPaused(false)}
-      aria-labelledby="equipment-departments-heading"
-    >
-      {/* CSS Keyframes for the active runway tab progress bar */}
-      <style>{`
-        @keyframes scene3BProgress {
-          from { transform: scaleX(0); }
-          to { transform: scaleX(1); }
-        }
-      `}</style>
-
-      <Container>
-        {/* Header Introduction */}
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-slate-200 mb-8 sm:mb-10">
-          <div>
-            <div className="flex items-center space-x-2 text-[10.5px] font-mono font-bold uppercase tracking-[0.2em] text-[#21409A] mb-1">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#ED1C24]" />
-              <span>02 / CLINICAL EQUIPMENT DIRECTORY</span>
-            </div>
-            <h2 id="equipment-departments-heading" className="text-2xl sm:text-3xl lg:text-4xl font-black uppercase tracking-tight text-[#0F172A]">
-              Core Healthcare Departments
-            </h2>
-          </div>
-
-          <Link
-            to="/products"
-            className="inline-flex items-center space-x-2 text-xs font-mono font-bold uppercase tracking-wider text-[#0F172A] hover:text-[#21409A] transition-colors py-1 group w-fit"
-          >
-            <span>VIEW COMPLETE CATALOGUE (27 UNITS)</span>
-            <span className="text-[#ED1C24] transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">
-              →
-            </span>
-          </Link>
-        </div>
-
-        {/* ========================================================
-            THE MAIN SPATIAL STAGE (NO OVERLAYS • 100% CLEAR VISIBILITY)
-            ======================================================== */}
-        <div className="border border-slate-200 bg-[#FAFCFE] rounded-xs overflow-hidden">
-          <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
-            
-            {/* Visual Column: Clear, High-Definition Photographic Display */}
-            <div className="lg:col-span-6 p-6 sm:p-8 lg:p-10 flex flex-col justify-between bg-white border-b lg:border-b-0 lg:border-r border-slate-200 relative">
-              {/* Technical Registration Crosshairs */}
-              <div className="absolute top-3 left-3 text-[10px] font-mono text-slate-300 select-none">+</div>
-              <div className="absolute top-3 right-3 text-[10px] font-mono text-slate-300 select-none">+</div>
-              <div className="absolute bottom-3 left-3 text-[10px] font-mono text-slate-300 select-none">+</div>
-              <div className="absolute bottom-3 right-3 text-[10px] font-mono text-slate-300 select-none">+</div>
-
-              {/* Top Meta Tag on the Visual */}
-              <div className="flex items-center justify-between text-xs font-mono text-slate-500 pb-3 border-b border-slate-100">
-                <span className="font-bold text-[#ED1C24]">{current.code} // REF SPEC</span>
-                <span className="text-[10.5px] uppercase text-emerald-600 font-semibold">{current.stock}</span>
-              </div>
-
-              {/* Crystal-Clear Product Image (100% Opacity • ZERO Washing-Out Overlays) */}
-              <div className="my-4 sm:my-6 flex items-center justify-center min-h-[240px] sm:min-h-[320px] lg:min-h-[360px] aspect-[4/3] overflow-hidden select-none">
-                <img
-                  src={current.image}
-                  alt={current.title}
-                  width="480"
-                  height="360"
-                  className={`w-full h-full object-contain transition-all duration-300 ${
-                    isTransitioning ? 'opacity-0 scale-95' : 'opacity-100 scale-100'
-                  }`}
-                  loading="eager"
-                />
-              </div>
-
-              {/* Bottom Caption Bar */}
-              <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-mono text-slate-400">
-                <span>AUTHENTIC EQUIPMENT RECORD</span>
-                <span className="text-[#0F172A] font-bold">KAMPALA CENTRAL WAREHOUSE</span>
-              </div>
-            </div>
-
-            {/* Editorial Dossier Column: In-Depth Narrative & Specifications */}
-            <div className="lg:col-span-6 p-6 sm:p-8 lg:p-10 flex flex-col justify-between space-y-6 bg-slate-50/50">
-              <div className="space-y-4">
-                {/* Zone Eyebrow */}
-                <div className="flex items-center space-x-2 text-xs font-mono font-bold text-[#ED1C24] uppercase tracking-[0.2em]">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#ED1C24]" />
-                  <span>ZONE {current.num} OF 04 • {current.code}</span>
-                </div>
-
-                {/* Department Title */}
-                <h3 className="text-2xl sm:text-3xl font-black uppercase text-[#0F172A] tracking-tight leading-tight">
-                  {current.title}
-                </h3>
-
-                {/* Clinical Role Subheading */}
-                <p className="text-xs sm:text-sm font-mono font-bold text-[#21409A] leading-snug">
-                  {current.role}
-                </p>
-
-                {/* Rich Editorial Narrative */}
-                <p className="text-sm text-slate-600 leading-relaxed font-normal">
-                  {current.desc}
-                </p>
-
-                {/* Structured Hardware Tags */}
-                <div className="pt-2 space-y-2">
-                  <span className="text-[10px] font-mono uppercase tracking-[0.18em] text-slate-400 font-bold block">
-                    CORE SUPPLIED HARDWARE:
-                  </span>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono text-slate-700">
-                    {current.specs.map((spec, i) => (
-                      <div
-                        key={i}
-                        className="p-2 bg-white border border-slate-200 rounded-xs flex items-center space-x-2 shadow-2xs"
-                      >
-                        <span className="text-[#ED1C24] font-bold">•</span>
-                        <span className="truncate">{spec}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </div>
-
-              {/* Direct Action Link */}
-              <div className="pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
-                <Link
-                  to={current.link}
-                  className="inline-flex items-center justify-center space-x-2 px-6 py-3.5 bg-[#21409A] hover:bg-[#1B3580] text-white text-xs font-mono font-bold uppercase tracking-wider transition-all shadow-xs rounded-xs"
-                >
-                  <span>EXPLORE {current.title.toUpperCase()} CATALOGUE</span>
-                  <span aria-hidden="true">→</span>
-                </Link>
-
-                <span className="text-[11px] font-mono text-slate-400 text-center sm:text-right">
-                  NDA Import Cleared &amp; Certified
-                </span>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-        {/* ========================================================
-            4-ZONE RUNWAY CONTROLLER (WITH ANIMATED LIVE PROGRESS BAR)
-            ======================================================== */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-slate-200 border-x border-b border-slate-200 bg-white">
-          {zones.map((zone, idx) => {
-            const isActive = selectedZone === idx;
-
-            return (
-              <button
-                key={zone.num}
-                type="button"
-                onClick={() => handleSelectZone(idx)}
-                className={`group relative p-4 sm:p-5 text-left transition-colors cursor-pointer overflow-hidden min-h-[64px] ${
-                  isActive ? 'bg-slate-50' : 'hover:bg-[#FAFCFE]'
-                }`}
-              >
-                {/* Live Animated Progress Bar for Active Tab */}
-                {isActive && (
-                  <div
-                    key={selectedZone}
-                    className="absolute top-0 left-0 right-0 h-[2.5px] bg-[#ED1C24] origin-left"
-                    style={{
-                      animation: isPaused
-                        ? 'none'
-                        : `scene3BProgress ${AUTOPLAY_INTERVAL}ms linear forwards`,
-                    }}
-                  />
-                )}
-
-                <div className="flex items-center justify-between text-xs font-mono mb-1">
-                  <span className={isActive ? 'text-[#ED1C24] font-bold' : 'text-slate-400'}>
-                    {zone.num}.
-                  </span>
-                  <span className="text-[9.5px] font-semibold uppercase text-slate-400">
-                    {zone.code}
-                  </span>
-                </div>
-
-                <h4 className="font-bold text-xs sm:text-sm text-[#0F172A] uppercase tracking-tight group-hover:text-[#21409A] transition-colors truncate">
-                  {zone.title}
-                </h4>
-              </button>
-            );
-          })}
-        </div>
-
-        {/* Ambient Acknowledgment of Other 5 Departments */}
-        <div className="mt-8 py-4 px-5 bg-slate-50 border border-slate-200 rounded-xs flex flex-col sm:flex-row items-center justify-between gap-3 text-xs font-mono text-slate-600">
-          <div className="flex items-center space-x-2">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#ED1C24]" />
-            <span>ALSO EQUIPPING: HOSPITAL FURNITURE • OPD • MATERNITY • UTILITY &amp; STERILIZATION</span>
-          </div>
-          <Link
-            to="/products"
-            className="text-[#21409A] font-bold uppercase tracking-wider hover:underline flex items-center space-x-1"
-          >
-            <span>FULL 9-DEPARTMENT REPOSITORY</span>
-            <span>→</span>
-          </Link>
-        </div>
-      </Container>
-    </section>
-  );
-}
-
-export default function Home({ onNavigate }) {
   return (
     <div>
       {/* Brand Transition Loader */}
       <LogoLoader duration={1600} />
 
-      {/* Editorial Medical Equipment Showcase Hero Section (Inspired by reference composition) */}
+      {/* Section 1: Hero */}
       <HomeHero />
 
       {/* ========================================================
-          SECTION 2: WHO WE ARE (HIGH-KEY CLINICAL SCENE & OPERATIONS LEDGER)
+          SECTION 2: WHO WE ARE (2-COLUMN SIDE-BY-SIDE SPLIT)
           ======================================================== */}
       <section
-        className="relative bg-white border-b border-slate-200 py-16 sm:py-20 lg:py-24 overflow-hidden"
+        className="bg-[#F8FAFC] border-b border-slate-200 py-20 sm:py-28"
         aria-labelledby="who-we-are-heading"
       >
-        {/* High-Key Clinical Panoramic Scene Backdrop */}
-        <div className="absolute inset-0 select-none pointer-events-none">
-          <img
-            src={envTheatreWideImg}
-            alt=""
-            className="w-full h-full object-cover object-center opacity-30"
-            loading="lazy"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-white via-white/85 to-transparent sm:via-white/80" />
-        </div>
-
-        <Container className="relative z-10">
-          <div className="max-w-2xl space-y-6">
-            {/* Monospace Eyebrow */}
-            <div className="flex items-center space-x-2 text-[11px] font-mono font-bold uppercase tracking-[0.2em] text-[#ED1C24]">
-              <span className="w-2 h-2 rounded-full bg-[#ED1C24]" aria-hidden="true" />
-              <span>WHO WE ARE • KAMPALA, UGANDA</span>
-            </div>
-
-            {/* Dominant Architectural Headline */}
-            <h2
-              id="who-we-are-heading"
-              className="text-3xl sm:text-4xl lg:text-5xl font-black uppercase text-[#0F172A] tracking-tight leading-[1.04]"
-            >
-              Equipping Healthcare. <br />
-              <span className="text-[#21409A]">Empowering Clinicians.</span>
-            </h2>
-
-            {/* Institutional Narrative */}
-            <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-normal">
-              FAB Medical Supplies Ltd. provides high-grade diagnostic and therapeutic technology to hospitals, specialized surgical centers, and diagnostic laboratories across Uganda. We manage the complete procurement lifecycle from import clearance to long-term preventative maintenance.
-            </p>
-
-            {/* Tripartite Integrated Operational Ledger */}
-            <div className="border border-slate-200 divide-y divide-slate-200 bg-white/95 backdrop-blur-xs rounded-xs shadow-xs">
-              <div className="p-4 flex items-start space-x-4">
-                <span className="font-mono font-bold text-xs text-[#21409A] pt-0.5">01.</span>
-                <div>
-                  <h3 className="text-xs font-mono font-bold uppercase text-[#0F172A]">Direct Equipment Supply</h3>
-                  <p className="text-xs text-slate-600 mt-0.5">Sourcing verified diagnostic and surgical apparatus from world-leading manufacturers conforming to ISO &amp; NDA guidelines.</p>
+        <div className="w-full max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-14">
+          <div className="grid grid-cols-1 lg:grid-cols-12 divide-y lg:divide-y-0 lg:divide-x divide-slate-200/90">
+            {/* Left Side (6 cols): Who We Are Narrative & CTA */}
+            <div className="lg:col-span-6 pb-14 lg:pb-0 lg:pr-14 xl:pr-20 flex flex-col justify-between space-y-8">
+              <div className="space-y-5">
+                <div className="flex items-center space-x-3">
+                  <span className="w-8 h-[2.5px] bg-[#21409A]" aria-hidden="true" />
+                  <span className="text-xs font-mono font-bold uppercase tracking-[0.22em] text-[#21409A]">
+                    Who We Are &bull; Kampala, Uganda
+                  </span>
                 </div>
+
+                <h2
+                  id="who-we-are-heading"
+                  className="text-3xl sm:text-4xl lg:text-[44px] font-bold text-[#111827] tracking-[0.01em] leading-[1.22] [word-spacing:0.06em]"
+                >
+                  Reliable Medical Supply. <br />
+                  Dedicated <span className="text-[#21409A]">Clinical Support.</span>
+                </h2>
+
+                <p className="text-base sm:text-lg text-slate-700 leading-[1.85] tracking-[0.01em] [word-spacing:0.04em] pt-1">
+                  FAB Medical Supplies Ltd. provides diagnostic and therapeutic equipment to hospitals, surgical centers, and laboratories across Uganda. From our central headquarters on Bombo Road, Kampala, we manage the complete equipment lifecycle from international sourcing and delivery to ongoing biomedical maintenance.
+                </p>
               </div>
 
-              <div className="p-4 flex items-start space-x-4">
-                <span className="font-mono font-bold text-xs text-[#21409A] pt-0.5">02.</span>
-                <div>
-                  <h3 className="text-xs font-mono font-bold uppercase text-[#0F172A]">Secure National Logistics</h3>
-                  <p className="text-xs text-slate-600 mt-0.5">Ensuring uninterrupted, cold-chain compliant delivery of sensitive medical equipment and diagnostic reagents across Uganda.</p>
-                </div>
-              </div>
-
-              <div className="p-4 flex items-start space-x-4">
-                <span className="font-mono font-bold text-xs text-[#21409A] pt-0.5">03.</span>
-                <div>
-                  <h3 className="text-xs font-mono font-bold uppercase text-[#0F172A]">On-Site Engineering</h3>
-                  <p className="text-xs text-slate-600 mt-0.5">Comprehensive commissioning, preventative maintenance, rapid calibration, and emergency technical call-outs from Bombo Road.</p>
-                </div>
+              <div className="pt-2 flex flex-wrap gap-4">
+                <Link
+                  to="/about"
+                  className="px-7 py-3.5 bg-[#21409A] hover:bg-[#1B3580] text-white text-sm font-semibold tracking-wide transition-colors"
+                >
+                  Learn More About FAB &rarr;
+                </Link>
+                <Link
+                  to="/services"
+                  className="px-7 py-3.5 bg-[#ED1C24] hover:bg-[#C8141B] text-white text-sm font-semibold tracking-wide transition-colors"
+                >
+                  Our Services
+                </Link>
               </div>
             </div>
 
-            {/* CTA Button */}
-            <div className="pt-2">
-              <Link
-                to="/about"
-                className="inline-flex items-center space-x-2 px-6 py-3.5 bg-[#0F172A] hover:bg-[#21409A] text-white text-xs font-mono font-bold uppercase tracking-wider transition-all shadow-xs rounded-xs"
-              >
-                <span>LEARN MORE ABOUT FAB</span>
-                <span aria-hidden="true">&rarr;</span>
-              </Link>
+            {/* Right Side (6 cols): Open Numbered Hairline Ledger */}
+            <div className="lg:col-span-6 pt-14 lg:pt-0 lg:pl-14 xl:pl-20 space-y-8">
+              <div className="space-y-4">
+                <div className="flex items-center space-x-3">
+                  <span className="w-8 h-[2.5px] bg-[#ED1C24]" aria-hidden="true" />
+                  <span className="text-xs font-mono font-bold uppercase tracking-[0.22em] text-[#ED1C24]">
+                    Core Capabilities
+                  </span>
+                </div>
+                <h3 className="text-2xl sm:text-3xl font-bold text-[#0F172A] tracking-normal leading-[1.3]">
+                  How We Support Facilities
+                </h3>
+              </div>
+
+              <div className="border-t border-slate-300 divide-y divide-slate-200">
+                {corePillars.map((item) => (
+                  <div key={item.num} className="py-6 sm:py-7 flex items-start space-x-5">
+                    <span className="text-xs font-mono font-black text-[#ED1C24] pt-1.5 shrink-0">
+                      {item.num}
+                    </span>
+                    <div className="space-y-2">
+                      <h4 className="text-base sm:text-[17px] font-bold text-[#0F172A] tracking-normal leading-snug">
+                        {item.title}
+                      </h4>
+                      <p className="text-[15px] sm:text-base text-slate-600 leading-[1.8] tracking-[0.01em] [word-spacing:0.04em]">
+                        {item.desc}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
-        </Container>
-
-        {/* Ambient Bottom Telemetry Strip */}
-        <div className="mt-12 sm:mt-16 border-t border-slate-200 bg-white/70 backdrop-blur-xs">
-          <Container>
-            <div className="grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-slate-200 py-3.5 text-xs font-mono text-slate-500">
-              <div className="py-1 sm:py-0 sm:pr-4 flex items-center justify-center sm:justify-start space-x-2">
-                <span className="font-bold text-[#21409A]">500+</span>
-                <span className="text-[11px] uppercase">FACILITIES SUPPLIED NATIONWIDE</span>
-              </div>
-              <div className="py-1 sm:py-0 sm:px-4 flex items-center justify-center space-x-2">
-                <span className="font-bold text-[#ED1C24]">09</span>
-                <span className="text-[11px] uppercase">CLINICAL DEPARTMENTS</span>
-              </div>
-              <div className="py-1 sm:py-0 sm:pl-4 flex items-center justify-center sm:justify-end space-x-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-600" aria-hidden="true" />
-                <span className="text-[11px] uppercase text-[#0F172A] font-semibold">48H REGIONAL DISPATCH</span>
-              </div>
-            </div>
-          </Container>
         </div>
       </section>
 
       {/* ========================================================
-          SECTION 3: CORE CLINICAL EQUIPMENT SCENE & RUNWAY DIRECTORY
+          SECTION 3: CLINICAL DEPARTMENTS WE EQUIP (CARDS MATCHING PRODUCTS PAGE)
           ======================================================== */}
-      <EquipmentDepartmentsScene />
+      <section
+        className="bg-white border-b border-slate-200 py-20 sm:py-28"
+        aria-labelledby="departments-heading"
+      >
+        <div className="w-full max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-14">
+          {/* Top Header Row */}
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-14">
+            <div className="space-y-4 max-w-2xl">
+              <div className="flex items-center space-x-3">
+                <span className="w-8 h-[2.5px] bg-[#ED1C24]" aria-hidden="true" />
+                <span className="text-xs font-mono font-bold uppercase tracking-[0.22em] text-[#21409A]">
+                  09 Clinical Departments
+                </span>
+              </div>
+              <h2
+                id="departments-heading"
+                className="text-3xl sm:text-4xl lg:text-[44px] font-bold text-[#111827] tracking-[0.01em] leading-[1.22] [word-spacing:0.06em]"
+              >
+                Clinical Departments <span className="text-[#21409A]">We Equip.</span>
+              </h2>
+            </div>
+
+            <div className="flex flex-wrap gap-4">
+              <Link
+                to="/products"
+                className="px-7 py-3.5 bg-[#21409A] hover:bg-[#1B3580] text-white text-sm font-semibold tracking-wide transition-colors"
+              >
+                View All Equipment &rarr;
+              </Link>
+              <Link
+                to="/contact"
+                className="px-7 py-3.5 bg-[#ED1C24] hover:bg-[#C8141B] text-white text-sm font-semibold tracking-wide transition-colors"
+              >
+                Request Quotation
+              </Link>
+            </div>
+          </div>
+
+          {/* 3x3 Grid of Cards Matching the Exact Products Page Card Architecture */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
+            {DEPARTMENTS.map((dept) => (
+              <Link
+                key={dept.id}
+                to={`/products/${dept.id}`}
+                className="group bg-white border border-slate-200 hover:border-[#21409A] transition-all duration-200 rounded-xs overflow-hidden shadow-xs hover:shadow-md flex flex-col"
+              >
+                {/* Top: 16:10 Equipment Photography Stage + Floating Pill (Matches ProductCard.jsx) */}
+                <div className="w-full aspect-[16/10] bg-white relative overflow-hidden border-b border-slate-100 select-none flex items-center justify-center p-6">
+                  <img
+                    src={dept.image}
+                    alt={dept.title}
+                    width="640"
+                    height="400"
+                    loading="lazy"
+                    decoding="async"
+                    className="max-w-full max-h-full w-auto h-auto object-contain object-center transition-transform duration-500 group-hover:scale-105"
+                  />
+
+                  {/* Floating Top-Left Pill with Red Dot */}
+                  <div className="absolute top-2.5 left-2.5 max-w-[85%] bg-white/95 backdrop-blur-xs border border-slate-200 px-2.5 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-[#21409A] flex items-center space-x-1.5 rounded-xs shadow-xs z-10">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#ED1C24] flex-shrink-0" aria-hidden="true" />
+                    <span className="truncate">{dept.tag}</span>
+                  </div>
+                </div>
+
+                {/* Middle: Bulleted Supplied Equipment List */}
+                <div className="px-5 pt-5 pb-3 flex-grow">
+                  <ul className="list-disc pl-5 space-y-2 text-[14.5px] text-[#1F2937] leading-[1.7] tracking-[0.01em] [word-spacing:0.04em]">
+                    {dept.items.map((item, i) => (
+                      <li key={i} className="pl-1">
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                {/* Bottom: Title & Solid Blue VIEW Action Bar (Exact Match to ProductCard.jsx Footer) */}
+                <div className="p-4 sm:p-5 border-t border-slate-100 flex items-center justify-between gap-4">
+                  <h3 className="font-bold text-[#0F172A] text-base sm:text-[17px] leading-[1.45] tracking-[0.015em] [word-spacing:0.08em] group-hover:text-[#21409A] transition-colors">
+                    {dept.title}
+                  </h3>
+
+                  <span className="flex-shrink-0 inline-flex items-center space-x-1 px-3 py-2 bg-[#21409A] group-hover:bg-[#1B3580] text-white text-[10.5px] sm:text-[11px] font-mono font-bold uppercase tracking-wider transition-colors shadow-xs rounded-xs">
+                    <span>VIEW</span>
+                    <span
+                      className="text-white font-bold transition-transform duration-200 group-hover:translate-x-0.5"
+                      aria-hidden="true"
+                    >
+                      &rarr;
+                    </span>
+                  </span>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* ========================================================
           SECTION 4: COMPLETE HEALTHCARE ECOSYSTEM SCENE
