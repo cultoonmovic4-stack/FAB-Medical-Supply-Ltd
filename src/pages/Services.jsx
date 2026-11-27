@@ -1,6 +1,5 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import Container from '../components/Container';
 
 // Authentic clinical assets
 import heroPhotoImg from '../assets/service-hero-photo.webp';
@@ -83,96 +82,79 @@ export default function Services() {
   return (
     <div className="bg-white min-h-screen text-[#0F172A] selection:bg-[#21409A] selection:text-white">
       {/* ========================================================
-          1. HERO: MINIMALIST ARCHITECTURAL BROADSHEET
+          1. HERO: ARCHITECTURAL SHOWCASE (MATCHING ABOUT & HOME)
           ======================================================== */}
       <section
-        className="relative bg-[#F8FAFC] border-b border-slate-300 pt-10 pb-12 sm:pt-14 sm:pb-16 lg:pt-16 lg:pb-20"
+        className="bg-white border-b border-slate-200 py-10 sm:py-16 lg:py-24"
         aria-labelledby="services-hero-heading"
       >
-        <Container>
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            {/* Left Column (Col 7): Concise Headline & Architectural Ledger */}
-            <div className="lg:col-span-7 space-y-6 text-center lg:text-left" data-aos="fade-right" data-aos-duration="800">
-              {/* Eyebrow */}
-              <div className="flex items-center justify-center lg:justify-start space-x-2 text-[11px] font-mono font-bold tracking-[0.25em] text-[#ED1C24] uppercase">
-                <span className="w-2 h-2 rounded-full bg-[#ED1C24]" aria-hidden="true" />
-                <span>SERVICES &amp; CAPABILITIES</span>
+        <div className="w-full max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-14">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 xl:gap-20 items-center">
+            
+            {/* Left Column (6 Cols): Typography & Solid Flat Action Buttons */}
+            <div
+              className="lg:col-span-6 space-y-5 sm:space-y-7"
+              data-aos="fade-right"
+              data-aos-duration="850"
+            >
+              <div className="flex items-center space-x-3">
+                <span className="w-8 h-[2.5px] bg-[#ED1C24]" aria-hidden="true" />
+                <span className="text-[11px] sm:text-xs font-mono font-bold tracking-[0.18em] sm:tracking-[0.22em] uppercase text-[#21409A]">
+                  SERVICES &bull; CLINICAL CAPABILITIES
+                </span>
               </div>
 
-              {/* Main Heading */}
               <h1
                 id="services-hero-heading"
-                className="text-3xl sm:text-4xl lg:text-[46px] font-black text-[#0F172A] tracking-tight uppercase leading-[1.06] text-center lg:text-left"
+                className="text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-bold text-[#111827] tracking-tight sm:tracking-[0.01em] leading-[1.22] sm:leading-[1.2]"
               >
-                CLINICAL SUPPLY &amp; <br />
-                <span className="text-[#21409A]">TECHNICAL SUPPORT</span>
+                Clinical supply &amp; <br className="hidden sm:inline" />
+                <span className="text-[#21409A]">technical support.</span>
               </h1>
 
-              {/* Punchy Minimal Description */}
-              <p className="text-sm sm:text-base text-slate-600 font-normal leading-relaxed max-w-xl mx-auto lg:mx-0 text-center lg:text-left">
-                End-to-end medical supply chain solutions across Uganda — from international procurement and
-                distribution to on-site clinical servicing and calibration.
+              <p className="text-base sm:text-lg text-slate-600 leading-[1.75] sm:leading-[1.85] max-w-xl">
+                End-to-end medical supply chain solutions across Uganda—from international procurement and secure nationwide dispatch to ongoing biomedical maintenance and calibration.
               </p>
 
-              {/* Architectural Micro-Workflow Strip */}
-              <div className="pt-2 text-center lg:text-left">
-                <div className="text-[10px] font-mono font-bold text-slate-400 uppercase tracking-widest mb-2 text-center lg:text-left">
-                  OPERATIONAL LIFECYCLE
-                </div>
-                <div className="grid grid-cols-2 sm:grid-cols-4 border border-slate-300 bg-white divide-x divide-y sm:divide-y-0 divide-slate-200">
-                  <div className="p-3">
-                    <span className="text-[10px] font-mono font-bold text-[#ED1C24] block">01</span>
-                    <span className="text-[11px] font-mono font-bold text-[#0F172A] tracking-wide uppercase block mt-0.5">
-                      PROCUREMENT
-                    </span>
-                  </div>
-                  <div className="p-3">
-                    <span className="text-[10px] font-mono font-bold text-[#ED1C24] block">02</span>
-                    <span className="text-[11px] font-mono font-bold text-[#0F172A] tracking-wide uppercase block mt-0.5">
-                      DISTRIBUTION
-                    </span>
-                  </div>
-                  <div className="p-3">
-                    <span className="text-[10px] font-mono font-bold text-[#ED1C24] block">03</span>
-                    <span className="text-[11px] font-mono font-bold text-[#0F172A] tracking-wide uppercase block mt-0.5">
-                      LOGISTICS
-                    </span>
-                  </div>
-                  <div className="p-3">
-                    <span className="text-[10px] font-mono font-bold text-[#ED1C24] block">04</span>
-                    <span className="text-[11px] font-mono font-bold text-[#0F172A] tracking-wide uppercase block mt-0.5">
-                      SERVICING
-                    </span>
-                  </div>
-                </div>
+              {/* Flat Rectangular Action Buttons in a Clean Horizontal Row */}
+              <div className="pt-2 grid grid-cols-2 sm:flex sm:flex-row items-center gap-2.5 sm:gap-4 w-full sm:w-auto">
+                <a
+                  href="#core-services-heading"
+                  className="px-3.5 sm:px-7 py-2.5 sm:py-3.5 bg-[#21409A] hover:bg-[#1B3580] text-white text-xs sm:text-sm font-semibold tracking-wide transition-colors inline-flex items-center justify-center space-x-1.5 sm:space-x-2 text-center truncate"
+                >
+                  <span>Our Services</span>
+                  <span aria-hidden="true">&darr;</span>
+                </a>
+                <Link
+                  to="/contact"
+                  className="px-3.5 sm:px-7 py-2.5 sm:py-3.5 bg-[#ED1C24] hover:bg-[#C8141B] text-white text-xs sm:text-sm font-semibold tracking-wide transition-colors text-center truncate"
+                >
+                  Request Quotation
+                </Link>
               </div>
             </div>
 
-            {/* Right Column (Col 5): Framed Authentic Clinical Photo */}
-            <div className="lg:col-span-5" data-aos="fade-left" data-aos-duration="850">
-              <div className="border border-slate-300 bg-white p-2 sm:p-2.5 shadow-sm">
-                <div className="relative aspect-[4/3] bg-slate-100 overflow-hidden">
-                  <img
-                    src={heroPhotoImg}
-                    alt="Clinical biomedical patient monitoring system in modern hospital facility"
-                    className="w-full h-full object-cover object-center block"
-                    width="768"
-                    height="576"
-                    fetchpriority="high"
-                    loading="eager"
-                  />
-                  <div className="absolute top-2 left-2 bg-[#0F172A]/90 text-white font-mono text-[9px] px-2 py-0.5 uppercase tracking-widest">
-                    FIG. 04 — CLINICAL HARDWARE
-                  </div>
-                </div>
-                <div className="flex items-center justify-between border-t border-slate-200 pt-2.5 mt-2 text-[10px] font-mono uppercase tracking-wider text-slate-500">
-                  <span>BIOMEDICAL CALIBRATION • KAMPALA</span>
-                  <span className="text-[#21409A] font-bold">VERIFIED</span>
-                </div>
+            {/* Right Column (6 Cols): Clean Static Card */}
+            <div
+              className="lg:col-span-6"
+              data-aos="fade-left"
+              data-aos-duration="850"
+            >
+              <div className="w-full aspect-[16/10] bg-white border border-slate-200 overflow-hidden rounded-xs shadow-xs">
+                <img
+                  src={heroPhotoImg}
+                  alt="Biomedical engineering technical maintenance and clinical hardware in Uganda"
+                  width="720"
+                  height="450"
+                  fetchpriority="high"
+                  decoding="async"
+                  className="w-full h-full object-cover object-center"
+                />
               </div>
             </div>
+
           </div>
-        </Container>
+        </div>
       </section>
 
       {/* ========================================================
@@ -182,9 +164,13 @@ export default function Services() {
         className="py-14 sm:py-18 lg:py-24 bg-white border-b border-slate-300"
         aria-labelledby="core-services-heading"
       >
-        <Container>
+        <div className="w-full max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-14">
           {/* Section Header */}
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 sm:mb-12 border-b border-slate-200 pb-6 text-center md:text-left">
+          <div
+            className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 sm:mb-12 border-b border-slate-200 pb-6 text-center md:text-left"
+            data-aos="fade-up"
+            data-aos-duration="750"
+          >
             <div className="space-y-2">
               <div className="flex items-center justify-center md:justify-start space-x-2 text-[11px] font-mono font-bold tracking-[0.22em] text-[#ED1C24] uppercase">
                 <span className="w-2 h-2 rounded-full bg-[#ED1C24]" aria-hidden="true" />
@@ -278,7 +264,7 @@ export default function Services() {
               </article>
             ))}
           </div>
-        </Container>
+        </div>
       </section>
 
       {/* ========================================================
@@ -288,7 +274,7 @@ export default function Services() {
         className="py-10 bg-[#F8FAFC] border-b border-slate-300"
         aria-labelledby="service-boundary-heading"
       >
-        <Container>
+        <div className="w-full max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-14">
           <div
             className="border-l-4 border-[#ED1C24] border-y border-r border-slate-300 bg-white p-6 sm:p-7 shadow-sm"
             data-aos="fade-up"
@@ -318,7 +304,7 @@ export default function Services() {
               </div>
             </div>
           </div>
-        </Container>
+        </div>
       </section>
     </div>
   );

@@ -26,7 +26,11 @@ html {
 }
 
 /* Prevent horizontal scroll from AOS offscreen animations without breaking sticky headers */
-main {
+html, body {
+  overflow-x: clip;
+}
+
+#root, main {
   overflow-x: clip;
 }
 

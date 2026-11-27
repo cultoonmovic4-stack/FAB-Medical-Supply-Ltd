@@ -158,44 +158,48 @@ export default function Home({ onNavigate }) {
           SECTION 2: WHO WE ARE (2-COLUMN SIDE-BY-SIDE SPLIT)
           ======================================================== */}
       <section
-        className="bg-[#F8FAFC] border-b border-slate-200 py-20 sm:py-28"
+        className="bg-[#F8FAFC] border-b border-slate-200 py-12 sm:py-16 lg:py-24"
         aria-labelledby="who-we-are-heading"
       >
         <div className="w-full max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 divide-y lg:divide-y-0 lg:divide-x divide-slate-200/90">
             {/* Left Side (6 cols): Who We Are Narrative & CTA */}
-            <div className="lg:col-span-6 pb-14 lg:pb-0 lg:pr-14 xl:pr-20 flex flex-col justify-between space-y-8">
-              <div className="space-y-5">
+            <div
+              className="lg:col-span-6 pb-8 lg:pb-0 lg:pr-14 xl:pr-20 flex flex-col justify-between space-y-6 sm:space-y-8"
+              data-aos="fade-right"
+              data-aos-duration="800"
+            >
+              <div className="space-y-4 sm:space-y-5">
                 <div className="flex items-center space-x-3">
                   <span className="w-8 h-[2.5px] bg-[#21409A]" aria-hidden="true" />
-                  <span className="text-xs font-mono font-bold uppercase tracking-[0.22em] text-[#21409A]">
+                  <span className="text-[11px] sm:text-xs font-mono font-bold uppercase tracking-[0.18em] sm:tracking-[0.22em] text-[#21409A]">
                     Who We Are &bull; Kampala, Uganda
                   </span>
                 </div>
 
                 <h2
                   id="who-we-are-heading"
-                  className="text-3xl sm:text-4xl lg:text-[44px] font-bold text-[#111827] tracking-[0.01em] leading-[1.22] [word-spacing:0.06em]"
+                  className="text-2xl sm:text-3xl lg:text-[44px] font-bold text-[#111827] tracking-tight sm:tracking-[0.01em] leading-[1.25] sm:leading-[1.22]"
                 >
-                  Reliable Medical Supply. <br />
+                  Reliable Medical Supply. <br className="hidden sm:inline" />
                   Dedicated <span className="text-[#21409A]">Clinical Support.</span>
                 </h2>
 
-                <p className="text-base sm:text-lg text-slate-700 leading-[1.85] tracking-[0.01em] [word-spacing:0.04em] pt-1">
+                <p className="text-base sm:text-lg text-slate-700 leading-[1.75] sm:leading-[1.85] pt-1">
                   FAB Medical Supplies Ltd. provides diagnostic and therapeutic equipment to hospitals, surgical centers, and laboratories across Uganda. From our central headquarters on Bombo Road, Kampala, we manage the complete equipment lifecycle from international sourcing and delivery to ongoing biomedical maintenance.
                 </p>
               </div>
 
-              <div className="pt-2 flex flex-wrap gap-4">
+              <div className="pt-2 grid grid-cols-2 sm:flex sm:flex-row items-center gap-2.5 sm:gap-4 w-full sm:w-auto">
                 <Link
                   to="/about"
-                  className="px-7 py-3.5 bg-[#21409A] hover:bg-[#1B3580] text-white text-sm font-semibold tracking-wide transition-colors"
+                  className="px-3.5 sm:px-7 py-2.5 sm:py-3.5 bg-[#21409A] hover:bg-[#1B3580] text-white text-xs sm:text-sm font-semibold tracking-wide transition-colors text-center truncate"
                 >
                   Learn More About FAB &rarr;
                 </Link>
                 <Link
                   to="/services"
-                  className="px-7 py-3.5 bg-[#ED1C24] hover:bg-[#C8141B] text-white text-sm font-semibold tracking-wide transition-colors"
+                  className="px-3.5 sm:px-7 py-2.5 sm:py-3.5 bg-[#ED1C24] hover:bg-[#C8141B] text-white text-xs sm:text-sm font-semibold tracking-wide transition-colors text-center truncate"
                 >
                   Our Services
                 </Link>
@@ -203,30 +207,40 @@ export default function Home({ onNavigate }) {
             </div>
 
             {/* Right Side (6 cols): Open Numbered Hairline Ledger */}
-            <div className="lg:col-span-6 pt-14 lg:pt-0 lg:pl-14 xl:pl-20 space-y-8">
-              <div className="space-y-4">
+            <div
+              className="lg:col-span-6 pt-8 lg:pt-0 lg:pl-14 xl:pl-20 space-y-6 sm:space-y-8"
+              data-aos="fade-left"
+              data-aos-duration="800"
+            >
+              <div className="space-y-3 sm:space-y-4">
                 <div className="flex items-center space-x-3">
                   <span className="w-8 h-[2.5px] bg-[#ED1C24]" aria-hidden="true" />
-                  <span className="text-xs font-mono font-bold uppercase tracking-[0.22em] text-[#ED1C24]">
+                  <span className="text-[11px] sm:text-xs font-mono font-bold uppercase tracking-[0.18em] sm:tracking-[0.22em] text-[#ED1C24]">
                     Core Capabilities
                   </span>
                 </div>
-                <h3 className="text-2xl sm:text-3xl font-bold text-[#0F172A] tracking-normal leading-[1.3]">
+                <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold text-[#0F172A] leading-snug">
                   How We Support Facilities
                 </h3>
               </div>
 
               <div className="border-t border-slate-300 divide-y divide-slate-200">
-                {corePillars.map((item) => (
-                  <div key={item.num} className="py-6 sm:py-7 flex items-start space-x-5">
-                    <span className="text-xs font-mono font-black text-[#ED1C24] pt-1.5 shrink-0">
+                {corePillars.map((item, idx) => (
+                  <div
+                    key={item.num}
+                    className="py-4 sm:py-6 flex items-start space-x-4 sm:space-x-5"
+                    data-aos="fade-up"
+                    data-aos-duration="600"
+                    data-aos-delay={idx * 100}
+                  >
+                    <span className="text-xs font-mono font-black text-[#ED1C24] pt-1 shrink-0">
                       {item.num}
                     </span>
-                    <div className="space-y-2">
-                      <h4 className="text-base sm:text-[17px] font-bold text-[#0F172A] tracking-normal leading-snug">
+                    <div className="space-y-1 sm:space-y-2">
+                      <h4 className="text-base sm:text-[17px] font-bold text-[#0F172A] leading-snug">
                         {item.title}
                       </h4>
-                      <p className="text-[15px] sm:text-base text-slate-600 leading-[1.8] tracking-[0.01em] [word-spacing:0.04em]">
+                      <p className="text-sm sm:text-base text-slate-600 leading-[1.65] sm:leading-[1.8]">
                         {item.desc}
                       </p>
                     </div>
@@ -239,40 +253,44 @@ export default function Home({ onNavigate }) {
       </section>
 
       {/* ========================================================
-          SECTION 3: CLINICAL DEPARTMENTS WE EQUIP (CARDS MATCHING PRODUCTS PAGE)
+          SECTION 3: CLINICAL DEPARTMENTS WE EQUIP
           ======================================================== */}
       <section
-        className="bg-white border-b border-slate-200 py-20 sm:py-28"
+        className="bg-white border-b border-slate-200 py-12 sm:py-16 lg:py-24"
         aria-labelledby="departments-heading"
       >
         <div className="w-full max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-14">
-          {/* Top Header Row */}
-          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-14">
-            <div className="space-y-4 max-w-2xl">
+          {/* Top Header Row with Horizontal Action Buttons */}
+          <div
+            className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 lg:pb-14"
+            data-aos="fade-up"
+            data-aos-duration="750"
+          >
+            <div className="space-y-3 sm:space-y-4 max-w-2xl">
               <div className="flex items-center space-x-3">
                 <span className="w-8 h-[2.5px] bg-[#ED1C24]" aria-hidden="true" />
-                <span className="text-xs font-mono font-bold uppercase tracking-[0.22em] text-[#21409A]">
+                <span className="text-[11px] sm:text-xs font-mono font-bold uppercase tracking-[0.18em] sm:tracking-[0.22em] text-[#21409A]">
                   09 Clinical Departments
                 </span>
               </div>
               <h2
                 id="departments-heading"
-                className="text-3xl sm:text-4xl lg:text-[44px] font-bold text-[#111827] tracking-[0.01em] leading-[1.22] [word-spacing:0.06em]"
+                className="text-2xl sm:text-3xl lg:text-[44px] font-bold text-[#111827] tracking-tight sm:tracking-[0.01em] leading-[1.25] sm:leading-[1.22]"
               >
                 Clinical Departments <span className="text-[#21409A]">We Equip.</span>
               </h2>
             </div>
 
-            <div className="flex flex-wrap gap-4">
+            <div className="grid grid-cols-2 sm:flex sm:flex-row items-center gap-2.5 sm:gap-4 w-full sm:w-auto shrink-0">
               <Link
                 to="/products"
-                className="px-7 py-3.5 bg-[#21409A] hover:bg-[#1B3580] text-white text-sm font-semibold tracking-wide transition-colors"
+                className="px-3 sm:px-7 py-2.5 sm:py-3.5 bg-[#21409A] hover:bg-[#1B3580] text-white text-xs sm:text-sm font-semibold tracking-wide transition-colors text-center truncate"
               >
                 View All Equipment &rarr;
               </Link>
               <Link
                 to="/contact"
-                className="px-7 py-3.5 bg-[#ED1C24] hover:bg-[#C8141B] text-white text-sm font-semibold tracking-wide transition-colors"
+                className="px-3 sm:px-7 py-2.5 sm:py-3.5 bg-[#ED1C24] hover:bg-[#C8141B] text-white text-xs sm:text-sm font-semibold tracking-wide transition-colors text-center truncate"
               >
                 Request Quotation
               </Link>
@@ -281,14 +299,17 @@ export default function Home({ onNavigate }) {
 
           {/* 3x3 Grid of Cards Matching the Exact Products Page Card Architecture */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
-            {DEPARTMENTS.map((dept) => (
+            {DEPARTMENTS.map((dept, idx) => (
               <Link
                 key={dept.id}
                 to={`/products/${dept.id}`}
                 className="group bg-white border border-slate-200 hover:border-[#21409A] transition-all duration-200 rounded-xs overflow-hidden shadow-xs hover:shadow-md flex flex-col"
+                data-aos="fade-up"
+                data-aos-duration="650"
+                data-aos-delay={(idx % 3) * 100}
               >
                 {/* Top: 16:10 Equipment Photography Stage + Floating Pill (Matches ProductCard.jsx) */}
-                <div className="w-full aspect-[16/10] bg-white relative overflow-hidden border-b border-slate-100 select-none flex items-center justify-center p-6">
+                <div className="w-full aspect-[16/10] bg-white relative overflow-hidden border-b border-slate-100 select-none flex items-center justify-center p-5 sm:p-6">
                   <img
                     src={dept.image}
                     alt={dept.title}
@@ -308,7 +329,7 @@ export default function Home({ onNavigate }) {
 
                 {/* Middle: Bulleted Supplied Equipment List */}
                 <div className="px-5 pt-5 pb-3 flex-grow">
-                  <ul className="list-disc pl-5 space-y-2 text-[14.5px] text-[#1F2937] leading-[1.7] tracking-[0.01em] [word-spacing:0.04em]">
+                  <ul className="list-disc pl-5 space-y-2 text-[14.5px] text-[#1F2937] leading-[1.7]">
                     {dept.items.map((item, i) => (
                       <li key={i} className="pl-1">
                         {item}
@@ -319,7 +340,7 @@ export default function Home({ onNavigate }) {
 
                 {/* Bottom: Title & Solid Blue VIEW Action Bar (Exact Match to ProductCard.jsx Footer) */}
                 <div className="p-4 sm:p-5 border-t border-slate-100 flex items-center justify-between gap-4">
-                  <h3 className="font-bold text-[#0F172A] text-base sm:text-[17px] leading-[1.45] tracking-[0.015em] [word-spacing:0.08em] group-hover:text-[#21409A] transition-colors">
+                  <h3 className="font-bold text-[#0F172A] text-base sm:text-[17px] leading-[1.45] group-hover:text-[#21409A] transition-colors">
                     {dept.title}
                   </h3>
 

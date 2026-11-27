@@ -57,66 +57,88 @@ const SECTORS = [
 export function CompleteHealthcareEcosystemScene() {
   return (
     <section
-      className="bg-[#F8FAFC] border-b border-slate-200 py-20 sm:py-28"
+      className="bg-[#F8FAFC] border-b border-slate-200 py-12 sm:py-16 lg:py-24"
       aria-labelledby="who-we-serve-heading"
     >
       <div className="w-full max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-14">
-        {/* Header */}
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-14">
-          <div className="space-y-4 max-w-2xl">
+        {/* Header with Horizontal Action Buttons */}
+        <div
+          className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 lg:pb-14"
+          data-aos="fade-up"
+          data-aos-duration="750"
+        >
+          <div className="space-y-3 sm:space-y-4 max-w-2xl">
             <div className="flex items-center space-x-3">
               <span className="w-8 h-[2.5px] bg-[#ED1C24]" aria-hidden="true" />
-              <span className="text-xs font-mono font-bold uppercase tracking-[0.22em] text-[#21409A]">
+              <span className="text-[11px] sm:text-xs font-mono font-bold uppercase tracking-[0.18em] sm:tracking-[0.22em] text-[#21409A]">
                 Who We Serve
               </span>
             </div>
             <h2
               id="who-we-serve-heading"
-              className="text-3xl sm:text-4xl lg:text-[44px] font-bold text-[#111827] tracking-[0.01em] leading-[1.22] [word-spacing:0.06em]"
+              className="text-2xl sm:text-3xl lg:text-[44px] font-bold text-[#111827] tracking-tight sm:tracking-[0.01em] leading-[1.25] sm:leading-[1.22]"
             >
               Supporting Healthcare <span className="text-[#21409A]">Across Uganda.</span>
             </h2>
           </div>
 
-          <div className="flex flex-wrap gap-4 shrink-0">
+          <div className="grid grid-cols-2 sm:flex sm:flex-row items-center gap-2.5 sm:gap-4 w-full sm:w-auto shrink-0">
             <Link
               to="/who-we-serve"
-              className="px-7 py-3.5 bg-[#21409A] hover:bg-[#1B3580] text-white text-sm font-semibold tracking-wide transition-colors"
+              className="px-3 sm:px-7 py-2.5 sm:py-3.5 bg-[#21409A] hover:bg-[#1B3580] text-white text-xs sm:text-sm font-semibold tracking-wide transition-colors text-center truncate"
             >
               Explore Who We Serve &rarr;
             </Link>
             <Link
               to="/contact"
-              className="px-7 py-3.5 bg-[#ED1C24] hover:bg-[#C8141B] text-white text-sm font-semibold tracking-wide transition-colors"
+              className="px-3 sm:px-7 py-2.5 sm:py-3.5 bg-[#ED1C24] hover:bg-[#C8141B] text-white text-xs sm:text-sm font-semibold tracking-wide transition-colors text-center truncate"
             >
               Request Quotation
             </Link>
           </div>
         </div>
 
-        {/* Horizontal Sector Rows */}
+        {/* Horizontal Sector Rows (Photo at Top on Mobile) */}
         <div className="border-t border-slate-300 divide-y divide-slate-200">
-          {SECTORS.map((sector) => (
+          {SECTORS.map((sector, idx) => (
             <div
               key={sector.num}
-              className="py-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center"
+              className="py-6 sm:py-8 lg:py-10 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 lg:gap-12 items-center"
+              data-aos="fade-up"
+              data-aos-duration="700"
+              data-aos-delay={idx * 80}
             >
+              {/* Photo: Displayed first on mobile for immediate visual recognition */}
+              <div className="order-1 lg:order-3 lg:col-span-3">
+                <Link
+                  to="/who-we-serve"
+                  className="block w-full aspect-[16/10] bg-white border border-slate-200 overflow-hidden group rounded-xs shadow-xs"
+                >
+                  <img
+                    src={sector.image}
+                    alt={sector.alt}
+                    loading="lazy"
+                    className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  />
+                </Link>
+              </div>
+
               {/* Zone 1: Number, Title & Summary */}
-              <div className="lg:col-span-4 space-y-2.5">
+              <div className="order-2 lg:order-1 lg:col-span-4 space-y-2">
                 <span className="text-xs font-mono font-black text-[#ED1C24] block">
                   {sector.num}
                 </span>
-                <h3 className="text-2xl font-bold text-[#111827] tracking-[0.015em] [word-spacing:0.08em] leading-snug">
+                <h3 className="text-xl sm:text-2xl font-bold text-[#111827] leading-snug">
                   {sector.title}
                 </h3>
-                <p className="text-[15px] text-slate-600 leading-[1.8] tracking-[0.01em] [word-spacing:0.04em]">
+                <p className="text-sm sm:text-[15px] text-slate-600 leading-[1.65] sm:leading-[1.8]">
                   {sector.summary}
                 </p>
               </div>
 
               {/* Zone 2: Short Equipment Bullets */}
-              <div className="lg:col-span-5 lg:border-l lg:border-slate-200 lg:pl-10 space-y-4">
-                <ul className="list-disc pl-5 space-y-2 text-[15px] text-[#1F2937] leading-[1.75] tracking-[0.01em] [word-spacing:0.04em]">
+              <div className="order-3 lg:order-2 lg:col-span-5 lg:border-l lg:border-slate-200 lg:pl-10 space-y-3 sm:space-y-4">
+                <ul className="list-disc pl-5 space-y-1.5 sm:space-y-2 text-sm sm:text-[15px] text-[#1F2937] leading-[1.65] sm:leading-[1.75]">
                   {sector.bullets.map((b, i) => (
                     <li key={i} className="pl-1">
                       {b}
@@ -129,21 +151,6 @@ export function CompleteHealthcareEcosystemScene() {
                 >
                   <span>Explore</span>
                   <span>&rarr;</span>
-                </Link>
-              </div>
-
-              {/* Zone 3: Sector Photograph */}
-              <div className="lg:col-span-3">
-                <Link
-                  to="/who-we-serve"
-                  className="block w-full aspect-[16/10] bg-white border border-slate-200 overflow-hidden group"
-                >
-                  <img
-                    src={sector.image}
-                    alt={sector.alt}
-                    loading="lazy"
-                    className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  />
                 </Link>
               </div>
             </div>

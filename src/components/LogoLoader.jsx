@@ -92,8 +92,8 @@ export default function LogoLoader({
       {/* Main Center Content */}
       <div className="relative z-10 flex flex-col items-center justify-center px-6 max-w-md w-full text-center">
         
-        {/* FAB Logo Card — Sharp, Solid, Clean */}
-        <div className="bg-white p-6 sm:p-7 rounded-2xl border border-slate-200/90 shadow-2xl flex items-center justify-center mb-8">
+        {/* FAB Logo Card — Sharp, Solid, Clean (Refined Compact Scale) */}
+        <div className="bg-white p-3.5 sm:p-4 rounded-xl border border-slate-200/90 shadow-xl flex items-center justify-center mb-5">
           <picture>
             <source srcSet={fabLogoWebp} type="image/webp" />
             <img
@@ -101,13 +101,13 @@ export default function LogoLoader({
               alt="FAB Medical Supplies Ltd."
               width="100"
               height="103"
-              className="h-20 sm:h-24 w-auto object-contain block drop-shadow-sm"
+              className="h-10 sm:h-12 w-auto object-contain block drop-shadow-xs"
             />
           </picture>
         </div>
 
         {/* Small Solid Circulating Ring Spinner (Non-transparent, High-Contrast) */}
-        <div className="w-9 h-9 sm:w-10 sm:h-10 flex items-center justify-center mb-6">
+        <div className="w-7 h-7 sm:w-8 sm:h-8 flex items-center justify-center mb-4">
           <svg
             className="w-full h-full animate-spin"
             viewBox="0 0 36 36"

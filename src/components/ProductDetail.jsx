@@ -191,7 +191,7 @@ export default function ProductDetail({ product, onBack, onSelectProduct }) {
         <WideContainer>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 xl:gap-20 items-start">
             {/* Left Side (6 cols): Large Full-Width Product Photo Stage */}
-            <div className="lg:col-span-6">
+            <div className="lg:col-span-6" data-aos="fade-right" data-aos-duration="750">
               <div className="w-full bg-[#F8FAFC] p-3 sm:p-6 flex items-center justify-center min-h-[380px] sm:min-h-[500px] lg:min-h-[580px]">
                 {product.image ? (
                   <img
@@ -209,7 +209,7 @@ export default function ProductDetail({ product, onBack, onSelectProduct }) {
             </div>
 
             {/* Right Side (6 cols): Product Name First -> Product Highlights -> Actions (No Description) */}
-            <div className="lg:col-span-6 space-y-8">
+            <div className="lg:col-span-6 space-y-8" data-aos="fade-left" data-aos-duration="750">
               {/* Product Name First */}
               <h1
                 tabIndex={-1}
@@ -254,7 +254,7 @@ export default function ProductDetail({ product, onBack, onSelectProduct }) {
         <WideContainer>
           <div className="grid grid-cols-1 lg:grid-cols-12 divide-y lg:divide-y-0 lg:divide-x divide-slate-200/90">
             {/* Left Side (6 cols): How It Works + 3-Step Spine */}
-            <div className="lg:col-span-6 pb-14 lg:pb-0 lg:pr-14 xl:pr-20 space-y-10">
+            <div className="lg:col-span-6 pb-14 lg:pb-0 lg:pr-14 xl:pr-20 space-y-10" data-aos="fade-up" data-aos-duration="750">
               <div className="space-y-4">
                 <div className="flex items-center space-x-3">
                   <span className="w-8 h-[2.5px] bg-[#21409A]" />
@@ -287,7 +287,7 @@ export default function ProductDetail({ product, onBack, onSelectProduct }) {
             </div>
 
             {/* Right Side (6 cols): What It Is Used For — Open Hairline Ledger */}
-            <div className="lg:col-span-6 pt-14 lg:pt-0 lg:pl-14 xl:pl-20 space-y-8">
+            <div className="lg:col-span-6 pt-14 lg:pt-0 lg:pl-14 xl:pl-20 space-y-8" data-aos="fade-up" data-aos-duration="750" data-aos-delay="100">
               <div className="space-y-4">
                 <div className="flex items-center space-x-3">
                   <span className="w-8 h-[2.5px] bg-[#ED1C24]" />

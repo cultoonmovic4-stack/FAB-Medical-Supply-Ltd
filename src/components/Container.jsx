@@ -7,7 +7,7 @@ import React from 'react';
 export default function Container({ children, className = '', ...props }) {
   return (
     <div
-      className={`max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 ${className}`}
+      className={`w-full max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-14 ${className}`}
       {...props}
     >
       {children}

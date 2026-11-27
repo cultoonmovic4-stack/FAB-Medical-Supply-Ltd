@@ -10,531 +10,451 @@ import serviceSalesImg from '../assets/about/about-service-sales.webp';
 import serviceDeliveryImg from '../assets/about/about-service-delivery.webp';
 import serviceRepairTechImg from '../assets/about/about-service-repair.webp';
 
+const WHO_WE_ARE_PILLARS = [
+  {
+    num: '01',
+    title: 'Direct Equipment Supply',
+    desc: 'Sourcing verified diagnostic and surgical apparatus from world-leading manufacturers conforming to ISO and NDA guidelines.',
+  },
+  {
+    num: '02',
+    title: 'Secure National Logistics',
+    desc: 'Ensuring uninterrupted, cold-chain compliant delivery of sensitive medical equipment and diagnostic reagents across Uganda.',
+  },
+  {
+    num: '03',
+    title: 'On-Site Engineering',
+    desc: 'Comprehensive commissioning, preventative maintenance, rapid calibration, and responsive technical support from Bombo Road.',
+  },
+];
+
+const CORPORATE_PILLARS = [
+  {
+    num: '01',
+    tag: 'Clinical Suitability',
+    title: 'Vetted Clinical Suitability',
+    summary: 'Diagnostic and clinical systems selected for accuracy, durability, and straightforward daily operation by medical staff.',
+    bullets: [
+      'Conforming to ISO 13485 & Uganda NDA regulatory guidelines',
+      'Evaluated for tropical power resilience and local hospital workloads',
+      'Standardized interfaces to reduce clinical operating errors',
+    ],
+    image: heroMicroscopeDeskImg,
+    alt: 'Scientific laboratory microscope desk with diagnostic research instruments',
+  },
+  {
+    num: '02',
+    tag: 'Supply Continuity',
+    title: 'Uninterrupted Supply Continuity',
+    summary: 'Reliable stock continuity for diagnostic reagents, test kits, and surgical consumables so clinical operations never stall.',
+    bullets: [
+      'Central warehousing on Bombo Road, Kampala',
+      'Scheduled national delivery routes across all regions of Uganda',
+      'Buffer inventory management for critical reagents and packs',
+    ],
+    image: companyControlSuiteImg,
+    alt: 'Modern clinical diagnostic imaging and hybrid surgical control suite',
+  },
+  {
+    num: '03',
+    tag: 'Biomedical Care',
+    title: 'Technical Accountability',
+    summary: 'Post-handover preventative maintenance, calibration, and responsive biomedical repair dedicated to supplied equipment.',
+    bullets: [
+      'Factory-certified local biomedical engineers based in Kampala',
+      'Rapid on-site emergency troubleshooting and calibration',
+      'Original spare parts inventory and preventative service contracts',
+    ],
+    image: companyWardInteriorImg,
+    alt: 'Hospital inpatient recovery ward room equipped with clinical beds',
+  },
+];
+
+const WORKFLOW_STEPS = [
+  {
+    step: '01',
+    phase: 'Sourcing & Importation',
+    title: 'Procurement & Supply',
+    desc: 'Direct manufacturer partnerships across Europe and Asia, vetting medical equipment for ISO standards, NDA compliance, and tropical climate durability.',
+    bullets: ['ISO 13485 certified factories', 'NDA regulatory clearance', 'Pre-shipment batch testing'],
+    tag: 'Sourcing',
+    image: serviceProcurementImg,
+    alt: 'Direct procurement and international sourcing of verified medical equipment',
+  },
+  {
+    step: '02',
+    phase: 'Clinical Consultation',
+    title: 'Specification Matching',
+    desc: 'Collaborative facility assessments to align equipment specifications, power profiles, and throughput capacity with your clinical workload.',
+    bullets: ['Caseload volume analysis', 'Power & spatial matching', 'Transparent itemized quotes'],
+    tag: 'Consultation',
+    image: serviceSalesImg,
+    alt: 'Clinical consultation and equipment specification matching for healthcare providers',
+  },
+  {
+    step: '03',
+    phase: 'National Logistics',
+    title: 'Safe Nationwide Delivery',
+    desc: 'Dedicated cold-chain and shock-protected transit from our Bombo Road warehouse directly to healthcare facilities across all regions of Uganda.',
+    bullets: ['Temperature-controlled transit', 'Secure palletized handling', 'On-site facility handover'],
+    tag: 'Logistics',
+    image: serviceDeliveryImg,
+    alt: 'Nationwide medical logistics and secure hospital delivery across Uganda',
+  },
+  {
+    step: '04',
+    phase: 'Technical Support',
+    title: 'Service & Maintenance',
+    desc: 'Factory-certified biomedical engineering support providing commissioning, calibration, emergency repair, and preventative service contracts.',
+    bullets: ['Certified biomedical team', 'On-site emergency repair', 'Genuine spare parts inventory'],
+    tag: 'Aftercare',
+    image: serviceRepairTechImg,
+    alt: 'Biomedical engineering service and preventative medical equipment repair',
+  },
+];
+
 export default function About() {
   return (
     <div>
       {/* Section 1: Hero Section — Architectural Showcase matching Home & Product Detail */}
       <section
-        className="bg-white border-b border-slate-200 py-14 sm:py-20 lg:py-24"
+        className="bg-white border-b border-slate-200 py-10 sm:py-16 lg:py-24"
         aria-labelledby="about-hero-heading"
       >
         <div className="w-full max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-14">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 xl:gap-20 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 xl:gap-20 items-center">
             
             {/* Left Column (6 Cols): Typography & Solid Flat Action Buttons */}
-            <div className="lg:col-span-6 space-y-7">
+            <div
+              className="lg:col-span-6 space-y-5 sm:space-y-7"
+              data-aos="fade-right"
+              data-aos-duration="850"
+            >
               <div className="flex items-center space-x-3">
                 <span className="w-8 h-[2.5px] bg-[#ED1C24]" aria-hidden="true" />
-                <span className="text-xs font-mono font-bold tracking-[0.22em] uppercase text-[#21409A]">
+                <span className="text-[11px] sm:text-xs font-mono font-bold tracking-[0.18em] sm:tracking-[0.22em] uppercase text-[#21409A]">
                   FAB MEDICAL SUPPLIES &bull; UGANDA
                 </span>
               </div>
 
               <h1
                 id="about-hero-heading"
-                className="text-4xl sm:text-5xl lg:text-[54px] font-bold text-[#111827] tracking-[0.01em] leading-[1.2] [word-spacing:0.06em]"
+                className="text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-bold text-[#111827] tracking-tight sm:tracking-[0.01em] leading-[1.22] sm:leading-[1.2]"
               >
                 Equipping healthcare with <br className="hidden sm:inline" />
                 <span className="text-[#21409A]">clinical certainty.</span>
               </h1>
 
-              <p className="text-base sm:text-lg text-slate-600 leading-[1.85] tracking-[0.01em] [word-spacing:0.05em] max-w-xl">
+              <p className="text-base sm:text-lg text-slate-600 leading-[1.75] sm:leading-[1.85] max-w-xl">
                 We support hospitals, diagnostic laboratories, and medical practices across Uganda with vetted clinical technology—bridging global standards with frontline healthcare delivery.
               </p>
 
-              {/* Flat Rectangular Action Buttons Matching Home & Product Details */}
-              <div className="pt-2 flex flex-wrap items-center gap-4">
+              {/* Flat Rectangular Action Buttons in a Clean Horizontal Row */}
+              <div className="pt-2 grid grid-cols-2 sm:flex sm:flex-row items-center gap-2.5 sm:gap-4 w-full sm:w-auto">
                 <a
-                  href="#the-company-heading"
-                  className="px-7 py-3.5 bg-[#21409A] hover:bg-[#1B3580] text-white text-sm font-semibold tracking-wide transition-colors inline-flex items-center space-x-2"
+                  href="#who-we-are-heading"
+                  className="px-3.5 sm:px-7 py-2.5 sm:py-3.5 bg-[#21409A] hover:bg-[#1B3580] text-white text-xs sm:text-sm font-semibold tracking-wide transition-colors inline-flex items-center justify-center space-x-1.5 sm:space-x-2 text-center truncate"
                 >
                   <span>Read Our Story</span>
                   <span aria-hidden="true">&darr;</span>
                 </a>
                 <Link
                   to="/contact"
-                  className="px-7 py-3.5 bg-[#ED1C24] hover:bg-[#C8141B] text-white text-sm font-semibold tracking-wide transition-colors"
+                  className="px-3.5 sm:px-7 py-2.5 sm:py-3.5 bg-[#ED1C24] hover:bg-[#C8141B] text-white text-xs sm:text-sm font-semibold tracking-wide transition-colors text-center truncate"
                 >
                   Request Quotation
                 </Link>
               </div>
             </div>
 
-            {/* Right Column (6 Cols): Static Architectural Showcase Card (No Carousel) */}
-            <div className="lg:col-span-6">
-              <article className="group bg-white border border-slate-200 hover:border-[#21409A] transition-all duration-200 rounded-xs overflow-hidden shadow-xs hover:shadow-md flex flex-col">
-                {/* 16:10 Clinical Stage */}
-                <div className="w-full aspect-[16/10] bg-white relative overflow-hidden border-b border-slate-100 select-none flex items-center justify-center">
-                  <img
-                    src={companyOperatingRoomImg}
-                    alt="Operating theatre clinical infrastructure in Uganda"
-                    width="720"
-                    height="450"
-                    fetchpriority="high"
-                    decoding="async"
-                    className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  />
-
-                  {/* Floating Department Pill matching Home & Product Cards */}
-                  <div className="absolute top-3.5 left-3.5 max-w-[85%] bg-white/95 backdrop-blur-xs border border-slate-200 px-3 py-1.5 text-[10.5px] font-mono font-bold uppercase tracking-wider text-[#21409A] flex items-center space-x-2 rounded-xs shadow-xs z-10">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#ED1C24] flex-shrink-0" aria-hidden="true" />
-                    <span className="truncate">Surgical Infrastructure &bull; Operating Theatres</span>
-                  </div>
-                </div>
-
-                {/* Bottom Context Bar */}
-                <div className="p-5 sm:p-6 flex items-center justify-between gap-5 bg-white">
-                  <div>
-                    <div className="text-xs font-mono font-semibold uppercase tracking-wider text-slate-500 mb-1">
-                      Frontline Healthcare Infrastructure
-                    </div>
-                    <div className="font-bold text-[#0F172A] text-lg sm:text-xl leading-[1.3] tracking-[0.01em]">
-                      Clinical Operating Theatres &bull; Uganda
-                    </div>
-                  </div>
-
-                  <div className="flex items-center gap-2.5 flex-shrink-0">
-                    <Link
-                      to="/products"
-                      className="inline-flex items-center space-x-1.5 px-4 py-2.5 bg-[#21409A] hover:bg-[#1B3580] text-white text-xs font-mono font-bold uppercase tracking-wider transition-colors shadow-xs rounded-xs"
-                    >
-                      <span>EXPLORE</span>
-                      <span
-                        className="text-white font-bold transition-transform duration-200 group-hover:translate-x-0.5"
-                        aria-hidden="true"
-                      >
-                        &rarr;
-                      </span>
-                    </Link>
-                  </div>
-                </div>
-              </article>
+            {/* Right Column (6 Cols): Clean Static Card */}
+            <div
+              className="lg:col-span-6"
+              data-aos="fade-left"
+              data-aos-duration="850"
+            >
+              <div className="w-full aspect-[16/10] bg-white border border-slate-200 overflow-hidden rounded-xs shadow-xs">
+                <img
+                  src={companyOperatingRoomImg}
+                  alt="Clinical healthcare environment in Uganda"
+                  width="720"
+                  height="450"
+                  fetchpriority="high"
+                  decoding="async"
+                  className="w-full h-full object-cover object-center"
+                />
+              </div>
             </div>
 
-          </div>
-
-          {/* Micro Monospace Architectural Ledger */}
-          <div className="mt-14 sm:mt-16 pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between text-xs font-mono text-slate-500 gap-3">
-            <div className="flex items-center space-x-2">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#ED1C24]" />
-              <span className="font-bold text-[#111827]">FAB MEDICAL SUPPLIES LIMITED</span>
-            </div>
-            <div>IMPORTATION &bull; WAREHOUSE DISTRIBUTION &bull; NATIONWIDE LOGISTICS</div>
-            <div className="text-slate-400">KAMPALA, UGANDA</div>
           </div>
         </div>
       </section>
 
-      {/* Section 2: CORPORATE PROFILE — Scene 2B-1: The Seamless Feathered Clinical Horizon */}
+      {/* ========================================================
+          SECTION 2: WHO WE ARE (2-COLUMN SIDE-BY-SIDE SPLIT)
+          ======================================================== */}
       <section
-        className="relative bg-white py-16 sm:py-20 lg:py-24 border-b border-slate-200 overflow-hidden"
+        className="bg-[#F8FAFC] border-b border-slate-200 py-14 sm:py-20 lg:py-28"
+        aria-labelledby="who-we-are-heading"
+      >
+        <div className="w-full max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-14">
+          <div className="grid grid-cols-1 lg:grid-cols-12 divide-y lg:divide-y-0 lg:divide-x divide-slate-200/90">
+            {/* Left Side (6 cols): Who We Are Narrative (No buttons) */}
+            <div
+              className="lg:col-span-6 pb-8 lg:pb-0 lg:pr-14 xl:pr-20 flex flex-col justify-center space-y-5 sm:space-y-6"
+              data-aos="fade-right"
+              data-aos-duration="800"
+            >
+              <div className="space-y-4 sm:space-y-5">
+                <div className="flex items-center space-x-3">
+                  <span className="w-8 h-[2.5px] bg-[#21409A]" aria-hidden="true" />
+                  <span className="text-[11px] sm:text-xs font-mono font-bold uppercase tracking-[0.18em] sm:tracking-[0.22em] text-[#21409A]">
+                    Who We Are &bull; Kampala, Uganda
+                  </span>
+                </div>
+
+                <h2
+                  id="who-we-are-heading"
+                  className="text-2xl sm:text-3xl lg:text-[44px] font-bold text-[#111827] tracking-tight sm:tracking-[0.01em] leading-[1.25] sm:leading-[1.22]"
+                >
+                  Reliable Medical Supply. <br className="hidden sm:inline" />
+                  Dedicated <span className="text-[#21409A]">Clinical Support.</span>
+                </h2>
+
+                <p className="text-base sm:text-lg text-slate-700 leading-[1.75] sm:leading-[1.85] pt-1">
+                  FAB Medical Supplies Ltd. provides diagnostic and therapeutic equipment to hospitals, surgical centers, and laboratories across Uganda. From our central headquarters on Bombo Road, Kampala, we manage the complete equipment lifecycle from international sourcing and delivery to ongoing biomedical maintenance.
+                </p>
+              </div>
+            </div>
+
+            {/* Right Side (6 cols): Open Numbered Hairline Ledger */}
+            <div
+              className="lg:col-span-6 pt-8 lg:pt-0 lg:pl-14 xl:pl-20 space-y-6 sm:space-y-8"
+              data-aos="fade-left"
+              data-aos-duration="800"
+            >
+              <div className="space-y-3 sm:space-y-4">
+                <div className="flex items-center space-x-3">
+                  <span className="w-8 h-[2.5px] bg-[#ED1C24]" aria-hidden="true" />
+                  <span className="text-[11px] sm:text-xs font-mono font-bold uppercase tracking-[0.18em] sm:tracking-[0.22em] text-[#ED1C24]">
+                    Core Capabilities
+                  </span>
+                </div>
+                <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold text-[#0F172A] leading-snug">
+                  How We Support Facilities
+                </h3>
+              </div>
+
+              <div className="border-t border-slate-300 divide-y divide-slate-200">
+                {WHO_WE_ARE_PILLARS.map((item, idx) => (
+                  <div
+                    key={item.num}
+                    className="py-4 sm:py-6 flex items-start space-x-4 sm:space-x-5"
+                    data-aos="fade-up"
+                    data-aos-duration="600"
+                    data-aos-delay={idx * 100}
+                  >
+                    <span className="text-xs font-mono font-black text-[#ED1C24] pt-1 shrink-0">
+                      {item.num}
+                    </span>
+                    <div className="space-y-1 sm:space-y-2">
+                      <h4 className="text-base sm:text-[17px] font-bold text-[#0F172A] leading-snug">
+                        {item.title}
+                      </h4>
+                      <p className="text-sm sm:text-base text-slate-600 leading-[1.65] sm:leading-[1.8]">
+                        {item.desc}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ========================================================
+          SECTION 3: CORPORATE PROFILE — HORIZONTAL CAPABILITY ROWS
+          ======================================================== */}
+      <section
+        className="bg-white border-b border-slate-200 py-14 sm:py-20 lg:py-28"
         aria-labelledby="the-company-heading"
       >
-        <Container className="relative z-10">
-          {/* 1. Centered 2B Editorial Opening */}
+        <div className="w-full max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-14">
+          {/* Header */}
           <div
-            className="max-w-3xl mx-auto text-center space-y-4 mb-8 sm:mb-10"
+            className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-10 lg:pb-14"
             data-aos="fade-up"
             data-aos-duration="750"
           >
-            <div className="inline-flex items-center space-x-2">
-              <span className="w-6 h-[2px] bg-brand-red" aria-hidden="true" />
-              <span className="text-[11px] font-bold uppercase tracking-[0.22em] text-brand-blue">
-                THE COMPANY &bull; CORPORATE PROFILE
-              </span>
+            <div className="space-y-3 sm:space-y-4 max-w-2xl">
+              <div className="flex items-center space-x-3">
+                <span className="w-8 h-[2.5px] bg-[#ED1C24]" aria-hidden="true" />
+                <span className="text-[11px] sm:text-xs font-mono font-bold uppercase tracking-[0.18em] sm:tracking-[0.22em] text-[#21409A]">
+                  The Company &bull; Corporate Profile
+                </span>
+              </div>
+              <h2
+                id="the-company-heading"
+                className="text-2xl sm:text-3xl lg:text-[44px] font-bold text-[#111827] tracking-tight sm:tracking-[0.01em] leading-[1.25] sm:leading-[1.22]"
+              >
+                Built to Strengthen Clinical Care <span className="text-[#21409A]">Across Uganda.</span>
+              </h2>
             </div>
-
-            <h2
-              id="the-company-heading"
-              className="text-3xl sm:text-5xl lg:text-[46px] font-extrabold text-[#0F172A] tracking-tight leading-[1.08]"
-            >
-              Built to Strengthen Clinical Care{' '}
-              <span className="text-brand-blue">Across Uganda.</span>
-            </h2>
-
-            <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl mx-auto">
+            <p className="text-sm sm:text-base text-slate-600 max-w-lg leading-relaxed">
               From diagnostic sample benches to surgical control suites and recovery wards, we work alongside healthcare facilities to supply durable equipment matched to daily patient workload.
             </p>
           </div>
 
-          {/* 2. THE UNFRAMED SCENE CANVAS: Continuous Feathered Horizon + Spatial Callouts */}
-          <div className="relative mt-4" data-aos="fade-up" data-aos-duration="850">
-            
-            {/* Seamless Blended Panorama Stage (Mathematically parallel diagonal channels + 4-edge atmospheric feathering into white) */}
-            <div className="relative h-[340px] sm:h-[420px] lg:h-[470px] w-full select-none">
-              
-              {/* Left Horizon Zone: Scientific Microscope & Laboratory Desk (from new images) */}
+          {/* Horizontal Rows (Matches Home Section 4 Structure) */}
+          <div className="border-t border-slate-300 divide-y divide-slate-200">
+            {CORPORATE_PILLARS.map((item, idx) => (
               <div
-                className="absolute inset-y-0 left-0 w-full sm:w-[50%] lg:w-[38%] overflow-hidden"
-                style={{
-                  clipPath: 'polygon(0% 0%, 100% 0%, 84% 100%, 0% 100%)',
-                }}
+                key={item.num}
+                className="py-6 sm:py-8 lg:py-10 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 lg:gap-12 items-center"
+                data-aos="fade-up"
+                data-aos-duration="700"
+                data-aos-delay={idx * 80}
               >
-                <img
-                  src={heroMicroscopeDeskImg}
-                  alt="Scientific laboratory microscope desk with diagnostic research instruments"
-                  className="w-full h-full object-cover object-center"
-                  width="540"
-                  height="470"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-
-              {/* Center Horizon Zone: Modern Clinical Diagnostic & Surgical Control Suite (from new images) */}
-              <div
-                className="hidden lg:block absolute inset-y-0 left-[32.5%] w-[39%] overflow-hidden"
-                style={{
-                  clipPath: 'polygon(15.6% 0%, 100% 0%, 84.4% 100%, 0% 100%)',
-                }}
-              >
-                <img
-                  src={companyControlSuiteImg}
-                  alt="Modern clinical diagnostic imaging and hybrid surgical control suite"
-                  className="w-full h-full object-cover object-center"
-                  width="560"
-                  height="470"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-
-              {/* Right Horizon Zone: Hospital Inpatient Ward Interior (from new images) */}
-              <div
-                className="hidden sm:block absolute inset-y-0 right-0 w-[52%] lg:left-[66%] lg:w-[34%] overflow-hidden"
-                style={{
-                  clipPath: 'polygon(17.9% 0%, 100% 0%, 100% 100%, 0% 100%)',
-                }}
-              >
-                <img
-                  src={companyWardInteriorImg}
-                  alt="Hospital inpatient recovery ward room equipped with clinical beds"
-                  className="w-full h-full object-cover object-center"
-                  width="500"
-                  height="470"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-
-              {/* Top, Bottom, Left & Right Atmospheric Feathering Gradients (Dissolves scene into white page with zero box edges) */}
-              <div
-                className="absolute inset-x-0 top-0 h-24 sm:h-28 bg-gradient-to-b from-white via-white/75 to-transparent pointer-events-none"
-                aria-hidden="true"
-              />
-              <div
-                className="absolute inset-x-0 bottom-0 h-28 sm:h-36 bg-gradient-to-t from-white via-white/85 to-transparent pointer-events-none"
-                aria-hidden="true"
-              />
-              <div
-                className="absolute inset-y-0 left-0 w-16 sm:w-28 bg-gradient-to-r from-white via-white/70 to-transparent pointer-events-none"
-                aria-hidden="true"
-              />
-              <div
-                className="absolute inset-y-0 right-0 w-16 sm:w-28 bg-gradient-to-l from-white via-white/70 to-transparent pointer-events-none"
-                aria-hidden="true"
-              />
-
-              {/* Architectural Blueprint Vector Lines & Spatial Target Nodes (Desktop) */}
-              <svg
-                className="hidden lg:block absolute inset-0 w-full h-full pointer-events-none z-10"
-                viewBox="0 0 1200 470"
-                fill="none"
-                aria-hidden="true"
-              >
-                {/* Connecting Horizon Arc */}
-                <path
-                  d="M 180 210 Q 600 130 1020 205"
-                  stroke="#21409A"
-                  strokeWidth="1"
-                  strokeDasharray="4 4"
-                  opacity="0.45"
-                />
-
-                {/* Node 01 Pin (Lab Microscope Bench) */}
-                <circle cx="180" cy="210" r="5" fill="#ED1C24" />
-                <circle cx="180" cy="210" r="12" stroke="#ED1C24" strokeWidth="1.2" opacity="0.5" />
-                <path d="M 180 210 L 180 335 L 205 335" stroke="#0F172A" strokeWidth="1.2" />
-
-                {/* Node 02 Pin (Clinical Control Suite) */}
-                <circle cx="560" cy="172" r="5" fill="#21409A" />
-                <circle cx="560" cy="172" r="12" stroke="#21409A" strokeWidth="1.2" opacity="0.5" />
-                <path d="M 560 172 L 560 82 L 585 82" stroke="#0F172A" strokeWidth="1.2" />
-
-                {/* Node 03 Pin (Inpatient Recovery Ward) */}
-                <circle cx="1020" cy="205" r="5" fill="#ED1C24" />
-                <circle cx="1020" cy="205" r="12" stroke="#ED1C24" strokeWidth="1.2" opacity="0.5" />
-                <path d="M 1020 205 L 1020 320 L 990 320" stroke="#0F172A" strokeWidth="1.2" />
-              </svg>
-
-              {/* SPATIAL CALLOUT 02 — Floating in Upper-Center Atmosphere of the Scene */}
-              <div className="hidden lg:block absolute top-6 left-[49.5%] z-20 max-w-[310px]">
-                <div className="bg-white/90 backdrop-blur-md px-4 py-3 rounded-lg shadow-[0_10px_30px_rgba(15,23,42,0.08)]">
-                  <div className="text-[11px] font-mono font-bold uppercase tracking-wider text-brand-blue">
-                    02 &mdash; Uninterrupted Supply Continuity
+                {/* Photo: Top on mobile (order-1 lg:order-3) */}
+                <div className="order-1 lg:order-3 lg:col-span-3">
+                  <div className="block w-full aspect-[16/10] bg-white border border-slate-200 overflow-hidden group rounded-xs shadow-xs">
+                    <img
+                      src={item.image}
+                      alt={item.alt}
+                      loading="lazy"
+                      className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                    />
                   </div>
-                  <p className="text-xs text-slate-600 leading-relaxed mt-1">
-                    Reliable stock continuity for diagnostic reagents, test kits, and surgical consumables so clinical operations never stall.
+                </div>
+
+                {/* Zone 1: Title & Summary */}
+                <div className="order-2 lg:order-1 lg:col-span-4 space-y-2">
+                  <span className="text-xs font-mono font-black text-[#ED1C24] block">
+                    {item.num}
+                  </span>
+                  <h3 className="text-xl sm:text-2xl font-bold text-[#111827] leading-snug">
+                    {item.title}
+                  </h3>
+                  <p className="text-sm sm:text-[15px] text-slate-600 leading-[1.65] sm:leading-[1.8]">
+                    {item.summary}
                   </p>
                 </div>
-              </div>
 
-              {/* SPATIAL CALLOUT 01 — Anchored in Lower-Left Foreground of the Scene */}
-              <div className="hidden lg:block absolute bottom-4 left-[17.5%] z-20 max-w-[310px]">
-                <div className="bg-white/95 backdrop-blur-md px-4 py-3 rounded-lg shadow-[0_10px_30px_rgba(15,23,42,0.08)]">
-                  <div className="text-[11px] font-mono font-bold uppercase tracking-wider text-brand-red">
-                    01 &mdash; Vetted Clinical Suitability
-                  </div>
-                  <p className="text-xs text-slate-600 leading-relaxed mt-1">
-                    Diagnostic and clinical systems selected for accuracy, durability, and straightforward daily operation by medical staff.
-                  </p>
+                {/* Zone 2: Bullets */}
+                <div className="order-3 lg:order-2 lg:col-span-5 lg:border-l lg:border-slate-200 lg:pl-10 space-y-2 sm:space-y-3">
+                  <ul className="list-disc pl-5 space-y-1.5 text-sm text-[#1F2937] leading-relaxed">
+                    {item.bullets.map((b, i) => (
+                      <li key={i} className="pl-1">
+                        {b}
+                      </li>
+                    ))}
+                  </ul>
                 </div>
               </div>
-
-              {/* SPATIAL CALLOUT 03 — Anchored in Lower-Right Foreground of the Scene */}
-              <div className="hidden lg:block absolute bottom-6 right-[18%] z-20 max-w-[310px] text-right">
-                <div className="bg-white/95 backdrop-blur-md px-4 py-3 rounded-lg shadow-[0_10px_30px_rgba(15,23,42,0.08)]">
-                  <div className="text-[11px] font-mono font-bold uppercase tracking-wider text-brand-red">
-                    03 &mdash; Technical Accountability
-                  </div>
-                  <p className="text-xs text-slate-600 leading-relaxed mt-1">
-                    Post-handover preventative maintenance, calibration, and responsive biomedical repair dedicated to supplied equipment.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            {/* Mobile / Tablet Fallback for the 3 Spatial Callouts (Vertical Timeline Flow) */}
-            <div className="lg:hidden relative pl-6 border-l-2 border-brand-blue/25 space-y-5 mt-2 max-w-xl mx-auto">
-              <div className="relative">
-                <span className="absolute -left-[29px] top-1 w-3 h-3 rounded-full bg-brand-red ring-4 ring-white" aria-hidden="true" />
-                <div className="text-xs font-mono font-bold uppercase tracking-wider text-brand-red">
-                  01 &mdash; Vetted Clinical Suitability
-                </div>
-                <p className="text-xs text-slate-600 leading-relaxed mt-1">
-                  Diagnostic and clinical systems selected for accuracy, durability, and straightforward daily operation by medical staff.
-                </p>
-              </div>
-              <div className="relative">
-                <span className="absolute -left-[29px] top-1 w-3 h-3 rounded-full bg-brand-blue ring-4 ring-white" aria-hidden="true" />
-                <div className="text-xs font-mono font-bold uppercase tracking-wider text-brand-blue">
-                  02 &mdash; Uninterrupted Supply Continuity
-                </div>
-                <p className="text-xs text-slate-600 leading-relaxed mt-1">
-                  Reliable stock continuity for diagnostic reagents, test kits, and surgical consumables so clinical operations never stall.
-                </p>
-              </div>
-              <div className="relative">
-                <span className="absolute -left-[29px] top-1 w-3 h-3 rounded-full bg-brand-red ring-4 ring-white" aria-hidden="true" />
-                <div className="text-xs font-mono font-bold uppercase tracking-wider text-brand-red">
-                  03 &mdash; Technical Accountability
-                </div>
-                <p className="text-xs text-slate-600 leading-relaxed mt-1">
-                  Post-handover preventative maintenance, calibration, and responsive biomedical repair dedicated to supplied equipment.
-                </p>
-              </div>
-            </div>
-
+            ))}
           </div>
-        </Container>
+        </div>
       </section>
 
-      {/* Section 3: WHAT FAB DOES — 4-Column Alternating Editorial Workflow Strip (No Cards, Open Hairlines) */}
+      {/* ========================================================
+          SECTION 4: WHAT FAB DOES — 2x2 BALANCED FEATURE WORKFLOW
+          ======================================================== */}
       <section
-        className="bg-[#F5F8FC] border-b border-slate-200 py-12 sm:py-16 lg:py-20"
+        className="bg-[#F8FAFC] border-b border-slate-200 py-16 sm:py-24 lg:py-32"
         aria-labelledby="what-fab-does-heading"
       >
-        <Container>
-          {/* Top Broadsheet Header Row */}
+        <div className="w-full max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-14">
+          {/* Top Header Row with Horizontal Action Buttons */}
           <div
-            className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end pb-8 sm:pb-10"
+            className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-10 lg:pb-16"
             data-aos="fade-up"
             data-aos-duration="750"
           >
-            {/* Left Column (7 Cols): Eyebrow & Headline */}
-            <div className="lg:col-span-7">
-              <div className="flex items-center justify-center lg:justify-start space-x-3 mb-3">
-                <span className="w-8 h-[2.5px] bg-brand-red flex-shrink-0" aria-hidden="true" />
-                <span className="text-xs font-bold uppercase tracking-[0.18em] text-brand-blue">
-                  WHAT FAB DOES
+            <div className="space-y-3 sm:space-y-4 max-w-2xl">
+              <div className="flex items-center space-x-3">
+                <span className="w-8 h-[2.5px] bg-[#ED1C24]" aria-hidden="true" />
+                <span className="text-[11px] sm:text-xs font-mono font-bold uppercase tracking-[0.18em] sm:tracking-[0.22em] text-[#21409A]">
+                  What FAB Does &bull; Accountable Workflow
                 </span>
               </div>
-
               <h2
                 id="what-fab-does-heading"
-                className="text-3xl sm:text-4xl lg:text-[42px] font-extrabold tracking-tight text-[#0F172A] leading-[1.08] text-center lg:text-left"
+                className="text-2xl sm:text-3xl lg:text-[44px] font-bold text-[#111827] tracking-tight sm:tracking-[0.01em] leading-[1.25] sm:leading-[1.22]"
               >
-                Four Core Functions.{' '}
-                <span className="text-brand-blue">One Accountable Workflow.</span>
+                Four Core Functions. <span className="text-[#21409A]">One Accountable Workflow.</span>
               </h2>
             </div>
 
-            {/* Right Column (5 Cols): Narrative & Direct Link */}
-            <div className="lg:col-span-5 space-y-3.5 text-center lg:text-left">
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                An integrated supply framework spanning international sourcing, facility matching, secure nationwide dispatch, and post-delivery maintenance.
-              </p>
-              <div className="flex justify-center lg:justify-start w-full sm:w-auto">
-                <Link
-                  to="/services"
-                  className="group inline-flex items-center justify-center space-x-2 bg-brand-blue hover:bg-brand-red text-white text-xs font-bold uppercase tracking-[0.14em] px-5 py-3 rounded transition-colors duration-200 w-full sm:w-auto text-center"
-                >
-                  <span>EXPLORE FULL SERVICE DETAILS</span>
-                  <span className="transition-transform duration-150 group-hover:translate-x-1" aria-hidden="true">
-                    &rarr;
-                  </span>
-                </Link>
-              </div>
+            {/* Action Buttons in a Clean Horizontal Row on all screen sizes */}
+            <div className="grid grid-cols-2 sm:flex sm:flex-row items-center gap-2.5 sm:gap-4 w-full sm:w-auto shrink-0">
+              <Link
+                to="/services"
+                className="px-4 sm:px-7 py-3 sm:py-3.5 bg-[#21409A] hover:bg-[#1B3580] text-white text-xs sm:text-sm font-semibold tracking-wide transition-colors text-center truncate"
+              >
+                Explore Full Services &rarr;
+              </Link>
+              <Link
+                to="/contact"
+                className="px-4 sm:px-7 py-3 sm:py-3.5 bg-[#ED1C24] hover:bg-[#C8141B] text-white text-xs sm:text-sm font-semibold tracking-wide transition-colors text-center truncate"
+              >
+                Request Quotation
+              </Link>
             </div>
           </div>
 
-          {/* 4-Column Alternating Hairline Strip (Photo-Top / Text-Top Chessboard Rhythm — Zero Cards) */}
-          <div
-            className="border-t border-b border-slate-300/90 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 divide-y md:divide-y-0 lg:divide-x divide-slate-300/90"
-            data-aos="fade-up"
-            data-aos-duration="850"
-          >
-            {/* STAGE 01: PROCUREMENT & SUPPLY (Photo Top → Text Bottom) */}
-            <article className="py-6 sm:py-8 md:pr-5 lg:pr-6 flex flex-col justify-between">
-              <div className="overflow-hidden bg-slate-200 h-44 sm:h-48 lg:h-44 mb-4">
-                <img
-                  src={serviceProcurementImg}
-                  alt="Procurement and quality inspection of medical supplies and laboratory reagents"
-                  className="w-full h-full object-cover object-center block"
-                  width="360"
-                  height="260"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
+          {/* Option C: 2x2 Balanced Feature Grid with Generous Spacing */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-10 lg:gap-12">
+            {WORKFLOW_STEPS.map((item, idx) => (
+              <article
+                key={item.step}
+                className="group bg-white border border-slate-200 hover:border-[#21409A] transition-all duration-200 rounded-xs overflow-hidden shadow-xs hover:shadow-md grid grid-cols-1 sm:grid-cols-12 items-stretch"
+                data-aos="fade-up"
+                data-aos-duration="700"
+                data-aos-delay={(idx % 2) * 100}
+              >
+                {/* Left/Top: 16:10 Photo Stage */}
+                <div className="sm:col-span-5 aspect-[16/10] sm:aspect-auto min-h-[190px] sm:min-h-full bg-slate-50/50 border-b sm:border-b-0 sm:border-r border-slate-100 flex items-center justify-center p-5 sm:p-6 relative select-none">
+                  <img
+                    src={item.image}
+                    alt={item.alt}
+                    loading="lazy"
+                    className="max-w-full max-h-full object-contain transition-transform duration-500 group-hover:scale-105"
+                  />
+                  <div className="absolute top-3 left-3 bg-white/95 backdrop-blur-xs border border-slate-200 px-2.5 py-0.5 text-[9px] font-mono font-bold uppercase tracking-wider text-[#21409A] rounded-xs shadow-2xs">
+                    {item.tag}
+                  </div>
+                </div>
 
-              <div>
-                <div className="flex items-center justify-between mb-2">
-                  <span className="text-xl font-extrabold text-brand-red tracking-tight">
-                    01
-                  </span>
-                  <span className="text-[11px] font-bold uppercase tracking-widest text-slate-400">
-                    Sourcing
-                  </span>
+                {/* Right: Content */}
+                <div className="sm:col-span-7 p-6 sm:p-7 lg:p-8 flex flex-col justify-between space-y-4">
+                  <div className="space-y-2.5">
+                    <div className="flex items-center space-x-2">
+                      <span className="text-xs font-mono font-black text-[#ED1C24]">
+                        {item.step}
+                      </span>
+                      <span className="text-slate-300 font-mono">&bull;</span>
+                      <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-500">
+                        {item.phase}
+                      </span>
+                    </div>
+                    <h3 className="font-bold text-[#0F172A] text-lg sm:text-xl leading-snug group-hover:text-[#21409A] transition-colors">
+                      {item.title}
+                    </h3>
+                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                      {item.desc}
+                    </p>
+                  </div>
+                  <ul className="list-disc pl-4 space-y-1.5 text-xs text-[#1F2937] leading-relaxed pt-2 border-t border-slate-100">
+                    {item.bullets.map((b, i) => (
+                      <li key={i}>{b}</li>
+                    ))}
+                  </ul>
                 </div>
-                <h3 className="text-sm sm:text-base font-extrabold uppercase tracking-tight text-[#0F172A] mb-1.5">
-                  Procurement &amp; Supply
-                </h3>
-                <p className="text-xs text-slate-600 leading-relaxed mb-3">
-                  Direct importation and verified supply of hospital machinery, surgical instruments, and laboratory reagents suited for clinical durability.
-                </p>
-                <div className="pt-2.5 border-t border-slate-200/80 text-[11px] font-bold uppercase tracking-wider text-brand-blue">
-                  Equipment • Instruments • Reagents
-                </div>
-              </div>
-            </article>
-
-            {/* STAGE 02: MARKETING & SALES (Text Top → Photo Bottom on Desktop) */}
-            <article className="py-6 sm:py-8 md:pl-5 lg:px-6 md:border-l lg:border-l-0 border-slate-300/90 flex flex-col justify-between">
-              <div className="order-2 lg:order-1 lg:mb-4">
-                <div className="flex items-center justify-between mb-2">
-                  <span className="text-xl font-extrabold text-brand-red tracking-tight">
-                    02
-                  </span>
-                  <span className="text-[11px] font-bold uppercase tracking-widest text-slate-400">
-                    Consultation
-                  </span>
-                </div>
-                <h3 className="text-sm sm:text-base font-extrabold uppercase tracking-tight text-[#0F172A] mb-1.5">
-                  Marketing &amp; Sales
-                </h3>
-                <p className="text-xs text-slate-600 leading-relaxed mb-3">
-                  Consultative specification matching, technical demos, and transparent quotations tailored to facility clinical caseloads.
-                </p>
-                <div className="pt-2.5 border-t border-slate-200/80 text-[11px] font-bold uppercase tracking-wider text-brand-blue">
-                  Clinical Matching • Quotations
-                </div>
-              </div>
-
-              <div className="order-1 lg:order-2 overflow-hidden bg-slate-200 h-44 sm:h-48 lg:h-44 mb-4 lg:mb-0">
-                <img
-                  src={serviceSalesImg}
-                  alt="Marketing and sales support for medical equipment and healthcare supplies"
-                  className="w-full h-full object-cover object-center block"
-                  width="360"
-                  height="260"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-            </article>
-
-            {/* STAGE 03: DELIVERY (Photo Top → Text Bottom) */}
-            <article className="py-6 sm:py-8 md:pr-5 lg:px-6 md:border-t lg:border-t-0 border-slate-300/90 flex flex-col justify-between">
-              <div className="overflow-hidden bg-slate-200 h-44 sm:h-48 lg:h-44 mb-4">
-                <img
-                  src={serviceDeliveryImg}
-                  alt="Dedicated medical supplies delivery vehicle for healthcare facilities across Uganda"
-                  className="w-full h-full object-cover object-center block"
-                  width="360"
-                  height="260"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-
-              <div>
-                <div className="flex items-center justify-between mb-2">
-                  <span className="text-xl font-extrabold text-brand-red tracking-tight">
-                    03
-                  </span>
-                  <span className="text-[11px] font-bold uppercase tracking-widest text-slate-400">
-                    Logistics
-                  </span>
-                </div>
-                <h3 className="text-sm sm:text-base font-extrabold uppercase tracking-tight text-[#0F172A] mb-1.5">
-                  Safe Delivery
-                </h3>
-                <p className="text-xs text-slate-600 leading-relaxed mb-3">
-                  Secure transit and timely dispatch of sensitive diagnostic instruments, temperature-controlled reagents, and ward equipment across Uganda.
-                </p>
-                <div className="pt-2.5 border-t border-slate-200/80 text-[11px] font-bold uppercase tracking-wider text-brand-blue">
-                  Nationwide Dispatch • On-Site Handover
-                </div>
-              </div>
-            </article>
-
-            {/* STAGE 04: SERVICE & REPAIR (Text Top → Photo Bottom on Desktop) */}
-            <article className="py-6 sm:py-8 md:pl-5 lg:pl-6 md:border-t md:border-l lg:border-t-0 lg:border-l-0 border-slate-300/90 flex flex-col justify-between">
-              <div className="order-2 lg:order-1 lg:mb-4">
-                <div className="flex items-center justify-between mb-2">
-                  <span className="text-xl font-extrabold text-brand-red tracking-tight">
-                    04
-                  </span>
-                  <span className="text-[11px] font-bold uppercase tracking-widest text-slate-400">
-                    Aftercare
-                  </span>
-                </div>
-                <h3 className="text-sm sm:text-base font-extrabold uppercase tracking-tight text-[#0F172A] mb-1.5">
-                  Service &amp; Repair
-                </h3>
-                <p className="text-xs text-slate-600 leading-relaxed mb-3">
-                  Preventative maintenance, precision calibration, and responsive technical repair dedicated to the medical equipment supplied through our network.
-                </p>
-                <div className="pt-2.5 border-t border-slate-200/80 text-[11px] font-bold uppercase tracking-wider text-brand-blue">
-                  Maintenance • Technical Repair
-                </div>
-              </div>
-
-              <div className="order-1 lg:order-2 overflow-hidden bg-slate-200 h-44 sm:h-48 lg:h-44 mb-4 lg:mb-0">
-                <img
-                  src={serviceRepairTechImg}
-                  alt="Biomedical technician servicing and repairing clinical equipment on-site"
-                  className="w-full h-full object-cover object-center block"
-                  width="360"
-                  height="260"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-            </article>
+              </article>
+            ))}
           </div>
-        </Container>
+        </div>
       </section>
     </div>
   );

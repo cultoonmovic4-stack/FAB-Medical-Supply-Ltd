@@ -17,7 +17,7 @@ export default function Products({ onNavigate }) {
   const [searchInput, setSearchInput] = useState('');
   const [applicationFilter, setApplicationFilter] = useState('all');
   const [sortBy, setSortBy] = useState('default');
-  const [showFilters, setShowFilters] = useState(true);
+  const [isMobilePanelOpen, setIsMobilePanelOpen] = useState(false);
 
   // Sync selectedProduct from ?product= query param (e.g., when navigating from HomeHero) or reset on category route change
   useEffect(() => {
@@ -242,7 +242,11 @@ export default function Products({ onNavigate }) {
           <Container>
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
               {/* Left Column (7 cols): Compact Editorial Header */}
-              <div className="lg:col-span-7 space-y-2.5 text-center lg:text-left">
+              <div
+                className="lg:col-span-7 space-y-2.5 text-center lg:text-left"
+                data-aos="fade-right"
+                data-aos-duration="750"
+              >
                 <div className="inline-flex items-center space-x-2 text-[11px] font-mono font-bold tracking-[0.22em] text-[#ED1C24] uppercase">
                   <span className="w-2 h-2 rounded-full bg-[#ED1C24]" aria-hidden="true" />
                   <span>
@@ -274,7 +278,11 @@ export default function Products({ onNavigate }) {
               </div>
 
               {/* Right Column (5 cols): Compact Architectural Ledger + Direct Quote CTA */}
-              <div className="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col xl:flex-row items-center justify-center lg:justify-end gap-4">
+              <div
+                className="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col xl:flex-row items-center justify-center lg:justify-end gap-4"
+                data-aos="fade-left"
+                data-aos-duration="750"
+              >
                 <div className="flex items-center divide-x divide-slate-200 bg-white border border-slate-200 px-2 py-2.5 rounded-xs shadow-xs">
                   <div className="px-3.5 text-center">
                     <div className="text-lg font-mono font-black text-[#0F172A]">
@@ -318,11 +326,210 @@ export default function Products({ onNavigate }) {
       </section>
 
       {/* ========================================================
-          PART 02: ARCHITECTURAL FILTER CONSOLE (Concept 2A)
+          PART 02: ARCHITECTURAL FILTER CONSOLE
           ======================================================== */}
-      <section className="bg-white border-b border-slate-200 py-6 relative z-20">
+      <section
+        className="bg-white border-b border-slate-200 py-4 sm:py-6 relative z-20"
+        data-aos="fade-up"
+        data-aos-duration="600"
+      >
         <Container>
-          <div className="space-y-4">
+          {/* ========================================================
+              MOBILE FILTER BAR (OPTION A: COMPACT DRAWER / PANEL)
+              ======================================================== */}
+          <div className="block md:hidden space-y-3">
+              <div className="flex items-center gap-2">
+                {/* Search Input */}
+                <div className="relative flex-grow">
+                  <span className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
+                    <svg className="w-4 h-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                    </svg>
+                  </span>
+                  <input
+                    type="text"
+                    value={searchInput}
+                    onChange={(e) => {
+                      setSearchInput(e.target.value);
+                      setSearchQuery(e.target.value);
+                    }}
+                    placeholder="Search equipment..."
+                    className="w-full bg-[#FAFCFE] border border-slate-300 focus:border-[#21409A] focus:bg-white text-[#0F172A] text-sm rounded-xs pl-9 pr-8 py-2.5 focus:outline-none transition-all placeholder:text-slate-400 font-sans"
+                  />
+                  {searchInput && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setSearchInput('');
+                        setSearchQuery('');
+                      }}
+                      className="absolute inset-y-0 right-0 pr-3 flex items-center text-xs font-mono font-bold text-slate-400 hover:text-[#ED1C24] transition-colors cursor-pointer"
+                      aria-label="Clear search input"
+                    >
+                      ✕
+                    </button>
+                  )}
+                </div>
+
+                {/* Filter Toggle Button */}
+                <button
+                  type="button"
+                  onClick={() => setIsMobilePanelOpen(!isMobilePanelOpen)}
+                  className={`shrink-0 px-3.5 py-2.5 text-xs font-mono font-bold uppercase tracking-wider flex items-center space-x-1.5 rounded-xs shadow-xs transition-colors cursor-pointer ${
+                    isMobilePanelOpen || activeFiltersCount > 0
+                      ? 'bg-[#21409A] text-white'
+                      : 'bg-[#F8FAFC] border border-slate-300 text-slate-700 hover:bg-slate-100'
+                  }`}
+                >
+                  <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
+                  </svg>
+                  <span>FILTERS</span>
+                  {activeFiltersCount > 0 && (
+                    <span className="w-4 h-4 rounded-full bg-[#ED1C24] text-white text-[10px] flex items-center justify-center font-bold">
+                      {activeFiltersCount}
+                    </span>
+                  )}
+                </button>
+              </div>
+
+              {/* Active Filter Chips Preview (when panel is closed) */}
+              {!isMobilePanelOpen && activeFiltersCount > 0 && (
+                <div className="flex flex-wrap items-center gap-1.5 text-xs font-mono pt-1">
+                  {selectedCategory !== 'all' && (
+                    <span className="inline-flex items-center space-x-1 px-2 py-0.5 bg-blue-50 border border-blue-200 text-[#21409A] text-[10.5px]">
+                      <span>DEPT: {activeCategoryObj?.shortName || selectedCategory}</span>
+                      <button type="button" onClick={() => navigate('/products')} className="text-slate-400 hover:text-[#ED1C24] ml-1">✕</button>
+                    </span>
+                  )}
+                  {applicationFilter !== 'all' && (
+                    <span className="inline-flex items-center space-x-1 px-2 py-0.5 bg-slate-100 border border-slate-300 text-slate-700 text-[10.5px]">
+                      <span>APP: {applicationOptions.find((o) => o.value === applicationFilter)?.label || applicationFilter}</span>
+                      <button type="button" onClick={() => setApplicationFilter('all')} className="text-slate-400 hover:text-[#ED1C24] ml-1">✕</button>
+                    </span>
+                  )}
+                  {searchQuery && (
+                    <span className="inline-flex items-center space-x-1 px-2 py-0.5 bg-slate-100 border border-slate-300 text-slate-700 text-[10.5px]">
+                      <span>&ldquo;{searchQuery}&rdquo;</span>
+                      <button type="button" onClick={() => { setSearchInput(''); setSearchQuery(''); }} className="text-slate-400 hover:text-[#ED1C24] ml-1">✕</button>
+                    </span>
+                  )}
+                  <button
+                    type="button"
+                    onClick={handleResetFilters}
+                    className="text-[10px] text-[#ED1C24] font-bold uppercase underline ml-1 cursor-pointer"
+                  >
+                    Clear All
+                  </button>
+                </div>
+              )}
+
+              {/* Expandable Mobile Filter Panel */}
+              {isMobilePanelOpen && (
+                <div className="bg-[#F8FAFC] border border-slate-200 p-4 rounded-xs space-y-4 animate-in fade-in duration-200">
+                  <div className="flex items-center justify-between pb-2 border-b border-slate-200">
+                    <span className="text-xs font-mono font-bold uppercase text-[#0F172A] tracking-wider">
+                      Filter &amp; Sort Catalogue
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => setIsMobilePanelOpen(false)}
+                      className="text-xs font-mono text-slate-500 hover:text-[#ED1C24] font-bold cursor-pointer"
+                    >
+                      Close ✕
+                    </button>
+                  </div>
+
+                  {/* Clinical Departments Grid */}
+                  <div className="space-y-2">
+                    <label className="text-[11px] font-mono font-bold uppercase text-[#21409A] tracking-wider block">
+                      Clinical Department:
+                    </label>
+                    <div className="grid grid-cols-2 gap-1.5">
+                      <button
+                        type="button"
+                        onClick={() => handleCategoryChange('all')}
+                        className={`px-2.5 py-1.5 text-xs font-mono rounded-xs text-left truncate transition-colors cursor-pointer ${
+                          selectedCategory === 'all'
+                            ? 'bg-[#21409A] text-white font-bold'
+                            : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'
+                        }`}
+                      >
+                        All ({activeProducts.length})
+                      </button>
+                      {categories.map((cat) => {
+                        const count = activeProducts.filter((p) => p.categoryId === cat.id).length;
+                        const isSelected = selectedCategory === cat.id;
+                        return (
+                          <button
+                            key={cat.id}
+                            type="button"
+                            onClick={() => handleCategoryChange(cat.id)}
+                            className={`px-2.5 py-1.5 text-xs font-mono rounded-xs text-left truncate transition-colors cursor-pointer ${
+                              isSelected
+                                ? 'bg-[#21409A] text-white font-bold'
+                                : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'
+                            }`}
+                          >
+                            {cat.shortName} ({count})
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+
+                  {/* Application & Sort Controls */}
+                  <div className="grid grid-cols-2 gap-2 pt-2 border-t border-slate-200">
+                    <div className="space-y-1">
+                      <label className="text-[10.5px] font-mono font-bold uppercase text-slate-500 block">
+                        Application:
+                      </label>
+                      <CustomDropdown
+                        options={applicationOptions}
+                        value={applicationFilter}
+                        onChange={(val) => setApplicationFilter(val)}
+                        isActive={applicationFilter !== 'all'}
+                        buttonClassName="py-2.5 text-xs rounded-xs border-slate-300 bg-white"
+                      />
+                    </div>
+                    <div className="space-y-1">
+                      <label className="text-[10.5px] font-mono font-bold uppercase text-slate-500 block">
+                        Sort Order:
+                      </label>
+                      <CustomDropdown
+                        options={sortOptions}
+                        value={sortBy}
+                        onChange={(val) => setSortBy(val)}
+                        buttonClassName="py-2.5 text-xs rounded-xs border-slate-300 bg-white"
+                      />
+                    </div>
+                  </div>
+
+                  {/* Action Footer */}
+                  <div className="pt-2 flex items-center justify-between gap-2 border-t border-slate-200">
+                    <button
+                      type="button"
+                      onClick={handleResetFilters}
+                      className="px-3 py-2 text-xs font-mono text-slate-600 hover:text-[#ED1C24] font-bold cursor-pointer"
+                    >
+                      Reset All
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setIsMobilePanelOpen(false)}
+                      className="px-4 py-2 bg-[#21409A] hover:bg-[#1B3580] text-white text-xs font-mono font-bold uppercase tracking-wider rounded-xs shadow-xs cursor-pointer"
+                    >
+                      View Results ({sortedProducts.length}) &rarr;
+                    </button>
+                  </div>
+                </div>
+              )}
+            </div>
+
+            {/* ========================================================
+                DESKTOP FILTER CONSOLE (VISIBLE ONLY ON MD AND UP)
+                ======================================================== */}
+            <div className="hidden md:block space-y-4">
             {/* Top Control Bar: Live Search Input + Secondary Controls (Application & Sort) */}
             <div className="flex flex-col md:flex-row items-stretch md:items-center gap-3">
               {/* Search input with live debounced / responsive filtering */}
@@ -506,6 +713,8 @@ export default function Products({ onNavigate }) {
             aria-live="polite"
             aria-atomic="true"
             className="flex flex-wrap items-center justify-between gap-4 pb-4 mb-8 sm:mb-10 border-b border-slate-300 text-xs font-mono"
+            data-aos="fade-up"
+            data-aos-duration="600"
           >
             <div className="flex flex-wrap items-center gap-2.5">
               <span className="w-2 h-2 rounded-full bg-[#ED1C24]" aria-hidden="true" />
