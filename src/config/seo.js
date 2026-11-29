@@ -114,7 +114,11 @@ export const sitemapRoutes = [
 ];
 
 // Shared default social share image located in public/ directory
-export const DEFAULT_OG_IMAGE = `${SITE_URL}/hero-medical-equipment.jpg`;
+export const DEFAULT_OG_IMAGE = `${SITE_URL}/fab-og-logo.png`;
+export const DEFAULT_OG_IMAGE_WIDTH = '1200';
+export const DEFAULT_OG_IMAGE_HEIGHT = '630';
+export const DEFAULT_OG_IMAGE_TYPE = 'image/png';
+export const DEFAULT_OG_IMAGE_ALT = 'FAB Medical Supplies Ltd. logo';
 
 export const routeMetadata = {
   '/': {
@@ -286,7 +290,7 @@ export function getBusinessSchema(siteUrl = SITE_URL) {
         'name': SITE_NAME,
         'url': `${normalizedUrl}/`,
         'logo': `${normalizedUrl}/fab-logo.png`,
-        'image': `${normalizedUrl}/hero-medical-equipment.jpg`,
+        'image': `${normalizedUrl}/fab-og-logo.png`,
         'description':
           'FAB Medical Supplies Ltd. deals in the procurement, importation, and supply of medical equipment, instruments, and reagents used in laboratories, operating theatres, and clinical facilities across Uganda.',
         'telephone': '+256786062191',

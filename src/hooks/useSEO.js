@@ -1,6 +1,14 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import { getRouteMetadata, getBusinessSchema, SITE_NAME } from '../config/seo';
+import {
+  getRouteMetadata,
+  getBusinessSchema,
+  SITE_NAME,
+  DEFAULT_OG_IMAGE_WIDTH,
+  DEFAULT_OG_IMAGE_HEIGHT,
+  DEFAULT_OG_IMAGE_TYPE,
+  DEFAULT_OG_IMAGE_ALT,
+} from '../config/seo';
 
 /**
  * Updates or creates a <meta> element in document.head
@@ -80,12 +88,18 @@ export function useSEO() {
     }
     updateMetaTag('property', 'og:site_name', SITE_NAME);
     updateMetaTag('property', 'og:image', meta.image);
+    updateMetaTag('property', 'og:image:secure_url', meta.image);
+    updateMetaTag('property', 'og:image:type', DEFAULT_OG_IMAGE_TYPE);
+    updateMetaTag('property', 'og:image:width', DEFAULT_OG_IMAGE_WIDTH);
+    updateMetaTag('property', 'og:image:height', DEFAULT_OG_IMAGE_HEIGHT);
+    updateMetaTag('property', 'og:image:alt', DEFAULT_OG_IMAGE_ALT);
 
     // 5. Twitter / X Card Tags
     updateMetaTag('name', 'twitter:card', 'summary_large_image');
     updateMetaTag('name', 'twitter:title', meta.title);
     updateMetaTag('name', 'twitter:description', meta.description);
     updateMetaTag('name', 'twitter:image', meta.image);
+    updateMetaTag('name', 'twitter:image:alt', DEFAULT_OG_IMAGE_ALT);
 
     // 6. Structured Data (JSON-LD)
     updateJsonLd(getBusinessSchema());
