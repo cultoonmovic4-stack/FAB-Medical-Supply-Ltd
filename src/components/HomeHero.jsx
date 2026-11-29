@@ -1,82 +1,82 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 
-// Verified client medical equipment photography assets
-import patientMonitorImg from '../assets/products/patient_monitor_icu_ge.webp';
-import anesthesiaMachineImg from '../assets/products/anesthesia_machine.webp';
-import microscopeImg from '../assets/products/microscope_optical.webp';
-import operatingTableImg from '../assets/products/operating_table.webp';
-import electrosurgicalUnitImg from '../assets/products/electrosurgical_unit.webp';
-import autoclaveImg from '../assets/products/autoclave_benchtop.webp';
+// Authentic client medical equipment photography assets
+import patientMonitorImg from '../assets/products/patient_monitor_clinical.webp';
+import theatreLightsImg from '../assets/products/theatre_lights_ceiling_led.webp';
+import microscopeImg from '../assets/products/microscope_olympus_cx23.webp';
+import operatingTableImg from '../assets/products/operating_table_hydraulic.webp';
+import suctionMachineImg from '../assets/products/suction_machine_portable.webp';
+import autoclaveImg from '../assets/products/autoclave_steam_sterilizer.webp';
 
 const AUTOPLAY_MS = 6000;
 
 export const HERO_PRODUCTS = [
   {
     id: 'patient-monitor',
-    productId: 'patient-monitor-icu',
+    productId: 'patients-monitor',
     categoryId: 'emergency-icu',
     index: '01',
     category: 'Emergency & ICU',
-    name: 'Multi-Parameter Patient Monitor',
-    shortName: 'Patient Monitor',
+    name: 'Patients Monitor',
+    shortName: 'Patients Monitor',
     image: patientMonitorImg,
     alt: 'Multi-parameter clinical patient monitor with vital signs telemetry',
   },
   {
-    id: 'anesthesia-machine',
-    productId: 'anesthesia-machine',
+    id: 'theatre-lights',
+    productId: 'theatre-ceiling-lights',
     categoryId: 'theatre-room',
     index: '02',
     category: 'Theatre Room',
-    name: 'Anesthesia Workstation System',
-    shortName: 'Anesthesia Machine',
-    image: anesthesiaMachineImg,
-    alt: 'Surgical theatre anesthesia delivery workstation',
+    name: 'Theatre Ceiling Lights',
+    shortName: 'Ceiling Lights',
+    image: theatreLightsImg,
+    alt: 'Ceiling-mounted dual-dome surgical shadowless LED operating theatre lighting system',
   },
   {
     id: 'microscope',
-    productId: 'microscopes',
+    productId: 'olympus-cx23',
     categoryId: 'laboratory',
     index: '03',
     category: 'Laboratory',
-    name: 'Clinical Laboratory Microscope',
-    shortName: 'Microscope',
+    name: 'Olympus CX23',
+    shortName: 'Olympus CX23',
     image: microscopeImg,
-    alt: 'High-precision clinical laboratory binocular microscope',
+    alt: 'High-precision clinical Olympus CX23 laboratory microscope',
   },
   {
     id: 'operating-table',
-    productId: 'operating-table',
+    productId: 'operating-table-hydraulic',
     categoryId: 'theatre-room',
     index: '04',
     category: 'Theatre Room',
-    name: 'Multi-Position Operating Table',
+    name: 'Operating Table Hydraulic',
     shortName: 'Operating Table',
     image: operatingTableImg,
-    alt: 'Multi-position surgical operating table',
+    alt: 'Multi-position surgical hydraulic operating table',
   },
   {
-    id: 'electrosurgical-unit',
-    productId: 'electrosurgical-units',
+    id: 'suction-machine',
+    productId: 'portable-suction-machine',
     categoryId: 'theatre-room',
     index: '05',
     category: 'Theatre Room',
-    name: 'Electrosurgical Diathermy Unit',
-    shortName: 'Electrosurgical Unit',
-    image: electrosurgicalUnitImg,
-    alt: 'Surgical electrosurgical diathermy generator unit',
+    name: 'Portable Suction Machine',
+    shortName: 'Suction Machine',
+    image: suctionMachineImg,
+    alt: 'Portable clinical medical electric suction machine',
   },
   {
     id: 'autoclave-sterilizer',
-    productId: 'autoclave-sterilizer',
+    productId: 'stainless-steel-steam-sterilizer',
     categoryId: 'utility-services',
     index: '06',
     category: 'Supporting & Utility',
-    name: 'Autoclave Steam Sterilizer',
-    shortName: 'Autoclave Sterilizer',
+    name: 'Stainless Steel Steam Sterilizer',
+    shortName: 'Steam Sterilizer',
     image: autoclaveImg,
-    alt: 'Benchtop clinical autoclave steam sterilizer',
+    alt: 'Stainless steel steam sterilizer vertical autoclave unit',
   },
 ];
 

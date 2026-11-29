@@ -30,6 +30,7 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# Large reference documents
+# Large reference documents & raw source photos
 *.pdf
 files/*.pdf
+src/assets/real images/

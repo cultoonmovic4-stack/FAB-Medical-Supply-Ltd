@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 
 // Authentic clinical assets
-import heroPhotoImg from '../assets/service-hero-photo.webp';
+import heroPhotoImg from '../assets/products/vital_signs_monitor_touch.webp';
 import procurementImg from '../assets/service-procurement.jpg';
 import marketingImg from '../assets/service-marketing.jpg';
 import deliveryImg from '../assets/service-delivery.jpg';
@@ -140,15 +140,15 @@ export default function Services() {
               data-aos="fade-left"
               data-aos-duration="850"
             >
-              <div className="w-full aspect-[16/10] bg-white border border-slate-200 overflow-hidden rounded-xs shadow-xs">
+              <div className="w-full aspect-[16/10] bg-white border border-slate-200 overflow-hidden rounded-xs shadow-xs flex items-center justify-center p-4 sm:p-6">
                 <img
                   src={heroPhotoImg}
-                  alt="Biomedical engineering technical maintenance and clinical hardware in Uganda"
+                  alt="Widescreen touchscreen vital signs monitor supplied and serviced by FAB Medical Supplies Ltd."
                   width="720"
                   height="450"
                   fetchpriority="high"
                   decoding="async"
-                  className="w-full h-full object-cover object-center"
+                  className="max-w-full max-h-full w-auto h-auto object-contain object-center"
                 />
               </div>
             </div>

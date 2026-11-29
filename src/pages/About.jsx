@@ -1,14 +1,14 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Container } from '../components';
-import companyControlSuiteImg from '../assets/about/about-company-control-suite.webp';
-import companyOperatingRoomImg from '../assets/about/about-company-operating-room.webp';
-import companyWardInteriorImg from '../assets/about/about-company-ward-interior.webp';
-import heroMicroscopeDeskImg from '../assets/about/about-hero-microscope.webp';
-import serviceProcurementImg from '../assets/about/about-service-procurement.webp';
-import serviceSalesImg from '../assets/about/about-service-sales.webp';
-import serviceDeliveryImg from '../assets/about/about-service-delivery.webp';
-import serviceRepairTechImg from '../assets/about/about-service-repair.webp';
+import companyControlSuiteImg from '../assets/products/theatre_lights_ceiling_led.webp';
+import companyOperatingRoomImg from '../assets/products/operating_table_hydraulic.webp';
+import companyWardInteriorImg from '../assets/products/hospital_bed_ordinary_no_wheels.webp';
+import heroMicroscopeDeskImg from '../assets/products/microscope_olympus_cx23.webp';
+import serviceProcurementImg from '../assets/about-service-procurement.webp';
+import serviceSalesImg from '../assets/about-service-sales.webp';
+import serviceDeliveryImg from '../assets/about-service-delivery.webp';
+import serviceRepairTechImg from '../assets/about-service-repair.webp';
 
 const WHO_WE_ARE_PILLARS = [
   {

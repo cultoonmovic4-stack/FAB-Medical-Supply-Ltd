@@ -2,16 +2,16 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { LogoLoader, HomeHero } from '../components';
 
-// Verified high-clarity equipment photography for the 9 Official Departments
-import ctScannerImg from '../assets/products/ct_scanner_siemens.webp';
-import bpMonitorImg from '../assets/products/blood_pressure_monitor.webp';
-import monitorImg from '../assets/products/patient_monitor_icu_ge.webp';
-import operatingTableImg from '../assets/products/operating_table.webp';
-import anesthesiaImg from '../assets/products/anesthesia_machine.webp';
-import microscopeImg from '../assets/products/microscope_optical.webp';
-import wheelchairImg from '../assets/products/wheelchair_manual.webp';
-import endoscopeImg from '../assets/products/endoscope.webp';
-import autoclaveImg from '../assets/products/autoclave_benchtop.webp';
+// Verified authentic client equipment photography for the 9 Official Departments
+import veinFinderImg from '../assets/products/vein_finder_clinical.webp';
+import otoscopeImg from '../assets/products/diagnostic_otoscope_clinical.webp';
+import oxygenConcentratorImg from '../assets/products/oxygen_concentrator_double_flow.webp';
+import penguinSuckerImg from '../assets/products/neonatal_penguin_sucker.webp';
+import theatreLightsImg from '../assets/products/theatre_lights_ceiling_led.webp';
+import microscopeImg from '../assets/products/microscope_olympus_cx23.webp';
+import wheelchairMatrixImg from '../assets/products/wheelchair_matrix_manual.webp';
+import mobilityWalkerImg from '../assets/products/mobility_walker_foldable.webp';
+import autoclaveSterilizerImg from '../assets/products/autoclave_steam_sterilizer.webp';
 
 // Section 4: Complete Healthcare Ecosystem Scene
 import { CompleteHealthcareEcosystemScene } from './HomeSection4Test';
@@ -20,14 +20,14 @@ const DEPARTMENTS = [
   {
     num: '01',
     id: 'radiology-imaging',
-    tag: 'Diagnostic Imaging',
-    title: 'Radiology & Imaging',
+    tag: 'Diagnostic Care',
+    title: 'Radiology & Diagnostics',
     items: [
-      'CT Scanners (Computed Tomography)',
-      'Ultrasound & Color Doppler Scanners',
-      'Fixed & Mobile Digital X-Ray Systems',
+      'Vein Finders (Clinical Vascular Access)',
+      'Touchscreen Vital Signs Telemetry',
+      'Ultrasound Probe Cleanser Hygiene',
     ],
-    image: ctScannerImg,
+    image: veinFinderImg,
   },
   {
     num: '02',
@@ -35,11 +35,11 @@ const DEPARTMENTS = [
     tag: 'Outpatient Care',
     title: 'OPD & Consultation',
     items: [
-      'Clinical Examination Couches',
-      'Digital & Manual Blood Pressure Monitors',
-      'Sphygmomanometers, Otoscopes & Stethoscopes',
+      'Otoscopes & Clinical Pen Torches',
+      'Littman Classic III & Professional Stethoscopes',
+      'Hygienic Silicone Clip-on Nurse Watches',
     ],
-    image: bpMonitorImg,
+    image: otoscopeImg,
   },
   {
     num: '03',
@@ -47,11 +47,11 @@ const DEPARTMENTS = [
     tag: 'Critical Care',
     title: 'Emergency & ICU',
     items: [
-      'Multi-Parameter ICU Patient Monitors',
-      'Medical Oxygen Concentrators & Ventilators',
-      'Defibrillators, Infusion & Syringe Pumps',
+      'Double-Flow Oxygen Concentrators',
+      'Glossy Black Oxygen Cylinders & Regulators',
+      'Multi-Parameter Patients Monitors & Nebulizers',
     ],
-    image: monitorImg,
+    image: oxygenConcentratorImg,
   },
   {
     num: '04',
@@ -59,11 +59,11 @@ const DEPARTMENTS = [
     tag: 'Maternal & Neonatal',
     title: 'Maternity & Pediatrics',
     items: [
-      'Obstetric Maternity Delivery Beds',
-      'Neonatal Infant Incubators & Radiant Warmers',
-      'Fetal Heart Rate & Maternal Monitors',
+      'Penguin Sucker Neonatal Resuscitation Bulbs',
+      'Inpatient Hospital Recovery Beds',
+      'Ward Screens & Clinical Privacy Partitions',
     ],
-    image: operatingTableImg,
+    image: penguinSuckerImg,
   },
   {
     num: '05',
@@ -71,11 +71,11 @@ const DEPARTMENTS = [
     tag: 'Surgical Suite',
     title: 'Operating Theatre',
     items: [
-      'Anesthesia Workstations & Operating Tables',
-      'Electrosurgical Diathermy Generators',
-      'Stainless Steel Surgical Instrument Kits & Trays',
+      'Theatre Ceiling Lights (Dual-Dome & Single-Head)',
+      'Theatre Light Rechargeable Battery Units',
+      'Operating Table Hydraulic & Portable Suction Machines',
     ],
-    image: anesthesiaImg,
+    image: theatreLightsImg,
   },
   {
     num: '06',
@@ -83,9 +83,9 @@ const DEPARTMENTS = [
     tag: 'Pathology & Diagnostics',
     title: 'Clinical Laboratory',
     items: [
-      'Hematology, Chemistry & Diagnostic Analyzers',
-      'Binocular Optical & Research Microscopes',
-      'Clinical Centrifuges & Class II Biosafety Cabinets',
+      'Olympus CX23 Biological Microscopes',
+      'Purple Top (EDTA) & Red Top (Clot) Vacuum Tubes',
+      'Plastic Pasteur Pipettes 3ml & 5ml',
     ],
     image: microscopeImg,
   },
@@ -95,23 +95,23 @@ const DEPARTMENTS = [
     tag: 'Ward Infrastructure',
     title: 'Hospital Furniture',
     items: [
-      'Manual & ABS Crank Hospital Ward Beds',
-      'Foldable Manual & Motorized Electric Wheelchairs',
-      'Bedside Lockers, Overbed Tables & Stretchers',
+      'Matrix Wheelchairs (Aluminum Alloy / Steel)',
+      'Adjustable Rolling Overbed Tables',
+      'Ordinary Beds With No Wheels & Privacy Screens',
     ],
-    image: wheelchairImg,
+    image: wheelchairMatrixImg,
   },
   {
     num: '08',
     id: 'specialized-departments',
-    tag: 'Specialty Clinics',
-    title: 'Specialized Departments',
+    tag: 'Mobility & Therapy',
+    title: 'Mobility & Rehabilitation',
     items: [
-      'Clinical Video Endoscopy Systems',
-      'ENT Examination Units & Scopes',
-      'Dental Chair Units, Dialysis & Physiotherapy',
+      'Foldable Rehabilitation Mobility Walkers',
+      'Treatment Trolleys 2 Shelves & 3 Shelves',
+      'Assisted Living Patient Support Hardware',
     ],
-    image: endoscopeImg,
+    image: mobilityWalkerImg,
   },
   {
     num: '09',
@@ -119,11 +119,11 @@ const DEPARTMENTS = [
     tag: 'Sterilization & Utility',
     title: 'Supporting & Utility',
     items: [
-      'Portable & Benchtop Steam Autoclave Sterilizers',
-      'Medical & Pharmacy Cold-Chain Refrigerators',
-      'Hospital Linen Trolleys & Infection Control',
+      'Stainless Steel Steam Sterilizers',
+      'Medical Foot-Pedal Waste Bins (Biohazard)',
+      'Multi-Tier Mobile Stainless Treatment Trolleys',
     ],
-    image: autoclaveImg,
+    image: autoclaveSterilizerImg,
   },
 ];
 

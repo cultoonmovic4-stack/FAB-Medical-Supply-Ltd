@@ -12,15 +12,6 @@ const Services = lazy(() => import('./pages/Services'));
 const WhoWeServe = lazy(() => import('./pages/WhoWeServe'));
 const Contact = lazy(() => import('./pages/Contact'));
 
-// Internal UI test labs — available in local dev only, excluded from production builds
-const AboutHeroTest = import.meta.env.DEV ? lazy(() => import('./pages/AboutHeroTest')) : null;
-const WhoWeServeHeroTest = import.meta.env.DEV ? lazy(() => import('./pages/WhoWeServeHeroTest')) : null;
-const ProductsHeroTest = import.meta.env.DEV ? lazy(() => import('./pages/ProductsHeroTest')) : null;
-const ProductCardTest = import.meta.env.DEV ? lazy(() => import('./pages/ProductCardTest')) : null;
-const ProductDetailTest = import.meta.env.DEV ? lazy(() => import('./pages/ProductDetailTest')) : null;
-const HomeSection2Test = import.meta.env.DEV ? lazy(() => import('./pages/HomeSection2Test')) : null;
-const HomeSection3Test = import.meta.env.DEV ? lazy(() => import('./pages/HomeSection3Test')) : null;
-const HomeSection4Test = import.meta.env.DEV ? lazy(() => import('./pages/HomeSection4Test')) : null;
 
 export default function App() {
   const location = useLocation();
@@ -124,18 +115,6 @@ export default function App() {
             <Route path="/services" element={<Services onNavigate={handleNavigate} />} />
             <Route path="/who-we-serve" element={<WhoWeServe />} />
             <Route path="/contact" element={<Contact />} />
-            {import.meta.env.DEV && (
-              <>
-                <Route path="/about-hero-test" element={<AboutHeroTest />} />
-                <Route path="/products-hero-test" element={<ProductsHeroTest />} />
-                <Route path="/product-card-test" element={<ProductCardTest />} />
-                <Route path="/product-detail-test" element={<ProductDetailTest />} />
-                <Route path="/home-section2-test" element={<HomeSection2Test />} />
-                <Route path="/home-section3-test" element={<HomeSection3Test />} />
-                <Route path="/home-section4-test" element={<HomeSection4Test />} />
-                <Route path="/who-we-serve-hero-test" element={<WhoWeServeHeroTest />} />
-              </>
-            )}
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>

@@ -62,22 +62,41 @@ export default function Products({ onNavigate }) {
     if (applicationFilter === 'diagnostic') {
       return (
         cat === 'radiology-imaging' ||
+        cat === 'opd-consultation' ||
         name.includes('scanner') ||
         name.includes('ultrasound') ||
         name.includes('doppler') ||
         name.includes('x-ray') ||
         name.includes('analyzer') ||
-        name.includes('ecg')
+        name.includes('ecg') ||
+        name.includes('vein') ||
+        name.includes('otoscope') ||
+        name.includes('stethoscope') ||
+        name.includes('torch') ||
+        name.includes('oximeter') ||
+        name.includes('watch') ||
+        name.includes('stand') ||
+        name.includes('speculum') ||
+        name.includes('muac')
       );
     }
     if (applicationFilter === 'critical-care') {
       return (
         cat === 'emergency-icu' ||
+        cat === 'maternity-pediatrics' ||
         name.includes('monitor') ||
         name.includes('oxygen') ||
         name.includes('concentrator') ||
         name.includes('ventilator') ||
-        name.includes('vital')
+        name.includes('vital') ||
+        name.includes('trolley') ||
+        name.includes('cylinder') ||
+        name.includes('regulator') ||
+        name.includes('nebulizer') ||
+        name.includes('mask') ||
+        name.includes('penguin') ||
+        name.includes('sucker') ||
+        name.includes('mva')
       );
     }
     if (applicationFilter === 'theatre') {
@@ -87,7 +106,12 @@ export default function Products({ onNavigate }) {
         name.includes('surgical') ||
         name.includes('anesthesia') ||
         name.includes('electrosurgical') ||
-        name.includes('endoscope')
+        name.includes('endoscope') ||
+        name.includes('theatre') ||
+        name.includes('suction') ||
+        name.includes('light') ||
+        name.includes('mva') ||
+        name.includes('speculum')
       );
     }
     if (applicationFilter === 'laboratory') {
@@ -96,18 +120,34 @@ export default function Products({ onNavigate }) {
         name.includes('centrifuge') ||
         name.includes('microscope') ||
         name.includes('autoclave') ||
-        name.includes('biosafety')
+        name.includes('biosafety') ||
+        name.includes('sterilizer') ||
+        name.includes('olympus') ||
+        name.includes('pipette') ||
+        name.includes('cleanser') ||
+        name.includes('stool') ||
+        name.includes('xsz') ||
+        name.includes('top')
       );
     }
     if (applicationFilter === 'furniture') {
       return (
         cat === 'hospital-furniture' ||
-        cat === 'opd-consultation' ||
+        cat === 'specialized-departments' ||
+        cat === 'utility-services' ||
         name.includes('couch') ||
         name.includes('bed') ||
         name.includes('wheelchair') ||
+        name.includes('table') ||
         name.includes('locker') ||
-        name.includes('trolley')
+        name.includes('trolley') ||
+        name.includes('screen') ||
+        name.includes('walker') ||
+        name.includes('stand') ||
+        name.includes('stool') ||
+        name.includes('box') ||
+        name.includes('pin') ||
+        name.includes('bin')
       );
     }
     return true;

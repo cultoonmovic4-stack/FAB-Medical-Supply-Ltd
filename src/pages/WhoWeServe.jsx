@@ -2,16 +2,16 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import Container from '../components/Container';
 
-// Section 1 & 2 photographic assets
-import heroRadiologyImg from '../assets/about/about-who-radiology.webp';
-import zoneTheatreImg from '../assets/about/about-company-operating-room.webp';
-import zoneRadiologyImg from '../assets/about/about-company-control-suite.webp';
-import zoneWardImg from '../assets/about/about-company-ward-interior.webp';
-import categoryLabImg from '../assets/category-laboratory.webp';
-import categoryOpdImg from '../assets/category-opd-consultation.webp';
+// Section 1 & 2 photographic assets - authentic client equipment photography
+import heroRadiologyImg from '../assets/products/theatre_lights_ceiling_led.webp';
+import zoneTheatreImg from '../assets/products/operating_table_hydraulic.webp';
+import zoneRadiologyImg from '../assets/products/vital_signs_monitor_touch.webp';
+import zoneWardImg from '../assets/products/hospital_bed_ordinary_no_wheels.webp';
+import categoryLabImg from '../assets/products/microscope_olympus_cx23.webp';
+import categoryOpdImg from '../assets/products/diagnostic_otoscope_clinical.webp';
 
 // Section 3 photographic assets (matching Home page Who We Serve)
-import mulagoHospitalImg from '../assets/new images/mulago hospital.jpg';
+import mulagoHospitalImg from '../assets/mulago hospital.jpg';
 import labsImg from '../assets/medical laboratory.jpg';
 import healthCentresImg from '../assets/who-we-serve-medcare.jpg';
 import ngosImg from '../assets/ngos.jpg';

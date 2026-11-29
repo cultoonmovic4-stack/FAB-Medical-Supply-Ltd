@@ -375,6 +375,3901 @@ const equipmentKnowledge = {
       { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
     ],
   },
+
+  // Suction Machine
+  'portable-suction-machine': {
+    productType: 'Portable Clinical Electric Suction Machine',
+    application: 'Emergency Airway Clearance, Surgical Aspiration & Secretion Removal',
+    clinicalUse: 'Operating Theatres, Emergency/ICU, Ambulance Field Units, Minor Surgery Suites',
+    manufacturer: 'Clinical Suction Systems Partner (FAB Verified Supply)',
+    overview: 'The Portable Suction Machine is a compact, high-efficiency medical aspiration unit weighing only 7.6kg with a space-saving hidden suction bottle architecture. Engineered for emergency and outdoor hospital use, it delivers a powerful air flow rate greater than 15L/min with advanced overflow protection to prevent pus and mucus leakage. Certified by CE, FDA, and ISO13485, every unit undergoes 100% inspection and is backed by a 1-year warranty.',
+    howItWorks: 'Driven by an oil-free clinical vacuum pump generating airflow exceeding 15L/min through a collection jar with a hidden bottle mount. Air and biological liquids are drawn under negative pressure through patient suction tubing, while an advanced multi-stage overflow protection valve automatically blocks liquid ingress, preventing pus, mucus, or fluids from entering the internal mechanism.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Compact Emergency Deployment',
+        desc: 'Lightweight at 7.6kg with a recessed hidden suction bottle architecture, the unit deploys instantly in emergency rooms, surgical theatres, or outdoor field scenarios.',
+      },
+      {
+        num: '02',
+        title: 'High Airflow Vacuum Aspiration',
+        desc: 'Delivers an airflow rate greater than 15L/min with collection jar, rapidly generating controlled negative pressure to evacuate blood, pus, and secretions.',
+      },
+      {
+        num: '03',
+        title: 'Advanced Overflow Protection & Containment',
+        desc: 'Integrated overflow mechanism stops fluid ingress into internal pump components, safeguarding motor hygiene under CE, FDA, and ISO13485 compliance.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Emergency & Outdoor Field Care: Immediate airway clearance and patient resuscitation in mobile triage, ambulances, and remote field medical response.',
+      'Operating Theatre & Surgical Aspiration: Rapid continuous suctioning of blood, irrigation fluids, and tissue debris with >15L/min airflow rate.',
+      'Inpatient Ward & Secretion Clearance: Relieving respiratory obstruction by evacuating thick mucus, pus, and fluids with advanced overflow safety.',
+      'Custom Clinical Outfitting (OEM/ODM): Versatile medical suction systems customizable for hospital departments with 100% pre-shipment inspection.',
+    ],
+    highlights: [
+      { title: 'Compact and Portable Design', description: 'Lightweight at 7.6kg with hidden suction bottle, ideal for emergency and outdoor use.' },
+      { title: 'Advanced Overflow Protection', description: 'Prevents pus and mucus from leaking into the machine, ensuring safety and hygiene.' },
+      { title: 'High Air Flow Rate', description: 'Delivers air flow rate greater than 15L/min with jar for efficient suction.' },
+      { title: 'Comprehensive Certifications', description: 'Certified by CE, FDA, and ISO13485 for medical safety and compliance.' },
+      { title: '1-Year Warranty Coverage', description: 'Includes 1-year warranty for peace of mind and product reliability.' },
+      { title: 'OEM and ODM Services', description: 'Offers full customization, minor customization, and flexible customization options.' },
+      { title: '100% Product Inspection', description: 'Every unit undergoes visual and functional inspection before shipping.' },
+    ],
+    features: [
+      {
+        title: 'Compact and Portable Design',
+        description: 'Lightweight at 7.6kg with hidden suction bottle, ideal for emergency and outdoor use.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Advanced Overflow Protection',
+        description: 'Prevents pus and mucus from leaking into the machine, ensuring safety and hygiene.',
+        icon: 'shield',
+      },
+      {
+        title: 'High Air Flow Rate',
+        description: 'Delivers air flow rate greater than 15L/min with jar for efficient suction.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Comprehensive Certifications',
+        description: 'Certified by CE, FDA, and ISO13485 for medical safety and compliance.',
+        icon: 'award',
+      },
+      {
+        title: '1-Year Warranty Coverage',
+        description: 'Includes 1-year warranty for peace of mind and product reliability.',
+        icon: 'check',
+      },
+      {
+        title: 'OEM and ODM Services',
+        description: 'Offers full customization, minor customization, and flexible customization options.',
+        icon: 'refresh',
+      },
+      {
+        title: '100% Product Inspection',
+        description: 'Every unit undergoes visual and functional inspection before shipping.',
+        icon: 'tool',
+      },
+    ],
+    specifications: [
+      { label: 'Weight & Portability', value: 'Lightweight at 7.6kg with hidden suction bottle (emergency and outdoor ready)' },
+      { label: 'Air Flow Rate', value: 'Greater than 15L/min with jar for efficient suction' },
+      { label: 'Overflow Protection', value: 'Advanced overflow protection preventing pus & mucus from leaking into machine' },
+      { label: 'Certifications', value: 'CE, FDA, and ISO13485 certified for medical safety and compliance' },
+      { label: 'Warranty Coverage', value: '1-Year warranty for peace of mind and product reliability' },
+      { label: 'OEM & ODM Customization', value: 'Full customization, minor customization, and flexible options' },
+      { label: 'Inspection Standard', value: '100% visual and functional inspection before shipping' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+  'suction-machine-theatre': {
+    productType: 'Portable Clinical Electric Suction Machine',
+    application: 'Surgical Aspiration, Airway Clearance & Fluid Removal',
+    clinicalUse: 'Operating Theatres, Emergency/ICU, Minor Surgery Suites',
+    manufacturer: 'Clinical Suction Systems Partner (FAB Verified Supply)',
+    overview: 'The Portable Suction Machine is a high-vacuum, high-flow medical aspiration unit engineered for rapid clearance of blood, secretions, and fluids during surgical interventions and emergency airway procedures.',
+    howItWorks: 'Driven by an oil-free piston vacuum pump that draws air rapidly from a sealed polycarbonate collection jar.',
+    whatItIsUsedFor: [
+      'Intraoperative Surgical Aspiration: Evacuating blood and bodily fluids to preserve a clear operating field.',
+      'Emergency Airway Clearance: Removing mucus, vomitus, and secretions in trauma and resuscitation.',
+    ],
+    features: [
+      {
+        title: 'Oil-Free Piston Pump',
+        description: 'Lubrication-free pump design ensures clean exhaust with minimal routine maintenance requirements.',
+        icon: 'tool',
+      },
+    ],
+    specifications: [
+      { label: 'Equipment Classification', value: 'High-Vacuum / High-Flow Medical Suction Apparatus' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // Theatre Ceiling Lights
+  'theatre-ceiling-lights': {
+    productType: '200,000 Lux Shadow-Free Ceiling LED Operating Theatre Light (3500K–5000K)',
+    application: 'Shadowless Surgical Cavity Illumination & True-Color Tissue Visualization',
+    clinicalUse: 'General Surgery, Orthopedics, Neurosurgery, Cardiovascular, Gynecology & Trauma Theatres',
+    manufacturer: 'Surgical Lighting Partner (FAB Verified Supply)',
+    overview: 'The Theatre Ceiling Lights system delivers up to 200,000 Lux of uniform, shadow-free surgical illumination engineered for unobstructed visibility across complex operative procedures. Featuring accurate tissue color reproduction to support surgical precision and safety, flexible 3500K–5000K color temperature tuning, an ultra-long LED lifespan up to 80,000 hours, and a responsive multi-joint arm for stable, exact beam positioning, it offers dependable energy-efficient performance across diverse operating theatre scenarios.',
+    howItWorks: 'High-efficiency LED clusters rated up to 80,000 hours focus up to 200,000 Lux of overlapping, shadow-free light across the surgical field while accurately reproducing natural tissue tones. Mounted on a balanced multi-joint articulated arm for drift-free stability, clinicians adjust color temperature smoothly from 3500K to 5000K to optimize vascular and tissue contrast for each procedure.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Multi-Joint Arm Positioning',
+        desc: 'Move the multi-joint articulated ceiling arm effortlessly into the exact operative angle needed, achieving stable, drift-free light suspension.',
+      },
+      {
+        num: '02',
+        title: '200,000 Lux & 3500K–5000K Calibration',
+        desc: 'Dial illumination intensity up to 200,000 Lux and adjust color temperature across 3500K–5000K to suit surgical tissue depth and surgeon preference.',
+      },
+      {
+        num: '03',
+        title: 'True-Color Shadowless Visualization',
+        desc: 'Operate with uniform, shadow-free clarity and accurate tissue color reproduction backed by stable, energy-efficient 80,000-hour LED performance.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Deep-Cavity & Complex General Surgery: Delivering up to 200,000 Lux of uniform, shadow-free light into abdominal, pelvic, and thoracic surgical sites.',
+      'Vascular, Plastic & Micro-Surgical Precision: Accurately reproducing tissue colors across arteries, nerves, and organs to support precise clinical judgment and operation safety.',
+      'Multi-Specialty Operating Theatre Customization: Adapting instantly between warm and cool daylight hues with flexible 3500K–5000K adjustment for diverse specialties.',
+      'High-Uptime Hospital Theatre Infrastructure: Minimizing maintenance downtime and power draw with long-lasting 80,000-hour energy-efficient LED modules and stable multi-joint positioning.',
+    ],
+    highlights: [
+      { title: '200,000 Lux Shadow-Free Lighting', description: 'Delivers up to 200,000 Lux with uniform, shadow-free lighting, ensuring clear visibility throughout surgical procedures.' },
+      { title: 'Accurate Tissue Color Reproduction', description: 'Accurately reproduces tissue colors, helping surgeons make precise judgments and improving operation safety.' },
+      { title: '3500K–5000K Color Temperature', description: 'Flexible 3500K–5000K adjustment to meet different surgical environments and doctor preferences.' },
+      { title: '80,000-Hour LED Lifespan', description: 'LED lifespan up to 80,000 hours, reducing maintenance costs while ensuring stable and energy-efficient performance.' },
+      { title: 'Multi-Joint Articulated Arm', description: 'Multi-joint arm design allows precise positioning and stable operation, suitable for various surgical scenarios.' },
+    ],
+    features: [
+      {
+        title: '200,000 Lux Shadow-Free Lighting',
+        description: 'Uniform, shadow-free lighting up to 200,000 Lux ensuring clear visibility throughout surgical procedures.',
+        icon: 'sun',
+      },
+      {
+        title: 'Accurate Tissue Color Reproduction',
+        description: 'Accurately reproduces tissue colors to assist surgeon judgment and enhance operation safety.',
+        icon: 'eye',
+      },
+      {
+        title: '3500K–5000K Color Temperature',
+        description: 'Flexible 3500K–5000K adjustment tailored to surgical environments and clinician preference.',
+        icon: 'sliders',
+      },
+      {
+        title: '80,000-Hour LED Lifespan',
+        description: 'Up to 80,000 hours LED service life reducing maintenance costs with energy-efficient stability.',
+        icon: 'clock',
+      },
+      {
+        title: 'Multi-Joint Articulated Arm',
+        description: 'Multi-joint arm structure enables precise positioning and stable operation across surgical setups.',
+        icon: 'refresh',
+      },
+    ],
+    specifications: [
+      { label: 'Illuminance Output', value: 'Up to 200,000 Lux uniform, shadow-free surgical illumination' },
+      { label: 'Tissue Color Rendering', value: 'Accurate tissue color reproduction for precise judgment and safety' },
+      { label: 'Color Temperature Range', value: 'Flexible 3500K–5000K adjustable spectrum' },
+      { label: 'LED Lifespan', value: 'Up to 80,000 hours energy-efficient service life' },
+      { label: 'Suspension & Positioning', value: 'Multi-joint articulated arm for precise, stable positioning' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+  'led-theatre-lights': {
+    productType: 'Ceiling-Mounted Surgical LED Theatre Lighting System',
+    application: 'Shadowless Operating Theatre Cavity Illumination',
+    clinicalUse: 'General Surgery, Orthopedics, Neurosurgery, Laparoscopy Suites',
+    manufacturer: 'Surgical Lighting Partner (FAB Verified Supply)',
+    overview: 'The Theatre Ceiling Lights system is a high-performance surgical illumination console delivering pure white, shadow-free illumination across operating cavities.',
+    howItWorks: 'An array of high-efficiency surgical LED diodes arranged in multi-lens optical domes focuses light beams onto the surgical field.',
+    whatItIsUsedFor: [
+      'Deep Cavity Surgery: Penetrating illumination into abdominal, thoracic, and pelvic operative sites.',
+    ],
+    features: [
+      {
+        title: 'Shadowless Optical Matrix',
+        description: 'Multi-cluster LED arrangement delivers homogeneous illumination even during obstruction.',
+        icon: 'sun',
+      },
+    ],
+    specifications: [
+      { label: 'Equipment Classification', value: 'Surgical Operating Light System (IEC 60601-2-41)' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // Clinical Vein Finders
+  'vein-finders': {
+    productType: 'Handheld 6-LED Red Transillumination Vein Finder',
+    application: 'Subcutaneous Vein Visualization & Venipuncture / IV Access Guidance',
+    clinicalUse: 'Phlebotomy, Pediatrics, Geriatrics, Emergency Triage, OPD & Difficult-Access IV Starts',
+    manufacturer: 'Diagnostic Innovations Partner (FAB Verified Supply)',
+    overview:
+      'A pocket-sized handheld vascular transilluminator built with a durable gold anodized aluminum body (approx. 11 cm long) and a linear 6-LED red/near-infrared array (~625 nm wavelength). Powered by a built-in USB rechargeable battery with a tip rotary/push intensity switch and supplied in a padded metal tin case, it helps clinicians clearly visualize superficial veins on hands, wrists, and arms prior to blood draws or IV cannulation.',
+    howItWorks:
+      'Six independent high-intensity red/near-infrared LEDs (~625 nm) penetrate shallow subcutaneous tissue when held gently against or angled over the skin. Deoxygenated hemoglobin absorbs these wavelengths more strongly than surrounding fat and tissue, projecting superficial veins as distinct dark lines against a bright glowing red backdrop.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Power On & Intensity Tuning',
+        desc: 'Remove the 11 cm gold anodized unit from its padded metal tin case, turn it on via the rotary/push switch at the tip, and adjust brightness to suit ambient room lighting and skin depth.',
+      },
+      {
+        num: '02',
+        title: '6-LED Subcutaneous Transillumination',
+        desc: 'Position the linear 6-LED strip gently over the hand, wrist, or forearm so ~625 nm red/near-infrared light illuminates the tissue and outlines superficial veins as clear dark paths.',
+      },
+      {
+        num: '03',
+        title: 'Targeted Venipuncture & Wipe-Down',
+        desc: 'Proceed with first-attempt blood collection or IV insertion along the mapped vessel path, then wipe clean the smooth aluminum body and return it to the padded case or recharge via USB.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Pediatric & Geriatric Venipuncture: Visualizing small, fragile, or deep-seated superficial veins on pediatric and elderly patients to reduce painful repeat needle sticks.',
+      'Difficult-Access IV Cannulation: Guiding catheter placement in dehydrated, edematous, or difficult vascular access patients on hands, wrists, and arms.',
+      'Routine Outpatient Phlebotomy: Speeding up diagnostic venipuncture workflows in outpatient labs, blood collection bays, and hospital wards.',
+      'Portable Ward & Triage Vascular Rounds: Providing rapid pocket-carry vein mapping during ward rounds and emergency triage with USB rechargeability and protective metal tin storage.',
+    ],
+    highlights: [
+      {
+        title: '6-LED Red Transillumination Array',
+        description:
+          'Uses six independent high-intensity red/near-infrared LEDs (typically around 625 nm wavelength) arranged in a linear strip to penetrate subcutaneous tissue, making superficial veins appear as dark lines against a glowing red backdrop.',
+      },
+      {
+        title: 'Durable Gold Anodized Aluminum Body',
+        description:
+          'Built from lightweight, heat-dissipating aluminum alloy (approx. 11 cm long) that resists wear and is easy to wipe clean between patients.',
+      },
+      {
+        title: 'USB Rechargeable Battery',
+        description:
+          'Features a built-in rechargeable battery with an included USB charging cable and a rotary/push switch at the tip for adjustable light intensity.',
+      },
+      {
+        title: 'Clinical Applications',
+        description:
+          'Assists nurses, phlebotomists, and clinicians in locating veins on the hands, wrists, and arms—particularly helpful for pediatric, geriatric, or difficult-access patients during blood draws and IV starts.',
+      },
+      {
+        title: 'Protective Storage Case',
+        description:
+          'Supplied in a padded metal tin case to protect the LED lens and housing during transport or ward rounds.',
+      },
+    ],
+    features: [
+      {
+        title: '6-LED Red Transillumination Array',
+        description: 'Six ~625 nm linear LEDs reveal superficial veins as dark lines over a glowing red field.',
+        icon: 'search',
+      },
+      {
+        title: 'Gold Anodized Aluminum Body',
+        description: 'Lightweight ~11 cm heat-dissipating alloy body resists wear and wipes clean easily.',
+        icon: 'shield',
+      },
+      {
+        title: 'USB Rechargeable & Adjustable',
+        description: 'Built-in rechargeable battery, USB cable, and tip rotary/push brightness switch.',
+        icon: 'battery',
+      },
+      {
+        title: 'Hand, Wrist & Arm Vein Mapping',
+        description: 'Ideal for pediatric, geriatric, and difficult-access venipuncture and IV starts.',
+        icon: 'activity',
+      },
+      {
+        title: 'Padded Metal Tin Storage Case',
+        description: 'Protects the LED lens array and anodized body between ward rounds and transport.',
+        icon: 'check',
+      },
+    ],
+    specifications: [
+      { label: 'Light Source & Wavelength', value: '6 independent high-intensity red/near-infrared LEDs (~625 nm linear strip)' },
+      { label: 'Body Material & Size', value: 'Lightweight, heat-dissipating gold anodized aluminum alloy (approx. 11 cm long)' },
+      { label: 'Power & Control', value: 'Built-in USB rechargeable battery (USB cable included) with tip rotary/push dimming switch' },
+      { label: 'Clinical Target Sites', value: 'Hands, wrists, and arms for pediatric, geriatric, and difficult-access blood draws & IV starts' },
+      { label: 'Packaging & Protection', value: 'Supplied in a padded metal tin storage case' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+  'vein-finder-clinical': {
+    productType: 'Handheld Clinical Vein Illumination Device',
+    application: 'Subcutaneous Vein Visualization & Vascular Mapping',
+    clinicalUse: 'Phlebotomy, Pediatrics, Emergency Triage, Oncology Infusions',
+    overview: 'Vein Finders are portable transillumination devices that assist healthcare workers in locating veins quickly.',
+    howItWorks: 'The unit emits targeted optical wavelengths that are preferentially absorbed by blood vessels.',
+    whatItIsUsedFor: ['Pediatric & Neonatal Venipuncture: Locating fragile veins.'],
+    features: [{ title: 'Optical LED Matrix', description: 'Focused multi-LED emitters.', icon: 'search' }],
+    specifications: [{ label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' }],
+  },
+
+  // Waste Bins
+  'waste-bins': {
+    productType: 'FDA-Approved PP Hands-Free Pedal Clinical Waste Bins (15L–60L)',
+    application: 'Infection Control, Hands-Free Waste Containment & Clinical Hygiene Management',
+    clinicalUse: 'Hospital Wards, Operating Theatres, Diagnostic Laboratories, OPD Clinics, Isolation Rooms',
+    manufacturer: 'Certified Hospital Sanitation Partner (FAB Verified Supply)',
+    overview: 'The Waste Bins range is constructed from FDA-approved PP plastic via seamless one-time injection molding for superior toughness, anti-aging durability, and clinical hygiene. Holding ISO13485, CE, and FDA certifications, each receptacle features hands-free foot-pedal actuation paired with a tightly sealed closed anti-odor system across versatile 15L, 20L, 30L, 40L, 50L, and 60L capacities, with full OEM/ODM customization available.',
+    howItWorks: 'Engineered with one-time injection molded FDA-approved PP plastic walls that resist impact, chemical cleaning, and material aging. Stepping gently on the mechanical foot pedal opens the lid hands-free to eliminate touch contamination, while releasing the pedal engages the tightly sealed closed anti-odor barrier to isolate clinical waste safely across 15L–60L capacity configurations.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Capacity Selection & Bag Lining',
+        desc: 'Deploy the required bin volume (15L, 20L, 30L, 40L, 50L, or 60L) constructed from one-time injection molded FDA-approved PP plastic and insert a clinical waste liner.',
+      },
+      {
+        num: '02',
+        title: 'Hands-Free Pedal Actuation',
+        desc: 'Depress the foot pedal to lift the hinged lid cleanly without hand contact, preventing cross-contamination during clinical waste disposal.',
+      },
+      {
+        num: '03',
+        title: 'Tight-Seal Anti-Odor Closure',
+        desc: 'Release the foot pedal so the precision-molded lid snaps closed into its tight anti-odor seal under ISO13485, CE, and FDA hygiene compliance.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Infection-Free Hospital Ward Disposal: Hands-free pedal actuation preventing hand-touch pathogen transfer in inpatient rooms, nursing stations, and isolation units.',
+      'Operating Theatre & Lab Waste Containment: High-toughness, one-time injection molded FDA-approved PP bins available in 15L to 60L sizes for soiled dressings and lab disposables.',
+      'Odor-Controlled OPD & Outpatient Clinics: Tightly sealed closed anti-odor lid system keeping consultation rooms, waiting bays, and treatment suites hygienic and fresh.',
+      'Custom Hospital & Institutional Outfitting (OEM/ODM): Flexible customization from client samples or facility designs under full ISO13485, CE, and FDA quality certification.',
+    ],
+    highlights: [
+      { title: 'FDA Approved Material', description: 'Constructed from FDA approved PP plastic ensuring safety and hygiene.' },
+      { title: 'Multiple Capacity Options', description: 'Available in 15L, 20L, 30L, 40L, 50L, and 60L sizes to fit various needs.' },
+      { title: 'Customization Support', description: 'OEM/ODM welcome with full customization options from samples or designs.' },
+      { title: 'Hygienic Design', description: 'Hands-free pedal operation and closed anti-odor system with tight seal.' },
+      { title: 'Durable Construction', description: 'One-time injection molding provides high toughness, anti-aging, and long life.' },
+      { title: 'Certified Quality', description: 'Holds ISO13485, CE, and FDA certificates for reliable performance.' },
+    ],
+    features: [
+      {
+        title: 'FDA Approved Material',
+        description: 'Constructed from FDA approved PP plastic ensuring safety and hygiene.',
+        icon: 'check',
+      },
+      {
+        title: 'Multiple Capacity Options',
+        description: 'Available in 15L, 20L, 30L, 40L, 50L, and 60L sizes to fit various needs.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Customization Support',
+        description: 'OEM/ODM welcome with full customization options from samples or designs.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Hygienic Design',
+        description: 'Hands-free pedal operation and closed anti-odor system with tight seal.',
+        icon: 'lock',
+      },
+      {
+        title: 'Durable Construction',
+        description: 'One-time injection molding provides high toughness, anti-aging, and long life.',
+        icon: 'shield',
+      },
+      {
+        title: 'Certified Quality',
+        description: 'Holds ISO13485, CE, and FDA certificates for reliable performance.',
+        icon: 'award',
+      },
+    ],
+    specifications: [
+      { label: 'FDA Approved Material', value: 'Constructed from FDA approved PP plastic ensuring safety and hygiene' },
+      { label: 'Multiple Capacity Options', value: 'Available in 15L, 20L, 30L, 40L, 50L, and 60L sizes' },
+      { label: 'Customization Support', value: 'OEM/ODM welcome with full customization options from samples or designs' },
+      { label: 'Hygienic Design', value: 'Hands-free pedal operation and closed anti-odor system with tight seal' },
+      { label: 'Durable Construction', value: 'One-time injection molding for high toughness, anti-aging, and long life' },
+      { label: 'Certified Quality', value: 'Holds ISO13485, CE, and FDA certificates' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+  'medical-waste-bins': {
+    productType: 'Color-Coded Clinical Biohazard Waste Separation Bins',
+    application: 'Infection Control, Sharps & Medical Waste Segregation',
+    clinicalUse: 'Hospital Wards, Theatres, Laboratories, OPD & Disposal Stations',
+    overview: 'Set of hands-free foot-pedal clinical waste bins manufactured with bold universal biohazard warnings.',
+    howItWorks: 'A durable mechanical foot pedal actuates the hermetically closing lid without hand contact.',
+    whatItIsUsedFor: ['Hospital Infection Control: Eliminating hand-touch contamination.'],
+    features: [{ title: 'Hands-Free Pedal', description: 'Heavy-duty foot pedal.', icon: 'tool' }],
+    specifications: [{ label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' }],
+  },
+
+  // Matrix Wheelchair
+  'matrix-wheelchair': {
+    productType: 'Matrix Foldable Manual Wheelchair',
+    application: 'Patient Mobility, Inpatient Transit & Home Care Rehabilitation',
+    clinicalUse: 'General Hospital Wards, Emergency Recovery, Assisted Living, Home Care',
+    manufacturer: 'Mobility Equipment Partner (FAB Verified Supply)',
+    overview: 'The Matrix Wheelchair is a durable, lightweight manual wheelchair engineered for hospital wards, clinic transit, and home recovery. Constructed with aluminum alloy or steel, it features 24-inch solid rear tires, comfortable leather cushioning, and compact folding portability supporting up to 100KG (220LB).',
+    howItWorks: 'Engineered for effortless manual transit and patient comfort. Constructed with an aluminum alloy or steel folding frame, the wheelchair operates via 24-inch solid rear drive tires and 8-inch front PVC castors, paired with adjustable footrests and an ergonomic leather cushion to support up to 100KG (220LB) safely under ISO and CE standards.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Quick-Fold Frame Deployment',
+        desc: 'The lightweight aluminum alloy or steel frame smoothly unfolds and locks into a stable, rigid configuration ideal for immediate hospital ward or home use.',
+      },
+      {
+        num: '02',
+        title: 'Ergonomic Seating & Footrest Adjustment',
+        desc: 'Patients are seated comfortably on the durable leather cushion, with customizable aluminum or plastic fold-plate footrests adjusted for proper leg support.',
+      },
+      {
+        num: '03',
+        title: 'Dual-Drive Navigation & Certified Load Support',
+        desc: 'Caregivers or patients propel effortlessly using 24-inch puncture-proof solid rear wheels and 8-inch PVC front castors, safely supporting up to 100KG under ISO and CE international standards.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Hospital & Ward Patient Transit: Rapid and comfortable transfer of admitted patients between triage, consultation rooms, diagnostic suites, and recovery wards with 100KG (220LB) certified load capacity.',
+      'Post-Operative & Rehabilitation Care: Dedicated mobility support for post-surgical, orthopedic, and physical therapy patients benefiting from the fatigue-reducing leather cushion and adjustable footrest plates.',
+      'Outpatient Consultation & Emergency Mobility: Immediate mobility assistance for arriving elderly or injured patients navigating clinic corridors and ramps with durable 8-inch front castors and 24-inch solid rear wheels.',
+      'Home Healthcare & Portable Transport: Compact folding structure easily collapses for vehicle trunk storage, tight domestic spaces, and assisted home living.',
+    ],
+    highlights: [
+      { title: 'Lightweight Design', description: 'Constructed with aluminum alloy or steel for easy portability.' },
+      { title: 'Foldable Structure', description: 'Compact folding design ideal for hospital and home use.' },
+      { title: 'High Weight Capacity', description: 'Supports up to 100KG or 220LB safely.' },
+      { title: 'Durable Tires', description: 'Equipped with 8-inch PVC front castors and 24-inch solid rear tires.' },
+      { title: 'Comfortable Cushion', description: 'Features a leather cushion for enhanced user comfort.' },
+      { title: 'Adjustable Footrest', description: 'Includes adjustable footrest with aluminum or plastic fold plate.' },
+      { title: 'ISO and CE Certified', description: 'Meets international safety standards with ISO and CE certifications.' },
+    ],
+    features: [
+      {
+        title: 'Lightweight Design',
+        description: 'Constructed with aluminum alloy or steel for easy portability.',
+        icon: 'shield',
+      },
+      {
+        title: 'Foldable Structure',
+        description: 'Compact folding design ideal for hospital and home use.',
+        icon: 'refresh',
+      },
+      {
+        title: 'High Weight Capacity',
+        description: 'Supports up to 100KG or 220LB safely.',
+        icon: 'check',
+      },
+      {
+        title: 'Durable Tires',
+        description: 'Equipped with 8-inch PVC front castors and 24-inch solid rear tires.',
+        icon: 'tool',
+      },
+      {
+        title: 'Comfortable Cushion',
+        description: 'Features a leather cushion for enhanced user comfort.',
+        icon: 'smile',
+      },
+      {
+        title: 'Adjustable Footrest',
+        description: 'Includes adjustable footrest with aluminum or plastic fold plate.',
+        icon: 'sliders',
+      },
+      {
+        title: 'ISO and CE Certified',
+        description: 'Meets international safety standards with ISO and CE certifications.',
+        icon: 'award',
+      },
+    ],
+    specifications: [
+      { label: 'Weight Capacity', value: 'Supports up to 100KG or 220LB safely' },
+      { label: 'Frame Construction', value: 'Lightweight aluminum alloy or steel for easy portability' },
+      { label: 'Folding Design', value: 'Compact foldable structure ideal for hospital and home use' },
+      { label: 'Front Castors', value: '8-inch PVC front castors' },
+      { label: 'Rear Tires', value: '24-inch solid rear tires' },
+      { label: 'Seating Cushion', value: 'Leather cushion for enhanced user comfort' },
+      { label: 'Footrest Assembly', value: 'Adjustable footrest with aluminum or plastic fold plate' },
+      { label: 'Certifications', value: 'ISO and CE certified (international safety standards)' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 1. Otoscope
+  'otoscope': {
+    productType: 'Lightweight Clinical Diagnostic Optical Otoscope',
+    application: 'Clinical Auditory & Ear Canal Diagnostic Examination',
+    clinicalUse: 'OPD Clinics, ENT Consultations, General Practice, Emergency Triage, Mobile Care',
+    manufacturer: 'Diagnostic Illumination Partner (FAB Verified Supply)',
+    overview: 'The Otoscope is an ultra-lightweight 15.5g clinical diagnostic instrument engineered for clear optical examination of the auditory canal and tympanic membrane. Featuring durable ABS construction (147mm x 53mm), dual AAA battery power, and clean-room manufacturing, it is fully certified to CE, FDA, and ISO13485 standards with optional color customization, custom logo branding, and worldwide shipping.',
+    howItWorks: 'Engineered with a lightweight 15.5g ABS ergonomic shell housing direct illumination optics powered by 2x AAA batteries. Clean-room manufactured and certified to CE, FDA, and ISO13485 standards, it delivers focused, uniform illumination directly into the external auditory canal for instant clinical visualization of the tympanic membrane.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Battery Insertion & Ergonomic Setup',
+        desc: 'Insert 2x AAA batteries into the ultra-lightweight 15.5g ABS handle (compact 147mm x 53mm profile) and select your clinic-preferred shell color.',
+      },
+      {
+        num: '02',
+        title: 'High-Luminance Auditory Illumination',
+        desc: 'Activate the focused diagnostic light beam to illuminate the auditory canal with uniform, glare-free optical clarity under strict CE, FDA, and ISO13485 safety standards.',
+      },
+      {
+        num: '03',
+        title: 'Tympanic Inspection & Clean Disinfection',
+        desc: 'Gently examine the eardrum and ear canal for inflammation or obstruction, then sanitize the durable reusable ABS casing for rapid clinical reuse.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Primary Care & ENT Auditory Diagnostics: Comprehensive clinical examination of the external auditory canal and tympanic membrane to identify otitis, cerumen blockage, and infections.',
+      'Ultra-Portable Ward & Field Triage: Lightweight pocket design (15.5g, 147mm x 53mm) powered by 2x AAA batteries, ideal for mobile doctors, emergency triage bags, and ward rounds.',
+      'Custom Branded Clinical Outfitting: Supports custom logo printing and optional color selection, enabling hospitals, clinics, and medical distributors to deploy branded diagnostic tools.',
+      'Certified Global Clinic Supply & Rapid Dispatch: Manufactured in certified clean workshops under CE, FDA, and ISO13485 compliance with worldwide shipping via DHL, TNT, FedEx, UPS, EMS, sea, and air.',
+    ],
+    highlights: [
+      { title: 'Optional Color Design', description: 'Color is optional to meet specific requirements.' },
+      { title: 'CE and FDA Certified', description: 'Approved by CE, FDA, and ISO13485 for safety and compliance.' },
+      { title: 'Lightweight and Portable', description: 'Weighs only 15.5g with dimensions of 147mm x 53mm.' },
+      { title: 'Reusable and Durable', description: 'Constructed with ABS shell material for long-term reuse.' },
+      { title: 'Logo Printing Available', description: 'Custom logo printing service is supported for branding.' },
+      { title: 'Battery Powered', description: 'Operates on 2x AAA batteries for convenient use.' },
+      { title: 'Clean Manufacturing', description: 'Produced in cleaning workshops with strict quality monitoring.' },
+      { title: 'Global Shipping Options', description: 'Available via DHL, TNT, FedEx, UPS, EMS, sea, and air.' },
+    ],
+    features: [
+      {
+        title: 'Optional Color Design',
+        description: 'Color is optional to meet specific requirements.',
+        icon: 'sliders',
+      },
+      {
+        title: 'CE and FDA Certified',
+        description: 'Approved by CE, FDA, and ISO13485 for safety and compliance.',
+        icon: 'award',
+      },
+      {
+        title: 'Lightweight and Portable',
+        description: 'Weighs only 15.5g with dimensions of 147mm x 53mm.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Reusable and Durable',
+        description: 'Constructed with ABS shell material for long-term reuse.',
+        icon: 'shield',
+      },
+      {
+        title: 'Logo Printing Available',
+        description: 'Custom logo printing service is supported for branding.',
+        icon: 'check',
+      },
+      {
+        title: 'Battery Powered',
+        description: 'Operates on 2x AAA batteries for convenient use.',
+        icon: 'tool',
+      },
+      {
+        title: 'Clean Manufacturing',
+        description: 'Produced in cleaning workshops with strict quality monitoring.',
+        icon: 'refresh',
+      },
+      {
+        title: 'Global Shipping Options',
+        description: 'Available via DHL, TNT, FedEx, UPS, EMS, sea, and air.',
+        icon: 'globe',
+      },
+    ],
+    specifications: [
+      { label: 'Color Options', value: 'Optional color design to meet specific hospital or clinic requirements' },
+      { label: 'Certifications', value: 'Approved by CE, FDA, and ISO13485 for safety and compliance' },
+      { label: 'Dimensions & Weight', value: '147 mm x 53 mm; Ultra-lightweight at only 15.5 g' },
+      { label: 'Material & Durability', value: 'Constructed with ABS shell material for long-term reuse' },
+      { label: 'Logo & Branding', value: 'Custom logo printing service is supported for branding' },
+      { label: 'Power Source', value: 'Operates on 2x AAA batteries for convenient use' },
+      { label: 'Manufacturing Standard', value: 'Produced in cleaning workshops with strict quality monitoring' },
+      { label: 'Shipping & Logistics', value: 'Available via DHL, TNT, FedEx, UPS, EMS, sea, and air' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 2. Littman Classic III
+  'littman-classic-iii': {
+    productType: 'Dual-Sided Tunable Stainless Steel Diagnostic Stethoscope',
+    application: 'Adult & Pediatric Cardiac, Pulmonary & Vascular Acoustic Auscultation',
+    clinicalUse: 'OPD Clinics, General Wards, Pediatrics, Cardiology, Primary Care & Emergency Assessment',
+    manufacturer: 'Diagnostic Acoustic Partner (FAB Verified Supply)',
+    overview:
+      'A clinical dual-sided diagnostic stethoscope featuring a precision-machined stainless steel chestpiece with a 4.3 cm adult tunable diaphragm and a 3.3 cm pediatric diaphragm that converts into a traditional open bell using the included non-chill bell sleeve. Built with single-piece crevice-free diaphragms, latex-free/phthalate-free next-generation tubing, and an anodized aluminum ergonomic headset with snap-tight soft-sealing eartips.',
+    howItWorks:
+      'The machined stainless steel chestpiece routes acoustic vibrations through tunable single-piece diaphragms and latex-free/phthalate-free tubing straight into the anatomically angled aerospace-alloy headset. Varying light versus firm pressure tunes between low- and high-frequency body sounds without repositioning the chestpiece, while snap-tight eartips isolate ambient ward noise.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Headset Tension & Chestpiece Indexing',
+        desc: 'Seat the anatomically angled anodized aluminum headset and snap-tight soft-sealing eartips comfortably, then rotate the chestpiece stem to select the 4.3 cm adult side or 3.3 cm pediatric side (with single-piece diaphragm or non-chill open bell sleeve).',
+      },
+      {
+        num: '02',
+        title: 'Pressure-Based Frequency Tuning',
+        desc: 'Apply light skin contact to hear low-frequency heart and Korotkoff sounds, then press firmly against cardiac, pulmonary, or vascular landmarks to accentuate high-frequency breath and valve sounds.',
+      },
+      {
+        num: '03',
+        title: 'Single-Piece Wipe-Down & Tubing Care',
+        desc: 'Sanitize the smooth, crevice-free single-piece diaphragms and alcohol-resistant tubing effortlessly between patients to maintain hygiene and long tubing life.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Adult & Pediatric Cardiac Auscultation: Evaluating S1/S2 heart tones, murmurs, and gallops across adult and pediatric patients using the 4.3 cm and 3.3 cm tunable diaphragms.',
+      'Pulmonary & Breath Sound Evaluation: Detecting crackles, wheezes, rhonchi, and airflow asymmetry in outpatient clinics, respiratory wards, and ICU recovery bays.',
+      'Low-Frequency Open Bell Examinations: Converting the pediatric side with the non-chill bell sleeve for dedicated low-frequency vascular bruits and diastolic murmurs.',
+      'Infection-Control OPD & Ward Rounds: Withstanding frequent alcohol disinfection, skin oils, and heavy daily shifts with latex-free, phthalate-free tubing and removable single-piece diaphragms.',
+    ],
+    highlights: [
+      {
+        title: 'Dual-Sided Tunable Chestpiece',
+        description:
+          'Features a two-sided machined stainless steel chestpiece—a larger 4.3 cm adult diaphragm and a smaller 3.3 cm pediatric diaphragm—allowing clinicians to hear both high- and low-frequency sounds simply by adjusting contact pressure.',
+      },
+      {
+        title: 'Convertible Open Bell',
+        description:
+          'The pediatric side easily converts into a traditional open bell by removing the single-piece diaphragm and replacing it with the included non-chill bell sleeve.',
+      },
+      {
+        title: 'Easy-to-Clean Single-Piece Diaphragms',
+        description:
+          'Smooth, crevice-free surfaces attach and detach effortlessly for quick disinfection between patients.',
+      },
+      {
+        title: 'Next-Generation Durable Tubing',
+        description:
+          'Made without natural rubber latex or phthalate plasticizers; offers improved resistance to skin oils, alcohol, and staining for longer service life.',
+      },
+      {
+        title: 'Ergonomic Headset & Soft-Sealing Eartips',
+        description:
+          'Anatomically angled aerospace-alloy/anodized aluminum headset adjusts easily for a comfortable fit, paired with snap-tight soft-sealing eartips that block ambient noise.',
+      },
+    ],
+    features: [
+      {
+        title: 'Dual-Sided Tunable Chestpiece',
+        description: '4.3 cm adult and 3.3 cm pediatric stainless steel chestpiece tuned by contact pressure.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Convertible Open Bell',
+        description: 'Pediatric diaphragm swaps out cleanly for the included non-chill open bell sleeve.',
+        icon: 'refresh',
+      },
+      {
+        title: 'Single-Piece Diaphragms',
+        description: 'Crevice-free surfaces snap on and off rapidly for fast disinfection between patients.',
+        icon: 'check',
+      },
+      {
+        title: 'Next-Generation Durable Tubing',
+        description: 'Latex- and phthalate-free tubing engineered to resist skin oils, alcohol, and stains.',
+        icon: 'shield',
+      },
+      {
+        title: 'Ergonomic Headset & Eartips',
+        description: 'Angled anodized aluminum headset paired with ambient-noise-blocking soft-sealing eartips.',
+        icon: 'smile',
+      },
+    ],
+    specifications: [
+      { label: 'Chestpiece Design', value: 'Two-sided machined stainless steel (4.3 cm adult & 3.3 cm pediatric tunable diaphragms)' },
+      { label: 'Convertible Bell', value: 'Pediatric side converts to traditional open bell with included non-chill bell sleeve' },
+      { label: 'Diaphragm Hygiene', value: 'Easy-to-clean, smooth crevice-free single-piece detachable diaphragms' },
+      { label: 'Tubing Composition', value: 'Latex-free, phthalate-free next-generation tubing resistant to skin oils, alcohol & stains' },
+      { label: 'Headset & Eartips', value: 'Anatomically angled aerospace-alloy/anodized aluminum headset with snap-tight soft-sealing eartips' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 3. Professional Stethoscope
+  'professional-stethoscope': {
+    productType: 'Professional Stainless Steel Dual-Head Diagnostic Stethoscope',
+    application: 'Cardiac, Pulmonary & Vascular Clinical Auscultation',
+    clinicalUse: 'OPD Clinics, General Wards, Cardiology, Emergency Triage, Nursing Units',
+    manufacturer: 'Acoustic Diagnostics Partner (FAB Verified Supply)',
+    overview: 'The Professional Stethoscope is an acoustic diagnostic instrument engineered with a precision-machined stainless steel dual-head chestpiece combining a high-frequency diaphragm and a low-frequency bell. Featuring 8 customizable latex-free tube colors, an adjustable ergonomic headset, non-chill rim, and high-fidelity acoustics, it provides superior diagnostic clarity and comfortable all-day ward use.',
+    howItWorks: 'Crafted with a precision-machined stainless steel dual-head chestpiece combining a high-frequency diaphragm and a low-frequency open bell. High-acoustic latex-free acoustic tubing conveys crystal-clear sound directly into an ergonomically angled, adjustable headset, while non-chill contact rims ensure superior patient comfort and corrosion-resistant clinical longevity.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Ergonomic Headset Fit & Color Selection',
+        desc: 'Adjust binaural spring tension for a comfortable acoustic seal, fitted with anatomically angled earpieces and customizable latex-free tubing in your clinical department color.',
+      },
+      {
+        num: '02',
+        title: 'Dual-Head Chestpiece Rotation',
+        desc: 'Rotate the stainless steel chestpiece stem 180 degrees to index between the ultra-sensitive diaphragm for high-frequency murmurs and the open bell for low-frequency cardiac sounds.',
+      },
+      {
+        num: '03',
+        title: 'Non-Chill Auscultation & Diagnostic Clarity',
+        desc: 'Apply the non-chill rim gently to patient skin, eliminating thermal shock while transmitting high-fidelity heart, lung, and vascular sounds with zero distortion.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Cardiac & Pulmonary Diagnostic Auscultation: Precision dual-head detection of high-frequency valve murmurs and low-frequency gallops using diaphragm and bell modes.',
+      'Allergy-Safe Inpatient & Pediatric Care: 100% latex-free construction protecting sensitive healthcare workers and allergy-prone patients from adverse reactions.',
+      'Extended Shift Comfort & Ergonomic Triage: Lightweight construction with adjustable tension binaurals and non-chill skin rims designed for fatigue-free hospital ward rounds.',
+      'Color-Coded Departmental Hospital Outfitting: Available in 8 customizable tube colors (Black, Red, Green, Blue, Orange, Gray, Navy, Pink) for quick department or triage identification.',
+    ],
+    highlights: [
+      { title: 'Dual Head Design', description: 'Features diaphragm for high-frequency and bell for low-frequency sounds.' },
+      { title: 'Stainless Steel Material', description: 'Ensures durability, easy cleaning, and corrosion resistance.' },
+      { title: 'Customizable Tube Colors', description: 'Available in Black, Red, Green, Blue, Orange, Gray, Navy, and Pink.' },
+      { title: 'Ergonomic Design', description: 'Angled earpieces and lightweight construction for comfort.' },
+      { title: 'Adjustable Headset', description: 'Adjustable tension allows for a secure and comfortable fit.' },
+      { title: 'Latex-Free Construction', description: 'Safe for professionals and patients with latex allergies.' },
+      { title: 'Non-Chill Rim', description: 'Prevents cold transfer from metal to patient skin.' },
+      { title: 'High-Quality Acoustics', description: 'Clear and accurate sound transmission for diagnosis.' },
+    ],
+    features: [
+      {
+        title: 'Dual Head Design',
+        description: 'Features diaphragm for high-frequency and bell for low-frequency sounds.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Stainless Steel Material',
+        description: 'Ensures durability, easy cleaning, and corrosion resistance.',
+        icon: 'shield',
+      },
+      {
+        title: 'Customizable Tube Colors',
+        description: 'Available in Black, Red, Green, Blue, Orange, Gray, Navy, and Pink.',
+        icon: 'refresh',
+      },
+      {
+        title: 'Ergonomic Design',
+        description: 'Angled earpieces and lightweight construction for comfort.',
+        icon: 'check',
+      },
+      {
+        title: 'Adjustable Headset',
+        description: 'Adjustable tension allows for a secure and comfortable fit.',
+        icon: 'tool',
+      },
+      {
+        title: 'Latex-Free Construction',
+        description: 'Safe for professionals and patients with latex allergies.',
+        icon: 'award',
+      },
+      {
+        title: 'Non-Chill Rim',
+        description: 'Prevents cold transfer from metal to patient skin.',
+        icon: 'maximize',
+      },
+      {
+        title: 'High-Quality Acoustics',
+        description: 'Clear and accurate sound transmission for diagnosis.',
+        icon: 'volume',
+      },
+    ],
+    specifications: [
+      { label: 'Chestpiece Architecture', value: 'Dual-head design with diaphragm for high-frequency and bell for low-frequency sounds' },
+      { label: 'Chestpiece Material', value: 'Precision stainless steel for durability, easy cleaning, and corrosion resistance' },
+      { label: 'Tube Color Options', value: 'Black, Red, Green, Blue, Orange, Gray, Navy, and Pink' },
+      { label: 'Ergonomics', value: 'Angled earpieces and lightweight construction for extended diagnostic comfort' },
+      { label: 'Headset Adjustability', value: 'Adjustable tension headset allows for a secure, customized acoustic fit' },
+      { label: 'Allergy Safety', value: '100% latex-free construction safe for professionals and patients' },
+      { label: 'Patient Comfort', value: 'Integrated non-chill rim prevents cold metal transfer to patient skin' },
+      { label: 'Acoustic Performance', value: 'High-fidelity acoustic conductivity for clear and accurate diagnostic auscultation' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 4. Pen Torch
+  'pen-torch': {
+    productType: 'Portable Mini Aluminum Alloy LED Pen Torch',
+    application: 'Clinical Examination, Emergency Triage & Outdoor Illumination',
+    clinicalUse: 'OPD Clinics, Emergency Triage, Ward Rounds, First Aid Units, Outdoor Scenarios',
+    manufacturer: 'Precision Illumination Partner (FAB Verified Supply)',
+    overview: 'The Pen Torch is a portable, ultra-lightweight 19g pen-shaped flashlight precision-machined from high-quality aluminum alloy. Powered by a high-efficiency 3W LED delivering powerful, focused illumination, it offers customizable multi-color finishes, digital logo printing, and flexible sample/design customization for clinical triage, emergency response, and outdoor gear applications.',
+    howItWorks: 'Engineered with a lightweight 19g aluminum alloy pen barrel housing a 3W high-lumen LED emitter. Controlled via an intuitive push-button switch, it delivers consistent, concentrated illumination with thermal dissipation across the durable alloy chassis, supporting customizable exterior finishes and digital logos.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Pocket Deployment & Grip Handling',
+        desc: 'Unclip the ultra-lightweight 19g aluminum alloy pen torch from pocket or gear harness, enjoying ergonomic single-handed balance.',
+      },
+      {
+        num: '02',
+        title: 'High-Power 3W LED Illumination',
+        desc: 'Depress the push switch to project an immediate, powerful 3W beam for detailed inspection, triage visibility, or outdoor navigation.',
+      },
+      {
+        num: '03',
+        title: 'Custom Finish & Long-Term Reliability',
+        desc: 'Benefit from corrosion-resistant aluminum alloy durability with optional multi-color anodizing and custom digital branding for clinical teams or outdoor outfitting.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Clinical OPD & Emergency Triage: Immediate portable inspection during patient intake, pupil response checks, and physical assessments with lightweight 19g mobility.',
+      'Field Response & Outdoor Emergency Lighting: High-power 3W LED beam providing dependable illumination during nighttime triage, outdoor field clinics, and emergency rescue gear scenarios.',
+      'Custom Branded Institutional Deployment: Flexible OEM digital logo printing and multi-color options to equip medical schools, hospital staff, or outdoor supply programs.',
+      'Daily Shift & Multi-Environment Durability: High-quality aircraft-grade aluminum alloy construction designed for impact resistance, disinfectant wipe-downs, and all-weather use.',
+    ],
+    highlights: [
+      { title: 'Portable Mini Design', description: 'Lightweight 19g aluminum alloy pen-shaped flashlight for easy carrying.' },
+      { title: 'Strong Outdoor Lighting', description: '3W LED power provides strong illumination for outdoor activities.' },
+      { title: 'Customizable Appearance', description: 'Offers multicolor options and customizable digital print patterns or logos.' },
+      { title: 'Durable Material', description: 'Constructed from high-quality aluminum alloy for durability.' },
+      { title: 'Flexible Customization', description: 'Supports full customization, minor customization, and customization from samples or designs.' },
+      { title: 'Wide Application', description: 'Suitable for adults and various outdoor gear scenarios.' },
+    ],
+    features: [
+      {
+        title: 'Portable Mini Design',
+        description: 'Lightweight 19g aluminum alloy pen-shaped flashlight for easy carrying.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Strong Outdoor Lighting',
+        description: '3W LED power provides strong illumination for outdoor activities.',
+        icon: 'check',
+      },
+      {
+        title: 'Customizable Appearance',
+        description: 'Offers multicolor options and customizable digital print patterns or logos.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Durable Material',
+        description: 'Constructed from high-quality aluminum alloy for durability.',
+        icon: 'shield',
+      },
+      {
+        title: 'Flexible Customization',
+        description: 'Supports full customization, minor customization, and customization from samples or designs.',
+        icon: 'tool',
+      },
+      {
+        title: 'Wide Application',
+        description: 'Suitable for adults and various outdoor gear scenarios.',
+        icon: 'award',
+      },
+    ],
+    specifications: [
+      { label: 'Chassis Design', value: 'Portable mini design: Lightweight 19g aluminum alloy pen-shaped flashlight for easy carrying' },
+      { label: 'Lighting Power', value: '3W LED power provides strong illumination for outdoor activities and inspection' },
+      { label: 'Appearance & Finish', value: 'Multicolor options and customizable digital print patterns or logos' },
+      { label: 'Chassis Material', value: 'Constructed from high-quality aluminum alloy for durability' },
+      { label: 'Customization Options', value: 'Supports full customization, minor customization, and customization from samples or designs' },
+      { label: 'Application Scope', value: 'Suitable for adults and various outdoor gear and clinical scenarios' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 5. Nurse Watch
+  'nurse-watch': {
+    productType: 'Stainless Steel Clinical Nurse Fob Watch with Flash Functions',
+    application: 'Clinical Pulse Rate Timing, Night Shift Lighting & Infection-Free Ward Care',
+    clinicalUse: 'General Wards, Emergency Departments, Maternity Suites, Night Shift Care',
+    manufacturer: 'Clinical Medical Accessories Partner (FAB Verified Supply)',
+    overview: 'The Nurse Watch is a specialized clinical timepiece built with a durable stainless steel case and certified under ISO9001:2000 quality systems. Engineered for hygienic hands-free hospital ward care and emergency visibility, it features customizable colors (Red, Blue, Green, Pink, RGB), selectable flash illumination modes (Fast Flash, Slow Flash, Steady), fast 15-workday lead time, versatile global payment options (LC, T/T, PayPal, Western Union), and international shipping terms (FOB, EXW, CIF, DDP).',
+    howItWorks: 'Engineered with a robust stainless steel case housing an accurate clinical timing movement and integrated multi-mode lighting. Wearable on scrub tops or lanyards, it operates via an inverted dial face for instant downward pulse calculation, paired with customizable flash functions (Fast Flash, Slow Flash, Steady) to enhance nighttime triage visibility.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Uniform Pinning & Color Coordination',
+        desc: 'Secure the stainless steel fob watch to scrub lapels or pockets in your selected departmental color (Red, Blue, Green, Pink, or RGB).',
+      },
+      {
+        num: '02',
+        title: 'Multi-Mode Flash Illumination Selection',
+        desc: 'Activate integrated lighting functions, toggling effortlessly between Fast Flash, Slow Flash, or Steady mode for nighttime ward rounds or emergency signaling.',
+      },
+      {
+        num: '03',
+        title: 'Inverted Dial Pulse & Rate Calculation',
+        desc: 'Look down onto the high-visibility inverted dial face to count 15-second radial pulses and IV drip rates under ISO9001:2000 certified timing precision.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Clinical Vital Signs Timing & Pulse Rates: Hands-free downward dial reading for radial pulse checks, respiratory cycle counting, and IV gravity drip timing without wrist jewelry contamination.',
+      'Night Shift & Low-Light Ward Illumination: Integrated flash modes (Fast Flash, Slow Flash, Steady) providing gentle bedside light during night checks without disturbing resting patients.',
+      'Infection Control & Bare-Below-The-Elbow Hygiene: Corrosion-resistant stainless steel casing and clip-on pin design keeping hands and wrists completely unencumbered for strict surgical hand scrubbing.',
+      'Turnkey Hospital Procurement & Global Logistics: Rapid delivery within 15 workdays with flexible international payment methods (LC, T/T, PayPal, Western Union) and shipping terms (FOB, EXW, CIF, DDP).',
+    ],
+    highlights: [
+      { title: 'Customizable Watch Colors', description: 'Available in Red, Blue, Green, Pink, and RGB options.' },
+      { title: 'Customizable Flash Functions', description: 'Options include Fast Flash, Slow Flash, and Steady modes.' },
+      { title: 'Stainless Steel Case', description: 'Durable stainless steel construction ensures longevity.' },
+      { title: 'ISO9001 Certified Quality', description: 'Manufactured under ISO9001:2000 quality system certification.' },
+      { title: 'Fast Lead Time', description: 'Peak and off-peak season lead times are within 15 workdays.' },
+      { title: 'Versatile Payment Methods', description: 'Supports LC, T/T, PayPal, and Western Union.' },
+      { title: 'Global Shipping Options', description: 'Flexible Incoterms including FOB, EXW, CIF, and DDP.' },
+    ],
+    features: [
+      {
+        title: 'Customizable Watch Colors',
+        description: 'Available in Red, Blue, Green, Pink, and RGB options.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Customizable Flash Functions',
+        description: 'Options include Fast Flash, Slow Flash, and Steady modes.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Stainless Steel Case',
+        description: 'Durable stainless steel construction ensures longevity.',
+        icon: 'shield',
+      },
+      {
+        title: 'ISO9001 Certified Quality',
+        description: 'Manufactured under ISO9001:2000 quality system certification.',
+        icon: 'award',
+      },
+      {
+        title: 'Fast Lead Time',
+        description: 'Peak and off-peak season lead times are within 15 workdays.',
+        icon: 'clock',
+      },
+      {
+        title: 'Versatile Payment Methods',
+        description: 'Supports LC, T/T, PayPal, and Western Union.',
+        icon: 'tool',
+      },
+      {
+        title: 'Global Shipping Options',
+        description: 'Flexible Incoterms including FOB, EXW, CIF, and DDP.',
+        icon: 'globe',
+      },
+    ],
+    specifications: [
+      { label: 'Color Options', value: 'Customizable watch colors available in Red, Blue, Green, Pink, and RGB options' },
+      { label: 'Flash Functions', value: 'Customizable flash modes including Fast Flash, Slow Flash, and Steady' },
+      { label: 'Case Material', value: 'Durable stainless steel case construction ensures longevity and hygiene' },
+      { label: 'Quality Certification', value: 'Manufactured under ISO9001:2000 international quality system certification' },
+      { label: 'Lead Time', value: 'Fast delivery within 15 workdays during both peak and off-peak seasons' },
+      { label: 'Payment Terms', value: 'Versatile payment methods: LC, T/T, PayPal, and Western Union supported' },
+      { label: 'Shipping Terms', value: 'Global shipping with flexible Incoterms including FOB, EXW, CIF, and DDP' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 5b. Treatment Trolley 2 Shelves
+  'treatment-trolley-2-shelves': {
+    productType: 'Mobile 2-Tier Stainless Steel Clinical Treatment Trolley',
+    application: 'Clinical Procedure Staging, Inpatient Dressing Rounds & Emergency Instrument Transport',
+    clinicalUse: 'Emergency/ICU, Operating Theatres, General Wards, Minor Procedure Rooms, Dressing Clinics',
+    manufacturer: 'Clinical Ward Furniture Partner (FAB Verified Supply)',
+    overview: 'The Treatment Trolley 2 Shelves is a heavy-duty, mobile clinical procedure cart engineered with a durable, corrosion-resistant build using 304-grade stainless steel or powder/epoxy-coated steel frames. Featuring a two-tier open shelf storage layout with raised safety guard rails, smooth 50mm–80mm swivel castor wheels with locking brakes, and seamless easy-to-clean hygienic surfaces, it provides dependable point-of-care utility across operating theatres, emergency wards, and treatment rooms.',
+    howItWorks: 'Engineered with a rigid stainless steel dual-tier frame supporting clinical procedure instruments and medical disposables. Smooth 360-degree swivel castors enable rapid transit across clinical corridors, while three-sided raised safety guard rails prevent bottles and surgical trays from sliding during movement. Integrated wheel brakes lock the trolley firmly into a stable, vibration-free workstation during patient treatment.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Two-Tier Procedure Preparation',
+        desc: 'Organize sterile dressings, procedure kits, and surgical instruments across the two open shelves, utilizing the top tier for active treatment and the lower shelf for replenishment stock.',
+      },
+      {
+        num: '02',
+        title: 'Smooth Bedside Transit & Positioning',
+        desc: 'Glide the trolley effortlessly on 50mm–80mm swivel castor wheels between wards, triage, or operating suites with safety guard rails protecting liquids and tools from sliding.',
+      },
+      {
+        num: '03',
+        title: 'Brake Locking & Clinical Disinfection',
+        desc: 'Engage caster foot brakes to secure a stationary treatment platform; after procedures, perform rapid sanitization across the seamless, corrosion-resistant steel surfaces.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Inpatient Ward Dressing & Treatment Procedures: Transporting wound care kits, bandages, suture sets, and topical antiseptics directly to patient bedsides with organized two-tier accessibility.',
+      'Emergency Room & ICU Point-of-Care Staging: Instant staging of emergency medication vials, cannulation supplies, and airway accessories during acute patient resuscitations.',
+      'Operating Theatre & Minor Surgery Support: Providing a sterile, corrosion-resistant instrument table with perimeter guardrails to keep surgical tools secure throughout operative interventions.',
+      'Outpatient Consultation & Clinic Sterilization Rounds: Smooth mobile distribution of sterile clinical packs between consultation rooms, easily wiped down with medical disinfectants between patients.',
+    ],
+    highlights: [
+      { title: 'Durable, Corrosion-Resistant Build', description: 'Most models use stainless steel (such as 304-grade stainless steel) or powder/epoxy-coated steel frames to withstand frequent clinical use and resist rust.' },
+      { title: 'Two-Tier Storage Layout', description: 'Two open shelves separate sterile items, dressings, instruments, or devices for quick access during procedures.' },
+      { title: 'Safety Edges and Rails', description: 'Many designs include raised rims, upturned edges, or side guard rails to keep instruments and bottles from sliding off while moving.' },
+      { title: 'Smooth Mobility with Brakes', description: 'Swivel castor wheels (often around 50 mm to 80 mm) allow easy maneuvering, with locking brakes on select wheels to keep the trolley stationary during treatment.' },
+      { title: 'Easy-to-Clean Surfaces', description: 'Smooth metal finishes support routine wiping and disinfection for infection control.' },
+    ],
+    features: [
+      {
+        title: 'Durable, Corrosion-Resistant Build',
+        description: 'Most models use stainless steel (such as 304-grade stainless steel) or powder/epoxy-coated steel frames to withstand frequent clinical use and resist rust.',
+        icon: 'shield',
+      },
+      {
+        title: 'Two-Tier Storage Layout',
+        description: 'Two open shelves separate sterile items, dressings, instruments, or devices for quick access during procedures.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Safety Edges and Rails',
+        description: 'Many designs include raised rims, upturned edges, or side guard rails to keep instruments and bottles from sliding off while moving.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Smooth Mobility with Brakes',
+        description: 'Swivel castor wheels (often around 50 mm to 80 mm) allow easy maneuvering, with locking brakes on select wheels to keep the trolley stationary during treatment.',
+        icon: 'tool',
+      },
+      {
+        title: 'Easy-to-Clean Surfaces',
+        description: 'Smooth metal finishes support routine wiping and disinfection for infection control.',
+        icon: 'check',
+      },
+    ],
+    specifications: [
+      { label: 'Build Material', value: '304-grade stainless steel or powder/epoxy-coated steel frames to withstand frequent clinical use and resist rust' },
+      { label: 'Storage Layout', value: 'Two open shelves separate sterile items, dressings, instruments, or devices for quick access during procedures' },
+      { label: 'Safety Protection', value: 'Raised rims, upturned edges, or side guard rails to keep instruments and bottles from sliding off while moving' },
+      { label: 'Mobility & Casters', value: 'Swivel castor wheels (50 mm to 80 mm) allow easy maneuvering, with locking brakes on select wheels' },
+      { label: 'Hygiene & Cleaning', value: 'Smooth metal finishes support routine wiping and disinfection for infection control' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 6. Patients Monitor
+  'patients-monitor': {
+    productType: '12-Inch Veterinary Multi-Parameter Modular Patient Monitor',
+    application: 'Veterinary Vital Signs Telemetry, Animal Surgery & Critical Care Monitoring',
+    clinicalUse: 'Pet Clinics, Veterinary Hospitals, Animal Surgical Suites, Mobile Vet Units',
+    manufacturer: 'Veterinary Critical Care Partner (FAB Verified Supply)',
+    overview: 'The Patients Monitor is a 12-inch high-end modular veterinary monitor engineered specifically for pet clinics and animal hospitals. Fully CE-certified, it provides multi-parameter vital signs surveillance with multi-language software support, backed by rigorous factory inspection, regular calibration, 100% finished product testing, and a 12-month comprehensive warranty.',
+    howItWorks: 'Engineered with a high-end 12-inch modular architecture tailored specifically for pet clinics and veterinary hospitals. Multi-parameter clinical sensory modules acquire physiological telemetry with multi-language system processing, while strict factory inspection, routine calibration, and 100% finished product testing guarantee precise vital monitoring and instant visual and acoustic alerts.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Modular Sensor Connection & Patient Setup',
+        desc: 'Connect specialized veterinary biosensor cables and select the multi-language system interface configured specifically for pet clinics and animal hospitals.',
+      },
+      {
+        num: '02',
+        title: 'Multi-Parameter Telemetry & Modular Monitoring',
+        desc: 'The 12-inch high-clarity color display continuously tracks vital signs waveforms with calibrated precision, providing immediate visual and acoustic safety alerts.',
+      },
+      {
+        num: '03',
+        title: 'Calibrated Quality Testing & Safe Dispatch',
+        desc: 'Engineered to CE medical standards with regular calibration and 100% finished testing, securely packaged in moisture-proof paper, foam molds, and bubble film for 15-day delivery.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Pet Clinics & Animal Hospital Wards: Continuous vital signs monitoring for admitted pets and animal patients on a 12-inch high-end modular screen.',
+      'Veterinary Surgery & ICU Telemetry: Precision physiological surveillance during and after animal surgeries to track vital stabilization under CE certification standards.',
+      'OEM & ODM Custom Brand Deployment: Tailored veterinary monitoring solutions with custom brand placement and multi-language support for regional distributors.',
+      'Fast-Track Emergency Outfitting: Rapid delivery within 15 working days with secure moisture-proof foam packaging and 12-month free warranty protection.',
+    ],
+    highlights: [
+      { title: '12-Inch Veterinary Monitor', description: 'High-end modular monitor designed specifically for pets clinics and vet hospitals.' },
+      { title: 'CE Certification', description: 'Product meets CE safety and quality standards for medical devices.' },
+      { title: 'OEM/ODM Service', description: 'Customization available including brand customization on the product.' },
+      { title: '12 Months Warranty', description: 'Comprehensive 12-month free warranty coverage for the equipment.' },
+      { title: 'Multi-Language Support', description: 'System supports multiple languages for diverse user needs.' },
+      { title: 'Fast Lead Time', description: 'Delivery within 15 working days after payment receipt.' },
+      { title: 'Strict Quality Control', description: 'Includes factory inspection, regular calibration, and 100% finished product testing.' },
+      { title: 'Secure Packaging', description: 'Moisture-proof paper, foam molds, and bubble film ensure safe transport.' },
+    ],
+    features: [
+      {
+        title: '12-Inch Veterinary Monitor',
+        description: 'High-end modular monitor designed specifically for pets clinics and vet hospitals.',
+        icon: 'maximize',
+      },
+      {
+        title: 'CE Certification',
+        description: 'Product meets CE safety and quality standards for medical devices.',
+        icon: 'award',
+      },
+      {
+        title: 'OEM/ODM Service',
+        description: 'Customization available including brand customization on the product.',
+        icon: 'sliders',
+      },
+      {
+        title: '12 Months Warranty',
+        description: 'Comprehensive 12-month free warranty coverage for the equipment.',
+        icon: 'shield',
+      },
+      {
+        title: 'Multi-Language Support',
+        description: 'System supports multiple languages for diverse user needs.',
+        icon: 'globe',
+      },
+      {
+        title: 'Fast Lead Time',
+        description: 'Delivery within 15 working days after payment receipt.',
+        icon: 'clock',
+      },
+      {
+        title: 'Strict Quality Control',
+        description: 'Includes factory inspection, regular calibration, and 100% finished product testing.',
+        icon: 'check',
+      },
+      {
+        title: 'Secure Packaging',
+        description: 'Moisture-proof paper, foam molds, and bubble film ensure safe transport.',
+        icon: 'tool',
+      },
+    ],
+    specifications: [
+      { label: 'Display & Design', value: '12-Inch high-end modular monitor designed specifically for pets clinics and vet hospitals' },
+      { label: 'Certifications', value: 'CE certified for medical safety and quality standards' },
+      { label: 'OEM & ODM Services', value: 'Customization available including brand customization on the product' },
+      { label: 'Warranty Coverage', value: 'Comprehensive 12-month free warranty coverage for the equipment' },
+      { label: 'Language Options', value: 'Multi-language support for diverse user needs' },
+      { label: 'Lead Time', value: 'Fast delivery within 15 working days after payment receipt' },
+      { label: 'Quality Control', value: 'Factory inspection, regular calibration, and 100% finished product testing' },
+      { label: 'Packaging', value: 'Moisture-proof paper, foam molds, and bubble film ensure safe transport' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 7. Double-Flow Oxygen Concentrator
+  'double-flow-oxygen-concentrator': {
+    productType: 'Class II Dual-Flow Medical Oxygen Concentrator with Air Disinfection Atomizer',
+    application: 'Continuous 24/7 Oxygen Therapy & Clinical Fogging Room Disinfection',
+    clinicalUse: 'Emergency/ICU, Respiratory Wards, Post-Op Recovery, Clinic Disinfection, Home Healthcare',
+    manufacturer: 'Respiratory Medical Technology Partner (FAB Verified Supply)',
+    overview: 'The Double-Flow Oxygen Concentrator is a high-capacity Class II medical device certified to CE and ISO13485 standards. Engineered with dual functionality combining high-purity oxygen concentration with an atomizer fogging port for air disinfection, it features 24/7 continuous duty capability, an ultra-quiet 50dB(A) low-noise architecture, universal voltage adaptability (115V/60Hz and 245V/50Hz), a 36-month compressor warranty (12 months full unit), and an extensive manufacturing capacity of 10,000 units per month.',
+    howItWorks: 'Utilizes an advanced oil-free clinical compressor operating at an ultra-low 50dB(A) noise level to compress filtered ambient air across twin molecular sieve beds via Pressure Swing Adsorption (PSA). The system continuously extracts medical-grade oxygen 24/7 while simultaneously driving an integrated ultrasonic atomizer fogging channel to disperse aerosolized disinfectant for clinical room air sanitization.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Power & Voltage Calibration',
+        desc: 'Connect the unit to 115V/60Hz or 245V/50Hz power sources, engaging the quiet 50dB(A) compressor for instant 24/7 continuous operation.',
+      },
+      {
+        num: '02',
+        title: 'Dual-Outlet Oxygen & Atomizer Deployment',
+        desc: 'Titrate dual oxygen flow rates for respiratory support or connect the integrated atomizer fogging port to aerosolize antimicrobial solutions for ambient disinfection.',
+      },
+      {
+        num: '03',
+        title: 'Continuous Safe Delivery & Certified Assurance',
+        desc: 'Deliver high-purity therapeutic oxygen under CE and ISO13485 Class II certified monitoring, safeguarded by a 36-month compressor warranty.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Simultaneous Dual-Patient Oxygen Therapy: Providing independent, continuous clinical oxygen delivery 24 hours a day, 7 days a week for respiratory recovery and hypoxic stabilization.',
+      'Clinical Air Disinfection & Atomizer Fogging: Utilizing the built-in atomizer port to diffuse disinfectant mist throughout hospital wards, clinics, and offices for airborne pathogen control.',
+      'Low-Noise Inpatient & Home Healthcare: Quiet 50dB(A) operation allowing peaceful night-time oxygen delivery in intensive care step-down rooms, outpatient suites, and private residences.',
+      'Large-Scale Emergency Health Procurement: Global voltage versatility (115V/245V) with a robust production supply capacity of 10,000 units per month and 36-month compressor protection.',
+    ],
+    highlights: [
+      { title: 'Dual Functionality', description: 'Combines oxygen concentration with atomizer fogging for air disinfection.' },
+      { title: 'Extended Compressor Warranty', description: '36 months warranty for the compressor, 12 months for the complete device.' },
+      { title: 'Continuous Operation', description: 'Supports 24 hours * 7 days continuous working time for reliable use.' },
+      { title: 'Low Noise Design', description: 'Operates quietly at 50dB(A), suitable for home and office environments.' },
+      { title: 'Wide Voltage Support', description: 'Compatible with 115V/60HZ and 245V/50HZ for global adaptability.' },
+      { title: 'Professional Certification', description: 'Class II instrument with CE and ISO13485 certificates for safety.' },
+      { title: 'High Supply Capacity', description: 'Supply ability of 10000 pieces per month ensures timely delivery.' },
+    ],
+    features: [
+      {
+        title: 'Dual Functionality',
+        description: 'Combines oxygen concentration with atomizer fogging for air disinfection.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Extended Compressor Warranty',
+        description: '36 months warranty for the compressor, 12 months for the complete device.',
+        icon: 'shield',
+      },
+      {
+        title: 'Continuous Operation',
+        description: 'Supports 24 hours * 7 days continuous working time for reliable use.',
+        icon: 'check',
+      },
+      {
+        title: 'Low Noise Design',
+        description: 'Operates quietly at 50dB(A), suitable for home and office environments.',
+        icon: 'volume',
+      },
+      {
+        title: 'Wide Voltage Support',
+        description: 'Compatible with 115V/60HZ and 245V/50HZ for global adaptability.',
+        icon: 'tool',
+      },
+      {
+        title: 'Professional Certification',
+        description: 'Class II instrument with CE and ISO13485 certificates for safety.',
+        icon: 'award',
+      },
+      {
+        title: 'High Supply Capacity',
+        description: 'Supply ability of 10000 pieces per month ensures timely delivery.',
+        icon: 'maximize',
+      },
+    ],
+    specifications: [
+      { label: 'Operating Functions', value: 'Dual Functionality: Combines oxygen concentration with atomizer fogging for air disinfection' },
+      { label: 'Warranty Coverage', value: '36 months warranty for the compressor, 12 months for the complete device' },
+      { label: 'Duty Cycle', value: 'Continuous Operation: Supports 24 hours * 7 days continuous working time for reliable use' },
+      { label: 'Acoustic Noise Level', value: 'Low Noise Design: Operates quietly at 50dB(A), suitable for home and office environments' },
+      { label: 'Voltage Compatibility', value: 'Wide Voltage Support: Compatible with 115V/60HZ and 245V/50HZ for global adaptability' },
+      { label: 'Certification', value: 'Professional Certification: Class II instrument with CE and ISO13485 certificates for safety' },
+      { label: 'Production Capacity', value: 'High Supply Capacity: Supply ability of 10000 pieces per month ensures timely delivery' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 8. Glossy Black Oxygen Cylinders
+  'glossy-black-oxygen-cylinders': {
+    productType: 'Seamless High-Pressure Oxygen Cylinder (Glossy Black Series)',
+    application: 'High-Pressure Oxygen Storage, Clinical Respiratory Backup & Industrial Gas Supply',
+    clinicalUse: 'Emergency Wards, Ambulance Transit, Surgical Theatres, Stationary Backup, Welding & Industrial Use',
+    manufacturer: 'Medical & Technical Gas Vessel Partner (FAB Verified Supply)',
+    overview: 'The Glossy Black Oxygen Cylinders are built from durable seamless alloy steel (such as 37Mn) or aluminum to safely contain compressed oxygen at working pressures of 150 to 250 bar. Coated in a smooth, protective high-gloss black paint that resists corrosion and surface wear, each tank features dual silver/metallic textured grip bands, a vented threaded metal valve protection cap, and versatile capacity options for both portable clinical care and stationary supply.',
+    howItWorks: 'Stores compressed oxygen safely inside a seamless alloy steel (37Mn) or aluminum pressure vessel engineered for 150 to 250 bar working pressures. Protected externally by a corrosion-resistant high-gloss black finish, dual metallic textured grip bands for slip-free handling, and a vented threaded metal cap that shields the top valve until a compatible oxygen regulator is coupled for controlled gas release.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Safe Transport & Cap Removal',
+        desc: 'Handle and mount the cylinder securely using the dual silver/metallic textured grip bands, then unscrew the vented threaded metal valve protection cap.',
+      },
+      {
+        num: '02',
+        title: 'Regulator Coupling & Valve Opening',
+        desc: 'Connect a compatible clinical or industrial oxygen pressure regulator to the shielded top valve and open slowly to gauge internal pressure (150–250 bar).',
+      },
+      {
+        num: '03',
+        title: 'Controlled Oxygen Delivery',
+        desc: 'Titrate output flow smoothly for continuous medical respiratory support, emergency backup, or technical gas applications across portable or stationary setups.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Emergency & Hospital Respiratory Backup: Reliable high-pressure oxygen storage (150–250 bar) ensuring uninterrupted patient ventilation during power outages or central supply surges.',
+      'Ambulance Transit & Portable Field Care: Compact cylinder capacities with dual textured anti-slip grip bands and vented valve caps engineered for safe mobile transport.',
+      'Stationary Ward & Theatre Oxygen Supply: Larger stationary tank options finished in wear-resistant glossy black paint for continuous manifold or bedside installation.',
+      'Welding, Cutting & Industrial Applications: Versatile multi-capacity seamless steel and aluminum vessels built to withstand demanding workshop and technical gas environments.',
+    ],
+    highlights: [
+      { title: 'Seamless High-Pressure Construction', description: 'Built from durable, seamless alloy steel (such as 37Mn) or aluminum to safely contain compressed oxygen at high working pressures (typically 150 to 250 bar).' },
+      { title: 'Protective Glossy Finish', description: 'Coated in a smooth, high-gloss black paint that resists corrosion, rust, and surface wear in demanding environments.' },
+      { title: 'Dual-Band Textured Grip', description: 'Features two silver/metallic knurled or mesh-textured bands around the upper and lower body to prevent slipping during transport, handling, or mounting.' },
+      { title: 'Threaded Valve Protection Caps', description: 'Includes vented, screw-on metal safety caps at the top to shield the cylinder valves from impact and debris during storage and transit.' },
+      { title: 'Versatile Size Options', description: 'Available in multiple capacities (such as compact portable sizes alongside larger stationary tanks) to fit medical, welding, cutting, or industrial applications.' },
+    ],
+    features: [
+      {
+        title: 'Seamless High-Pressure Construction',
+        description: 'Built from durable, seamless alloy steel (such as 37Mn) or aluminum to safely contain compressed oxygen at high working pressures (typically 150 to 250 bar).',
+        icon: 'shield',
+      },
+      {
+        title: 'Protective Glossy Finish',
+        description: 'Coated in a smooth, high-gloss black paint that resists corrosion, rust, and surface wear in demanding environments.',
+        icon: 'check',
+      },
+      {
+        title: 'Dual-Band Textured Grip',
+        description: 'Features two silver/metallic knurled or mesh-textured bands around the upper and lower body to prevent slipping during transport, handling, or mounting.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Threaded Valve Protection Caps',
+        description: 'Includes vented, screw-on metal safety caps at the top to shield the cylinder valves from impact and debris during storage and transit.',
+        icon: 'tool',
+      },
+      {
+        title: 'Versatile Size Options',
+        description: 'Available in multiple capacities (such as compact portable sizes alongside larger stationary tanks) to fit medical, welding, cutting, or industrial applications.',
+        icon: 'maximize',
+      },
+    ],
+    specifications: [
+      { label: 'High-Pressure Construction', value: 'Seamless alloy steel (such as 37Mn) or aluminum for 150 to 250 bar working pressures' },
+      { label: 'Protective Finish', value: 'Smooth, high-gloss black paint resisting corrosion, rust, and surface wear' },
+      { label: 'Grip & Handling', value: 'Dual-band silver/metallic knurled or mesh-textured grip around upper and lower body' },
+      { label: 'Valve Protection', value: 'Vented, screw-on threaded metal safety caps to shield valves during storage and transit' },
+      { label: 'Capacity & Sizing', value: 'Compact portable sizes alongside larger stationary tanks for medical, welding, or industrial use' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 9. Oxygen Regulator Japan Technology
+  'oxygen-regulator-japan-technology': {
+    productType: 'Precision Medical Oxygen Regulator with 200ml Humidifier (Japan Technology)',
+    application: 'High-Pressure Oxygen Reduction (Up to 4000psi to 0–6bar) & Humidified Inhalation Therapy',
+    clinicalUse: 'Hospital Wards, Emergency Triage, ICU Resuscitation, Ambulance Transit, Custom Institutional Supply',
+    manufacturer: 'Respiratory Medical Technology Partner (FAB Verified Supply)',
+    overview: 'The Oxygen Regulator Japan Technology is a CE and ISO certified medical gas pressure regulator built to handle high input pressures up to 4000 psi with smooth, regulated output from 0 to 6 bar. Equipped with an integrated 200ml humidifier bottle for gentle respiratory inhalation, customizable inlet thread fittings, and dedicated OEM/ODM support backed by 110 R&D engineers, it provides dependable clinical oxygen delivery across diverse healthcare setups.',
+    howItWorks: 'Accepts high-pressure compressed oxygen up to 4000 psi through a customizable cylinder inlet thread and steps it down safely via an internal precision regulating mechanism to a controlled 0–6 bar output pressure. Regulated oxygen then bubbles through the integrated 200ml humidifier bottle to deliver comfortable, moisture-conditioned gas for patient inhalation under CE and ISO safety standards.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Thread Coupling & Tank Seal',
+        desc: 'Mount the regulator onto the oxygen cylinder valve using the customized connection thread and verify a leak-free seal.',
+      },
+      {
+        num: '02',
+        title: '200ml Humidifier Preparation',
+        desc: 'Fill the integrated 200ml humidifier bottle with sterile distilled water to condition dry cylinder oxygen prior to patient inhalation.',
+      },
+      {
+        num: '03',
+        title: 'Pressure Reduction & Output Control',
+        desc: 'Open the cylinder supply (up to 4000 psi input) and smoothly adjust output pressure between 0–6 bar for comfortable, calibrated respiratory therapy.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'High-Pressure Cylinder Oxygen Therapy: Safely reducing cylinder pressures up to 4000 psi down to a stable 0–6 bar clinical delivery range for wards and emergency triage.',
+      'Comfortable Humidified Patient Inhalation: Using the integrated 200ml humidifier bottle to moisten medical oxygen and prevent nasal or airway dryness during extended therapy.',
+      'Multi-Standard Facility Compatibility: Adapting seamlessly to regional and international cylinder valves thanks to customizable inlet connection threads.',
+      'Custom Institutional & OEM/ODM Deployment: Supporting tailored hospital branding and technical customization engineered with 110 dedicated R&D specialists under CE and ISO compliance.',
+    ],
+    highlights: [
+      { title: 'CE and ISO Certified', description: 'Meets international safety and quality standards with CE and ISO certifications.' },
+      { title: 'Customizable Connection', description: 'Connection thread can be customized according to your specific requirements.' },
+      { title: 'Integrated Humidifier', description: 'Includes a 200ml humidifier bottle for comfortable oxygen inhalation therapy.' },
+      { title: 'Wide Pressure Range', description: 'Supports input pressure up to 4000psi and output pressure from 0-6bar.' },
+      { title: 'OEM/ODM Service', description: 'Manufacturer offers OEM and ODM services with 110 R&D engineers for customization.' },
+    ],
+    features: [
+      {
+        title: 'CE and ISO Certified',
+        description: 'Meets international safety and quality standards with CE and ISO certifications.',
+        icon: 'award',
+      },
+      {
+        title: 'Customizable Connection',
+        description: 'Connection thread can be customized according to your specific requirements.',
+        icon: 'tool',
+      },
+      {
+        title: 'Integrated Humidifier',
+        description: 'Includes a 200ml humidifier bottle for comfortable oxygen inhalation therapy.',
+        icon: 'check',
+      },
+      {
+        title: 'Wide Pressure Range',
+        description: 'Supports input pressure up to 4000psi and output pressure from 0-6bar.',
+        icon: 'sliders',
+      },
+      {
+        title: 'OEM/ODM Service',
+        description: 'Manufacturer offers OEM and ODM services with 110 R&D engineers for customization.',
+        icon: 'shield',
+      },
+    ],
+    specifications: [
+      { label: 'Certifications', value: 'CE and ISO Certified: Meets international safety and quality standards' },
+      { label: 'Connection Thread', value: 'Customizable connection thread according to specific requirements' },
+      { label: 'Integrated Humidifier', value: '200ml humidifier bottle included for comfortable oxygen inhalation therapy' },
+      { label: 'Pressure Range', value: 'Input pressure up to 4000psi; regulated output pressure 0–6bar' },
+      { label: 'OEM/ODM Support', value: 'OEM and ODM services supported by 110 R&D engineers' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 10. Compressor Nebulizer
+  'compressor-nebulizer': {
+    productType: 'CE/FDA Certified Aerosol Compressor Nebulizer (Direct Manufacturer Supply)',
+    application: 'Aerosolized Respiratory Medication Delivery & Guided Inhalation Therapy',
+    clinicalUse: 'Outpatient Clinics, Pediatric Wards, Emergency Triage, Home Care, Custom Institutional Procurement',
+    manufacturer: 'Direct Certified Nebulizer Manufacturer (FAB Verified Supply)',
+    overview: 'The Compressor Nebulizer is a clinical-grade aerosol inhalation device holding CE, FDA, EEC, MSDS, and GMP certifications for medical safety and regulatory compliance. Backed by direct manufacturer production and sales teams, it supports flexible OEM/ODM customization, a low 1-unit MOQ for both sample evaluation and bulk hospital procurement, fast 3-day stock shipping, comprehensive manuals and installation videos, and versatile payment options.',
+    howItWorks: 'Driven by a certified medical-grade air compressor engineered under GMP quality controls, the unit generates pressurized airflow through connecting tubing into a nebulizer medication cup to atomize liquid respiratory drugs into an inhalable therapeutic mist. Guided by detailed user manuals, installation videos, and on-demand technical support, clinicians and patients achieve reliable setup and consistent aerosol therapy.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Guided Unpacking & Setup',
+        desc: 'Follow the included detailed user manual and step-by-step installation video (backed by on-demand technical support) to assemble the compressor and tubing.',
+      },
+      {
+        num: '02',
+        title: 'Medication Loading & Pressurized Atomization',
+        desc: 'Add prescribed liquid respiratory medication into the nebulizer chamber and power on the certified unit to generate a steady aerosol mist.',
+      },
+      {
+        num: '03',
+        title: 'Certified Clinical Inhalation & Support',
+        desc: 'Administer fine-mist respiratory therapy under CE, FDA, EEC, MSDS, and GMP safety standards with direct manufacturer assurance.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Asthma, COPD & Bronchial Therapy: Delivering rapid aerosolized bronchodilators and respiratory medications across outpatient clinics, emergency rooms, and home care.',
+      'Sample Trials & Small-Clinic Ordering (MOQ 1 Unit): Welcoming single-unit evaluations alongside full hospital bulk orders with fast 3-day shipping on in-stock models.',
+      'OEM/ODM Branded Healthcare Distribution: Customizing product housing, packaging, and configurations directly with the manufacturer production and R&D teams.',
+      'Turnkey Guided Deployment & Multi-Payment Procurement: Ensuring effortless clinical onboarding via manuals and installation videos, supported by T/T, Visa, credit card, and PayPal checkout.',
+    ],
+    highlights: [
+      { title: 'Customized Solutions', description: 'OEM and ODM services available with tailored product customization upon request.' },
+      { title: 'Low MOQ Requirement', description: 'Minimum order quantity is just 1 unit, welcoming both sample and bulk orders.' },
+      { title: 'Comprehensive Certifications', description: 'Products hold CE, FDA, EEC, MSDS, and GMP certifications for safety and compliance.' },
+      { title: 'Fast Delivery for Stock Items', description: 'In-stock products can be shipped within 3 days after deposit receipt.' },
+      { title: 'Professional Installation Support', description: 'Includes detailed user manuals, installation videos, and on-demand technical assistance.' },
+      { title: 'Flexible Payment Options', description: 'Accepts T/T, credit cards, Visa, and PayPal based on order terms.' },
+      { title: 'Manufacturer Direct Sales', description: 'Professional medical equipment manufacturer with own production and sales teams.' },
+    ],
+    features: [
+      {
+        title: 'Customized Solutions',
+        description: 'OEM and ODM services available with tailored product customization upon request.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Low MOQ Requirement',
+        description: 'Minimum order quantity is just 1 unit, welcoming both sample and bulk orders.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Comprehensive Certifications',
+        description: 'Products hold CE, FDA, EEC, MSDS, and GMP certifications for safety and compliance.',
+        icon: 'award',
+      },
+      {
+        title: 'Fast Delivery for Stock Items',
+        description: 'In-stock products can be shipped within 3 days after deposit receipt.',
+        icon: 'clock',
+      },
+      {
+        title: 'Professional Installation Support',
+        description: 'Includes detailed user manuals, installation videos, and on-demand technical assistance.',
+        icon: 'tool',
+      },
+      {
+        title: 'Flexible Payment Options',
+        description: 'Accepts T/T, credit cards, Visa, and PayPal based on order terms.',
+        icon: 'check',
+      },
+      {
+        title: 'Manufacturer Direct Sales',
+        description: 'Professional medical equipment manufacturer with own production and sales teams.',
+        icon: 'shield',
+      },
+    ],
+    specifications: [
+      { label: 'Customized Solutions', value: 'OEM and ODM services available with tailored product customization upon request' },
+      { label: 'Low MOQ Requirement', value: 'Minimum order quantity is just 1 unit, welcoming both sample and bulk orders' },
+      { label: 'Certifications', value: 'Holds CE, FDA, EEC, MSDS, and GMP certifications for safety and compliance' },
+      { label: 'Fast Delivery', value: 'In-stock products can be shipped within 3 days after deposit receipt' },
+      { label: 'Installation Support', value: 'Includes detailed user manuals, installation videos, and on-demand technical assistance' },
+      { label: 'Payment Options', value: 'Accepts T/T, credit cards, Visa, and PayPal based on order terms' },
+      { label: 'Manufacturer Supply', value: 'Professional medical equipment manufacturer with own production and sales teams' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 11. Oxygen Masks
+  'oxygen-masks': {
+    productType: 'CE/FDA Certified Ergonomic Non-Toxic PVC Oxygen Therapy Masks',
+    application: 'Non-Invasive Oxygen Inhalation Therapy & Allergy-Safe Respiratory Support',
+    clinicalUse: 'Emergency Triage, Post-Op Recovery, Inpatient Wards, Ambulance Transit, Custom Institutional Supply',
+    manufacturer: 'Certified Respiratory Consumables Partner (FAB Verified Supply)',
+    overview: 'The Oxygen Masks are CE and FDA certified medical respiratory masks molded from non-toxic, latex- and DEFP-free PVC for allergy-safe patient therapy. Designed with an ergonomic anatomical contour and an adjustable nose clip for a leak-free seal, each unit includes durable 7 ft anti-crush tubing (with customizable length options), backed by a five-year quality guarantee and flexible OEM/ODM branding services.',
+    howItWorks: 'Pressurized supplemental oxygen travels from a flowmeter or concentrator through durable 7 ft anti-crush PVC tubing that prevents occlusion under movement or kinking. Inside the ergonomically contoured latex- and DEFP-free mask shell, an adjustable nose clip forms a tailored facial seal to prevent upward air leakage while delivering steady, comfortable inhalation therapy.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Anti-Crush Tubing Connection',
+        desc: 'Connect the 7 ft anti-crush oxygen supply line (or custom-length tubing) securely to the oxygen concentrator, cylinder regulator, or wall outlet.',
+      },
+      {
+        num: '02',
+        title: 'Ergonomic Placement & Nose Clip Adjustment',
+        desc: 'Position the non-toxic, latex- and DEFP-free ergonomic mask comfortably over the patient’s nose and mouth, then shape the adjustable nose clip to eliminate air leakage.',
+      },
+      {
+        num: '03',
+        title: 'Certified Oxygen Administration',
+        desc: 'Deliver uninterrupted clinical oxygen flow protected against tube crushing under CE and FDA safety standards and a five-year warranty guarantee.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Allergy-Safe Clinical Oxygen Therapy: Delivering comfortable respiratory support to sensitive patients using non-toxic PVC free from latex and DEFP.',
+      'Emergency & Ambulance Transit Ventilation: Maintaining reliable oxygen flow even during patient movement thanks to durable 7 ft anti-crush tubing and secure ergonomic fit.',
+      'Post-Operative & Ward Respiratory Recovery: Preventing air leakage into patient eyes while ensuring continuous oxygenation via an easily contoured adjustable nose clip.',
+      'Custom Hospital & OEM/ODM Supply: Tailoring tubing lengths, branding, and product packaging under CE and FDA certification with a five-year quality warranty.',
+    ],
+    highlights: [
+      { title: 'CE and FDA Certified', description: 'Meets international safety standards for medical use.' },
+      { title: 'Ergonomic Design', description: 'Ensures maximum comfort and a secure fit for users.' },
+      { title: 'Anti-Crush Tubing', description: 'Features durable 7 ft tubing with anti-crush protection.' },
+      { title: 'Adjustable Nose Clip', description: 'Allows for a customized fit to prevent air leakage.' },
+      { title: 'Latex and DEFP Free', description: 'Safe for users with allergies, made from non-toxic PVC.' },
+      { title: 'Tubing Length Customization', description: 'Available to meet specific length requirements.' },
+      { title: 'Five-Year Warranty', description: 'Comprehensive quality guarantee period for the product.' },
+      { title: 'OEM and ODM Services', description: 'Flexible customization options for branding and design.' },
+    ],
+    features: [
+      {
+        title: 'CE and FDA Certified',
+        description: 'Meets international safety standards for medical use.',
+        icon: 'award',
+      },
+      {
+        title: 'Ergonomic Design',
+        description: 'Ensures maximum comfort and a secure fit for users.',
+        icon: 'smile',
+      },
+      {
+        title: 'Anti-Crush Tubing',
+        description: 'Features durable 7 ft tubing with anti-crush protection.',
+        icon: 'shield',
+      },
+      {
+        title: 'Adjustable Nose Clip',
+        description: 'Allows for a customized fit to prevent air leakage.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Latex and DEFP Free',
+        description: 'Safe for users with allergies, made from non-toxic PVC.',
+        icon: 'check',
+      },
+      {
+        title: 'Tubing Length Customization',
+        description: 'Available to meet specific length requirements.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Five-Year Warranty',
+        description: 'Comprehensive quality guarantee period for the product.',
+        icon: 'clock',
+      },
+      {
+        title: 'OEM and ODM Services',
+        description: 'Flexible customization options for branding and design.',
+        icon: 'tool',
+      },
+    ],
+    specifications: [
+      { label: 'Certifications', value: 'CE and FDA Certified: Meets international safety standards for medical use' },
+      { label: 'Ergonomic Design & Fit', value: 'Ergonomic design with adjustable nose clip for maximum comfort and leak prevention' },
+      { label: 'Anti-Crush Tubing', value: 'Durable 7 ft tubing with anti-crush protection (custom length available)' },
+      { label: 'Material Safety', value: 'Latex and DEFP Free: Non-toxic PVC safe for allergy-sensitive users' },
+      { label: 'Warranty Period', value: 'Five-Year Warranty: Comprehensive quality guarantee period' },
+      { label: 'OEM & ODM Services', value: 'Flexible customization options for branding, design, and tubing length' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 12. Pulse Oximeter
+  'pulse-oximeter': {
+    productType: 'CE/ISO13485 Certified Portable Fingertip Pulse Oximeter (TFT Dual Display)',
+    application: 'Non-Invasive Blood Oxygen Saturation (%SpO2) & Pulse Rate Monitoring',
+    clinicalUse: 'Hospitals, Home Healthcare, Outpatient Clinics, Sports Conditioning, Alpine High-Altitude Monitoring',
+    manufacturer: 'Certified Diagnostic Telemetry Partner (FAB Verified Supply)',
+    overview: 'The Pulse Oximeter is a compact, lightweight fingertip diagnostic monitor certified to CE and ISO13485 quality standards. Engineered with low-power electronics delivering up to 50 hours of continuous operation and a bright TFT screen with 2-direction adjustable viewing angles, it delivers instant oxygen saturation and pulse monitoring across hospitals, home healthcare, sports, and alpine environments, with full OEM custom logo and packaging options.',
+    howItWorks: 'Emits dual-wavelength optical light non-invasively through the fingertip vascular bed while consuming ultra-low power for up to 50 hours of continuous operation. Onboard digital signal processing immediately computes blood oxygen saturation (%SpO2) and pulse rate, presenting clear telemetry on a TFT screen with 2-direction adjustable viewing angles under CE and ISO13485 quality assurance.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Portable Finger Insertion',
+        desc: 'Open the small, lightweight fingertip clip and insert the patient or athlete finger cleanly into the optical sensing chamber.',
+      },
+      {
+        num: '02',
+        title: 'One-Touch Low-Power Activation',
+        desc: 'Activate the low-power optical sensor system capable of up to 50 hours of continuous operation for rapid, non-invasive measurement.',
+      },
+      {
+        num: '03',
+        title: '2-Direction TFT Dual-Display Readout',
+        desc: 'View live %SpO2 and pulse readings clearly on the TFT display, switching between 2-direction viewing angles for effortless reading by either the user or clinician.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Hospital Triage & Ward Monitoring: Fast, non-invasive %SpO2 and pulse rate screening across clinical consultation rooms, wards, and emergency intakes under CE and ISO13485 standards.',
+      'Continuous Home Healthcare Tracking: Lightweight pocket portability and 50-hour battery life allowing patients with chronic respiratory conditions to self-monitor comfortably at home.',
+      'Sports Performance & Alpine Altitude Care: Reliable oxygen saturation checks during athletic training, endurance sports, and high-altitude alpine expeditions.',
+      'Custom Institutional & OEM Branding: Turnkey clinical and retail distribution with custom logo printing and tailored packaging design.',
+    ],
+    highlights: [
+      { title: 'Long Battery Life', description: 'Low power consumption allows 50 hours of continuous operation.' },
+      { title: 'Portable Design', description: 'Small and lightweight, convenient for carrying and home use.' },
+      { title: 'Dual Display', description: 'TFT display with 2-direction adjustable viewing angles.' },
+      { title: 'OEM Service', description: 'Custom logo printing and packaging design available.' },
+      { title: 'Quality Assurance', description: 'CE and ISO13485 certified with strict quality control processes.' },
+      { title: 'Versatile Application', description: 'Suitable for hospitals, home healthcare, sports, and alpine areas.' },
+    ],
+    features: [
+      {
+        title: 'Long Battery Life',
+        description: 'Low power consumption allows 50 hours of continuous operation.',
+        icon: 'clock',
+      },
+      {
+        title: 'Portable Design',
+        description: 'Small and lightweight, convenient for carrying and home use.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Dual Display',
+        description: 'TFT display with 2-direction adjustable viewing angles.',
+        icon: 'sliders',
+      },
+      {
+        title: 'OEM Service',
+        description: 'Custom logo printing and packaging design available.',
+        icon: 'tool',
+      },
+      {
+        title: 'Quality Assurance',
+        description: 'CE and ISO13485 certified with strict quality control processes.',
+        icon: 'award',
+      },
+      {
+        title: 'Versatile Application',
+        description: 'Suitable for hospitals, home healthcare, sports, and alpine areas.',
+        icon: 'shield',
+      },
+    ],
+    specifications: [
+      { label: 'Battery Endurance', value: 'Low power consumption allows 50 hours of continuous operation' },
+      { label: 'Portable Design', value: 'Small and lightweight, convenient for carrying and home use' },
+      { label: 'Display Screen', value: 'Dual Display: TFT display with 2-direction adjustable viewing angles' },
+      { label: 'OEM Customization', value: 'Custom logo printing and packaging design available' },
+      { label: 'Quality Assurance', value: 'CE and ISO13485 certified with strict quality control processes' },
+      { label: 'Applications', value: 'Suitable for hospitals, home healthcare, sports, and alpine areas' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 13. Penguin Sucker
+  'penguin-sucker': {
+    productType: 'BPA-Free PP & Silicone Neonatal Suction Device (Penguin Sucker)',
+    application: 'Safe Newborn Airway Mucus Clearance & Neonatal Resuscitation Support',
+    clinicalUse: 'Labor Wards, Neonatal ICU (NICU), Delivery Suites, Midwifery Units, Maternal Clinics',
+    manufacturer: 'Maternal & Neonatal Health Partner (FAB Verified Supply)',
+    overview: 'The Penguin Sucker is a gentle, non-toxic neonatal suction bulb manufactured from safe PP and Silicone with a strictly BPA-, PVC-, and Latex-free composition. Designed for safe newborn airway clearance and backed by strict pre-production sample verification and final pre-shipment inspection, it supports OEM/ODM sample and design customization, free evaluation samples, a low 1-piece MOQ, versatile global payment channels, and worldwide shipping terms.',
+    howItWorks: 'Engineered with a flexible, BPA-, PVC-, and Latex-free PP and Silicone bulb chamber that generates controlled manual negative pressure when compressed and slowly released. Verified through pre-production sampling and final quality inspection, the soft tip clears infant oral and nasal secretions safely without irritating delicate newborn mucosal tissues.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Pre-Compression Outside Airway',
+        desc: 'Squeeze the BPA-, PVC-, and Latex-free PP and Silicone bulb completely before placing it near the newborn airway.',
+      },
+      {
+        num: '02',
+        title: 'Gentle Oral & Nasal Placement',
+        desc: 'Insert the soft, flexible silicone tip gently into the mouth first and then nostrils to clear mucus and fluid safely.',
+      },
+      {
+        num: '03',
+        title: 'Controlled Vacuum Release & Inspection',
+        desc: 'Slowly release hand squeeze to draw out secretions, expel contents outside the airway, and inspect or clean after use.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Allergy-Safe Neonatal Airway Resuscitation: Gently clearing amniotic fluid and mucus immediately at birth using a non-toxic PP and Silicone build free of BPA, PVC, and Latex.',
+      'Delivery Suites & Rural Midwifery Kits: Portable manual airway clearance in maternity wards and clinics with flexible trial ordering starting at an MOQ of just 1 piece.',
+      'OEM/ODM Maternal Health Programs: Supporting custom branding, sample-based customization, and free evaluation samples for NGOs, ministries of health, and clinics.',
+      'Guaranteed Global Procurement & Delivery: Verified with pre-production samples and final inspection before shipping worldwide under FOB, CIF, DDP, DDU, and Express terms.',
+    ],
+    highlights: [
+      { title: 'BPA Free Material', description: 'Made from PP and Silicone, ensuring safety with BPA, PVC, and Latex free composition.' },
+      { title: 'Customization Support', description: 'Offers OEM/ODM services with flexible customization from samples and designs.' },
+      { title: 'Free Samples Available', description: 'Customers can request free samples to evaluate product quality before ordering.' },
+      { title: 'Low MOQ', description: 'Minimum Order Quantity is only 1 piece, allowing for small trial orders.' },
+      { title: 'Global Shipping Terms', description: 'Accepts FOB, CFR, CIF, EXW, DDP, DDU, and Express Delivery for worldwide shipping.' },
+      { title: 'Flexible Payment Methods', description: 'Supports T/T, L/C, D/P, D/A, MoneyGram, Credit Card, PayPal, Western Union, and Escrow.' },
+      { title: 'Quality Guarantee', description: 'Ensures quality with pre-production samples and final inspection before shipment.' },
+    ],
+    features: [
+      {
+        title: 'BPA Free Material',
+        description: 'Made from PP and Silicone, ensuring safety with BPA, PVC, and Latex free composition.',
+        icon: 'shield',
+      },
+      {
+        title: 'Customization Support',
+        description: 'Offers OEM/ODM services with flexible customization from samples and designs.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Free Samples Available',
+        description: 'Customers can request free samples to evaluate product quality before ordering.',
+        icon: 'check',
+      },
+      {
+        title: 'Low MOQ',
+        description: 'Minimum Order Quantity is only 1 piece, allowing for small trial orders.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Global Shipping Terms',
+        description: 'Accepts FOB, CFR, CIF, EXW, DDP, DDU, and Express Delivery for worldwide shipping.',
+        icon: 'globe',
+      },
+      {
+        title: 'Flexible Payment Methods',
+        description: 'Supports T/T, L/C, D/P, D/A, MoneyGram, Credit Card, PayPal, Western Union, and Escrow.',
+        icon: 'tool',
+      },
+      {
+        title: 'Quality Guarantee',
+        description: 'Ensures quality with pre-production samples and final inspection before shipment.',
+        icon: 'award',
+      },
+    ],
+    specifications: [
+      { label: 'BPA Free Material', value: 'Made from PP and Silicone (BPA, PVC, and Latex free composition)' },
+      { label: 'Customization Support', value: 'OEM/ODM services with flexible customization from samples and designs' },
+      { label: 'Free Samples Available', value: 'Free samples available to evaluate product quality before ordering' },
+      { label: 'Low MOQ', value: 'Minimum Order Quantity is only 1 piece for trial or bulk orders' },
+      { label: 'Global Shipping Terms', value: 'FOB, CFR, CIF, EXW, DDP, DDU, and Express Delivery accepted worldwide' },
+      { label: 'Payment Methods', value: 'T/T, L/C, D/P, D/A, MoneyGram, Credit Card, PayPal, Western Union, and Escrow' },
+      { label: 'Quality Guarantee', value: 'Pre-production samples and final inspection before shipment' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 14. Operating Table Hydraulic
+  'operating-table-hydraulic': {
+    productType: 'Electro-Hydraulic Multi-Section C-Arm Compatible Surgical Operating Table',
+    application: 'General, Gynecological, Urological, Orthopedic & ENT Intraoperative Positioning',
+    clinicalUse: 'Operating Theatres, Orthopedic & C-Arm Imaging Suites, Urology & Gynecology Theatres',
+    manufacturer: 'Surgical Theatre Equipment Partner (FAB Verified Supply)',
+    overview: 'The Operating Table Hydraulic is an electro-hydraulic surgical operating platform controlled via both a wired hand pendant and a redundant central column backup panel for smooth, quiet adjustments of height, Trendelenburg/reverse Trendelenburg, and lateral tilt. Built with corrosion-resistant medical-grade stainless steel rails and column housing, seamless anti-static antimicrobial pads, a radiolucent tabletop with an eccentric column base for C-arm fluoroscopy and intraoperative X-ray imaging, five articulated patient sections, full lithotomy/anesthesia accessories, and covered floor-locking swivel casters, it supports multi-specialty surgical teams seamlessly.',
+    howItWorks: 'An integrated electro-hydraulic drive responds quietly to commands from the wired hand pendant or the backup control panel on the central column to position table height, Trendelenburg, reverse Trendelenburg, and lateral tilt. Articulated head, back, kidney elevator, seat, and split leg sections combine with an eccentric column base and radiolucent tabletop to allow unobstructed C-arm fluoroscopy while the mobile base locks firmly to the theatre floor.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Mobile Transport, Floor Lock & Accessory Setup',
+        desc: 'Roll the table smoothly into position on its covered swivel casters, engage the stable floor-locking brake, and mount included side-rail clamps for stirrups, arm boards, shoulder/body supports, or the anesthesia screen.',
+      },
+      {
+        num: '02',
+        title: 'Electro-Hydraulic Pendant & Backup Positioning',
+        desc: 'Use the wired hand pendant (or central column backup panel) for quiet electro-hydraulic control of height, Trendelenburg/reverse Trendelenburg, lateral tilt, and multi-section articulation.',
+      },
+      {
+        num: '03',
+        title: 'Intraoperative C-Arm Imaging & Sanitization',
+        desc: 'Perform unobstructed intraoperative C-arm fluoroscopy and X-rays across the radiolucent tabletop and eccentric column base, then sanitize the seamless anti-static pads and medical-grade stainless steel housing.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'General, Thoracic & ENT Surgeries: Smooth electro-hydraulic positioning across adjustable head, back, kidney elevator, and seat sections backed by anesthesia screen and lateral body supports.',
+      'Orthopedic & Intraoperative C-Arm Fluoroscopy: Clear, unobstructed imaging access enabled by the radiolucent tabletop and eccentric column base design.',
+      'Gynecological & Urological Lithotomy Procedures: Split leg sections paired with side-rail padded leg stirrups (crutches) for precise lithotomy positioning.',
+      'Infection-Controlled High-Turnover Theatres: Rapid post-operative cleaning across corrosion-resistant stainless steel housing and seamless, anti-static cushioned pads.',
+    ],
+    highlights: [
+      { title: 'Electro-Hydraulic Actuation', description: 'Uses a hydraulic drive controlled via a wired hand pendant and a backup control panel on the central column for smooth, quiet adjustments to table height, Trendelenburg/reverse Trendelenburg, and lateral tilt.' },
+      { title: 'Multi-Section Articulated Tabletop', description: 'Divided into adjustable head, back, kidney elevator, seat, and split leg sections to support general, gynecological, urological, orthopedic, and ENT procedures.' },
+      { title: 'C-Arm & X-Ray Compatibility', description: 'Features a radiolucent tabletop and an eccentric column base design to allow unobstructed C-arm fluoroscopy and intraoperative X-ray imaging.' },
+      { title: 'Stainless Steel Frame & Antimicrobial Mattress', description: 'Built with corrosion-resistant medical-grade stainless steel rails and column housing, paired with seamless, easy-to-sanitize, anti-static cushioned pads.' },
+      { title: 'Included Surgical Accessories', description: 'Fitted with side-rail clamps holding padded leg stirrups (crutches) for lithotomy positioning, lateral body supports, shoulder supports, arm boards, and an anesthesia screen frame.' },
+      { title: 'Mobile Base with Floor Locking', description: 'Mounted on covered swivel casters for easy transport within the theater, paired with a stable braking mechanism to lock the table firmly during surgery.' },
+    ],
+    features: [
+      {
+        title: 'Electro-Hydraulic Actuation',
+        description: 'Wired hand pendant plus central column backup panel for height, Trendelenburg/reverse Trendelenburg, and lateral tilt.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Multi-Section Articulated Tabletop',
+        description: 'Adjustable head, back, kidney elevator, seat, and split leg sections across multiple surgical specialties.',
+        icon: 'maximize',
+      },
+      {
+        title: 'C-Arm & X-Ray Compatibility',
+        description: 'Radiolucent tabletop and eccentric column base design allow unobstructed intraoperative fluoroscopy and X-rays.',
+        icon: 'eye',
+      },
+      {
+        title: 'Stainless Steel Frame & Antimicrobial Mattress',
+        description: 'Medical-grade stainless steel rails/column housing with seamless, anti-static cushioned pads.',
+        icon: 'shield',
+      },
+      {
+        title: 'Included Surgical Accessories',
+        description: 'Side-rail clamps with padded leg stirrups, body/shoulder supports, arm boards, and anesthesia screen frame.',
+        icon: 'tool',
+      },
+      {
+        title: 'Mobile Base with Floor Locking',
+        description: 'Covered swivel casters for theater mobility paired with stable floor-locking brakes during surgery.',
+        icon: 'lock',
+      },
+    ],
+    specifications: [
+      { label: 'Electro-Hydraulic Actuation', value: 'Wired hand pendant & central column backup control (Height, Trendelenburg/Reverse, Lateral Tilt)' },
+      { label: 'Articulated Sections', value: 'Adjustable head, back, kidney elevator, seat, and split leg sections' },
+      { label: 'Imaging Compatibility', value: 'Radiolucent tabletop with eccentric column base for C-arm & intraoperative X-ray' },
+      { label: 'Chassis & Pads', value: 'Corrosion-resistant medical stainless steel rails/column; seamless anti-static cushioned pads' },
+      { label: 'Included Accessories', value: 'Padded leg stirrups (crutches), lateral body supports, shoulder supports, arm boards, anesthesia screen' },
+      { label: 'Base & Braking', value: 'Covered swivel casters with stable intraoperative floor locking' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 15. Adjustable Rolling Overbed Table
+  'adjustable-rolling-overbed-table': {
+    productType: 'CE/FDA/IEC 60601 Certified Air-Spring Adjustable Rolling Overbed Table',
+    application: 'Bedside Inpatient Dining, Medication Support & Ergonomic Patient Workstation',
+    clinicalUse: 'Inpatient Hospital Wards, Recovery Suites, ICU Step-Down, Nursing Homes, Rehabilitation Centers',
+    manufacturer: 'Certified Hospital Furniture Partner (FAB Verified Supply)',
+    overview: 'The Adjustable Rolling Overbed Table is a globally compliant clinical bedside workstation meeting CE, FDA, ISO, and IEC 60601 medical safety standards across Europe, the US, Russia, and Brazil. Built upon a sprayed carbon steel bottom frame for a low, stable center of gravity and gliding on 4 silent revolving rubber castors, it incorporates a 1pc precision air spring for effortless height adjustment and a durable MDF board tabletop finished with protective PVC side covers, alongside full OEM/ODM customization.',
+    howItWorks: 'Grounded by a sprayed carbon steel bottom frame engineered for a balanced center of gravity, the table slides smoothly beneath hospital beds on 4 silent revolving rubber castors. Actuating the single-piece internal air spring raises or lowers the durable MDF tabletop (protected by sealed PVC side covers) cleanly to any ergonomic bedside height under CE, FDA, ISO, and IEC 60601 safety compliance.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Silent Bedside Positioning',
+        desc: 'Roll the sprayed carbon steel bottom frame smoothly under the bed or chair using the 4 silent revolving rubber castors without disturbing resting patients.',
+      },
+      {
+        num: '02',
+        title: '1pc Air Spring Height Adjustment',
+        desc: 'Activate the integrated air spring mechanism to smoothly raise or lower the MDF tabletop (with PVC side covers) to the ideal level for dining, charting, or care.',
+      },
+      {
+        num: '03',
+        title: 'Stable Center-of-Gravity Support',
+        desc: 'Rely on the weighted carbon steel base for tip-free stability during bedside clinical procedures, backed by CE, FDA, ISO, and IEC 60601 certification.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Inpatient Bedside Meals & Personal Comfort: Providing a wipeable, sturdy MDF tabletop with PVC edge protection for comfortable dining, reading, and personal items in bed.',
+      'Nursing Medication & Procedure Staging: Rolling medication trays and clinical supplies quietly to the bedside on 4 revolving rubber castors without disturbing sleeping wards.',
+      'Compliant International Hospital Projects: Outfitting medical facilities certified to meet regulatory standards across Europe, the US, Russia, and Brazil (CE, FDA, ISO, IEC 60601).',
+      'Custom Facility & OEM/ODM Procurement: Supporting full sample- and design-based customization tailored to regional hospital specifications and ward furnishings.',
+    ],
+    highlights: [
+      { title: 'Customizable Design', description: 'Full customization available from samples or designs.' },
+      { title: 'CE and FDA Certified', description: 'Complies with CE, FDA, ISO, and IEC 60601 safety standards.' },
+      { title: 'Air Spring Adjustment', description: 'Features 1pc air spring for smooth height adjustment.' },
+      { title: 'Stable Carbon Steel Frame', description: 'Sprayed carbon steel bottom frame ensures stable center of gravity.' },
+      { title: 'Silent Rubber Castors', description: '4 revolving rubber castors for convenient and silent sliding.' },
+      { title: 'MDF Table Top', description: 'Durable MDF board top with PVC side covers.' },
+      { title: 'Global Compliance', description: 'Certified for use in Europe, US, Russia, and Brazil.' },
+      { title: 'OEM and ODM Services', description: 'Full customization options including samples and designs.' },
+    ],
+    features: [
+      {
+        title: 'Customizable Design',
+        description: 'Full customization available from samples or designs.',
+        icon: 'sliders',
+      },
+      {
+        title: 'CE and FDA Certified',
+        description: 'Complies with CE, FDA, ISO, and IEC 60601 safety standards.',
+        icon: 'award',
+      },
+      {
+        title: 'Air Spring Adjustment',
+        description: 'Features 1pc air spring for smooth height adjustment.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Stable Carbon Steel Frame',
+        description: 'Sprayed carbon steel bottom frame ensures stable center of gravity.',
+        icon: 'shield',
+      },
+      {
+        title: 'Silent Rubber Castors',
+        description: '4 revolving rubber castors for convenient and silent sliding.',
+        icon: 'refresh',
+      },
+      {
+        title: 'MDF Table Top',
+        description: 'Durable MDF board top with PVC side covers.',
+        icon: 'check',
+      },
+      {
+        title: 'Global Compliance',
+        description: 'Certified for use in Europe, US, Russia, and Brazil.',
+        icon: 'globe',
+      },
+      {
+        title: 'OEM and ODM Services',
+        description: 'Full customization options including samples and designs.',
+        icon: 'tool',
+      },
+    ],
+    specifications: [
+      { label: 'Customizable Design', value: 'Full customization available from samples or designs' },
+      { label: 'Certifications', value: 'Complies with CE, FDA, ISO, and IEC 60601 safety standards' },
+      { label: 'Air Spring Adjustment', value: 'Features 1pc air spring for smooth height adjustment' },
+      { label: 'Frame Structure', value: 'Sprayed carbon steel bottom frame ensuring stable center of gravity' },
+      { label: 'Mobility & Castors', value: '4 revolving rubber castors for convenient and silent sliding' },
+      { label: 'Table Top Material', value: 'Durable MDF board top with PVC side covers' },
+      { label: 'Global Compliance', value: 'Certified for use in Europe, US, Russia, and Brazil' },
+      { label: 'OEM/ODM Services', value: 'Full customization options including samples and designs' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 16. Ordinary Bed With No Wheels
+  'ordinary-bed-with-no-wheels': {
+    productType: 'Manual Backrest Clinical Hospital & Home Care Bed (200kg Load, CE/ISO13485)',
+    application: 'Zero-Electricity Inpatient Care, Nursing Facility Accommodation & Assisted Home Recovery',
+    clinicalUse: 'General Hospital Wards, Nursing Facilities, Home Care, Rehabilitation Centers, Health Clinics',
+    manufacturer: 'Hospital Ward Infrastructure Partner (FAB Verified Supply)',
+    overview: 'The Ordinary Bed With No Wheels series delivers cost-effective, electricity-free patient care built upon a heavy-duty powder-coated steel frame safely rated up to 200kg. Certified to CE, ISO9001, and ISO13485 EU medical safety standards, it features a smooth manual hand crank for 0–75 degree backrest elevation, fold-down stainless steel and aluminum alloy side rails, a waterproof mattress deck with detachable ABS head/foot panels, and silent locking wheel compatibility for versatile ward or home positioning.',
+    howItWorks: 'Operating completely without electricity, a mechanical hand crank actuates the backrest lifting linkage smoothly from 0 to 75 degrees for upright resting, feeding, or respiratory comfort on the 200kg-rated powder-coated steel chassis. Fold-down stainless steel and aluminum alloy side rails protect against falls while detachable ABS panels and a waterproof mattress deck enable rapid bedside sanitation.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Stable Positioning & Rail Securing',
+        desc: 'Position the 200kg-rated powder-coated steel bed securely (engaging 5-inch locking silent wheel brakes where fitted) and raise the fold-down stainless steel and aluminum alloy side rails.',
+      },
+      {
+        num: '02',
+        title: '0–75° Manual Backrest Elevation',
+        desc: 'Turn the manual hand crank smoothly without electricity to elevate the backrest anywhere between 0 and 75 degrees for patient sitting, dining, or breathing comfort.',
+      },
+      {
+        num: '03',
+        title: 'Waterproof Deck & ABS Panel Hygiene',
+        desc: 'Wipe down the waterproof mattress deck and detach the ABS head/foot panels effortlessly for thorough disinfection between patients.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'General Hospital Wards & Nursing Facilities: Reliable, electricity-free inpatient accommodation supporting up to 200kg safely under CE, ISO9001, and ISO13485 standards.',
+      'Home Care & Long-Term Recovery: Cost-effective manual 0–75 degree backrest adjustment ideal for elderly, post-operative, and bedridden patients cared for at home.',
+      'Fall-Protected Recovery & Assisted Care: Preventing accidental bed exits with fold-down stainless steel and aluminum alloy safety side rails.',
+      'Hygienic High-Turnover Ward Operations: Simplifying deep cleaning and infection control with a waterproof mattress deck and quick-detach ABS head and foot panels.',
+    ],
+    highlights: [
+      { title: 'Manual Backrest Adjustment', description: 'Hand crank allows 0-75 degree elevation for comfortable patient positioning.' },
+      { title: 'High Load Capacity', description: 'Durable powder-coated steel frame supports up to 200kg safely.' },
+      { title: 'Silent Mobility', description: 'Equipped with 5-inch locking silent single wheels for stable movement.' },
+      { title: 'Safety Side Rails', description: 'Fold-down stainless steel and aluminum alloy rails prevent falls.' },
+      { title: 'Easy Hygiene Maintenance', description: 'Waterproof mattress deck and detachable ABS head/foot panels.' },
+      { title: 'CE Certified Quality', description: 'Meets EU safety standards with ISO9001 and ISO13485 certifications.' },
+      { title: 'Cost-Effective Design', description: 'No electricity required, ideal for home care and nursing facilities.' },
+    ],
+    features: [
+      {
+        title: 'Manual Backrest Adjustment',
+        description: 'Hand crank allows 0-75 degree elevation for comfortable patient positioning.',
+        icon: 'sliders',
+      },
+      {
+        title: 'High Load Capacity',
+        description: 'Durable powder-coated steel frame supports up to 200kg safely.',
+        icon: 'shield',
+      },
+      {
+        title: 'Silent Mobility',
+        description: 'Equipped with 5-inch locking silent single wheels for stable movement.',
+        icon: 'refresh',
+      },
+      {
+        title: 'Safety Side Rails',
+        description: 'Fold-down stainless steel and aluminum alloy rails prevent falls.',
+        icon: 'lock',
+      },
+      {
+        title: 'Easy Hygiene Maintenance',
+        description: 'Waterproof mattress deck and detachable ABS head/foot panels.',
+        icon: 'check',
+      },
+      {
+        title: 'CE Certified Quality',
+        description: 'Meets EU safety standards with ISO9001 and ISO13485 certifications.',
+        icon: 'award',
+      },
+      {
+        title: 'Cost-Effective Design',
+        description: 'No electricity required, ideal for home care and nursing facilities.',
+        icon: 'tool',
+      },
+    ],
+    specifications: [
+      { label: 'Manual Backrest Adjustment', value: 'Hand crank allows 0-75 degree elevation for comfortable patient positioning' },
+      { label: 'High Load Capacity', value: 'Durable powder-coated steel frame supports up to 200kg safely' },
+      { label: 'Silent Mobility', value: 'Equipped with 5-inch locking silent single wheels for stable movement' },
+      { label: 'Safety Side Rails', value: 'Fold-down stainless steel and aluminum alloy rails prevent falls' },
+      { label: 'Hygiene Maintenance', value: 'Waterproof mattress deck and detachable ABS head/foot panels' },
+      { label: 'CE Certified Quality', value: 'Meets EU safety standards with ISO9001 and ISO13485 certifications' },
+      { label: 'Power Requirement', value: 'No electricity required, ideal for home care and nursing facilities' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 17. Olympus CX23
+  'olympus-cx23': {
+    productType: 'Olympus CX23 Infinity Optical System Biological Microscope (~5.9 kg, < 2 W)',
+    application: 'Laboratory Teaching, Academic Research & High-Clarity Clinical Microscopy',
+    clinicalUse: 'Medical Universities, Teaching Laboratories, Research Centers, Diagnostic Labs',
+    manufacturer: 'Olympus Optical Partner (FAB Verified Supply)',
+    overview: 'The Olympus CX23 combines an advanced infinity optical system for superior resolution and image clarity with a compact, portable rectangular prism body crafted from durable aluminum die-casting metal (~5.9 kg). Equipped with anti-fungus coated plan achromat eyepieces and optical tubes for humid laboratory longevity, it operates with ultra-low power consumption under 2 W and supports full, minor, and sample-based customization for teaching and research facilities.',
+    howItWorks: 'Housed inside a rigid aluminum die-casting metal frame with a protective cover, the infinity optical system projects light efficiently at less than 2 W power consumption through specimen slides and plan achromat optics treated with anti-fungus coating. Parallel optical rays enter the infinity-corrected eyepieces and tubes to render crisp, distortion-free images across teaching and research setups.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Portable Lab Placement & Power-On (< 2 W)',
+        desc: 'Carry the approx. 5.9 kg compact rectangular prism frame easily to the laboratory bench and connect its energy-efficient < 2 W illumination power.',
+      },
+      {
+        num: '02',
+        title: 'Infinity Optical Focusing & Anti-Fungus Clarity',
+        desc: 'Load the specimen slide and focus via the infinity optical system through plan achromat eyepieces and tubes protected against humid fungal growth.',
+      },
+      {
+        num: '03',
+        title: 'Teaching, Research & Protective Storage',
+        desc: 'Conduct sharp, flat-field laboratory research or classroom observation, then cover the durable aluminum die-casting frame with its protective cover.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'University & Medical College Teaching: Portable approx. 5.9 kg rectangular prism design making classroom setup, sharing, and cabinet storage effortless.',
+      'High-Clarity Laboratory Research: Infinity optical system paired with plan achromat optics delivering crisp resolution for cellular and microbiological study.',
+      'Humid-Climate Clinical & Field Labs: Anti-fungus coated eyepieces and tubes preventing optical clouding and preserving long-term clarity in tropical laboratory rooms.',
+      'Energy-Efficient & Custom Institutional Deployment: Consuming less than 2 W with flexible full, minor, and sample-based customization for university and hospital tenders.',
+    ],
+    highlights: [
+      { title: 'Infinity Optical System', description: 'Features an infinity optical system for superior image clarity and resolution.' },
+      { title: 'Aluminum Die-Casting Body', description: 'Constructed with a durable aluminum die-casting metal frame and protective cover.' },
+      { title: 'Portable Design', description: 'Compact rectangular prism shape weighing approx. 5.9 kg for easy mobility.' },
+      { title: 'Versatile Applications', description: 'Ideal for teaching and research purposes in laboratory settings.' },
+      { title: 'Anti-Fungus Optics', description: 'Equipped with plan achromat eyepieces and tubes treated with anti-fungus coating.' },
+      { title: 'Flexible Customization', description: 'Offers full, minor, and flexible customization options from samples or designs.' },
+      { title: 'Low Power Consumption', description: 'Energy-efficient design with power consumption less than 2 W.' },
+    ],
+    features: [
+      {
+        title: 'Infinity Optical System',
+        description: 'Features an infinity optical system for superior image clarity and resolution.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Aluminum Die-Casting Body',
+        description: 'Constructed with a durable aluminum die-casting metal frame and protective cover.',
+        icon: 'shield',
+      },
+      {
+        title: 'Portable Design',
+        description: 'Compact rectangular prism shape weighing approx. 5.9 kg for easy mobility.',
+        icon: 'refresh',
+      },
+      {
+        title: 'Versatile Applications',
+        description: 'Ideal for teaching and research purposes in laboratory settings.',
+        icon: 'award',
+      },
+      {
+        title: 'Anti-Fungus Optics',
+        description: 'Equipped with plan achromat eyepieces and tubes treated with anti-fungus coating.',
+        icon: 'check',
+      },
+      {
+        title: 'Flexible Customization',
+        description: 'Offers full, minor, and flexible customization options from samples or designs.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Low Power Consumption',
+        description: 'Energy-efficient design with power consumption less than 2 W.',
+        icon: 'tool',
+      },
+    ],
+    specifications: [
+      { label: 'Infinity Optical System', value: 'Infinity optical system for superior image clarity and resolution' },
+      { label: 'Body Construction', value: 'Durable aluminum die-casting metal frame with protective cover' },
+      { label: 'Portable Design', value: 'Compact rectangular prism shape weighing approx. 5.9 kg' },
+      { label: 'Applications', value: 'Ideal for teaching and research purposes in laboratory settings' },
+      { label: 'Anti-Fungus Optics', value: 'Plan achromat eyepieces and tubes treated with anti-fungus coating' },
+      { label: 'Customization Options', value: 'Full, minor, and flexible customization from samples or designs' },
+      { label: 'Power Consumption', value: 'Energy-efficient design consuming less than 2 W' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 18. Plastic Pasteur Pipette 3ml 5ml
+  'plastic-pasteur-pipette-3ml-5ml': {
+    productType: 'CE/ISO Certified LDPE Graduated & Heat-Seal Pasteur Transfer Pipettes',
+    application: 'Leak-Free Biological Fluid Transfer, Micro-Drop Dosing & Sterile Sample Carrying',
+    clinicalUse: 'Clinical Pathology Labs, Blood Banks, Diagnostic Testing Centers, Molecular & Microbiology Labs',
+    manufacturer: 'Certified Laboratory Consumables Partner (FAB Verified Supply)',
+    overview: 'The Plastic Pasteur Pipette 3ml 5ml range is crafted from durable, chemically resistant LDPE plastic and certified to CE and ISO medical safety standards. Engineered with a high-elasticity suction bulb for rapid, repeatable leak-free transfers and heat-seal tip technology for spill-proof sample transport, these pipettes span 5uL, 0.1ml, 0.2ml, 0.3ml, 3ml, and 5ml drop volumes with E.O. or Gamma radiation sterilization, bulk or individual packaging, and full OEM/ODM customization.',
+    howItWorks: 'Molded from chemically resistant LDPE with a high-elasticity upper bulb that rebounds consistently for accurate, repeatable liquid aspiration across 5UL to 5ml drop volumes. Heat-seal tip compatibility allows tips to be sealed shut for secure liquid carriage without spillage, while E.O. or Gamma sterilization protects diagnostic samples under CE and ISO standards.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Sterile Unpacking & Bulb Compression',
+        desc: 'Retrieve an E.O. or Gamma sterilized LDPE pipette from its individual or bulk pack and squeeze the high-elasticity bulb to expel air.',
+      },
+      {
+        num: '02',
+        title: 'Leak-Free Aspiration & Repeatable Volume',
+        desc: 'Dip the tip into reagent, serum, or biological sample and release smoothly for repeatable, leak-free aspiration (5UL, 0.1ml, 0.2ml, 0.3ml, 3ml, or 5ml).',
+      },
+      {
+        num: '03',
+        title: 'Dropwise Transfer or Heat-Seal Carriage',
+        desc: 'Dispense accurately without leakage, or engage heat-seal tip technology to lock liquid securely inside the pipette for spill-free transport.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Precision Reagent & Micro-Drop Dosing: Delivering repeatable 5UL, 0.1ml, 0.2ml, 0.3ml, 3ml, and 5ml volumes for diagnostic cassettes, stains, and buffers.',
+      'Spill-Free Biological Sample Transport: Utilizing heat-seal tip technology and chemically resistant LDPE to carry serum, plasma, and fluids safely between workstations.',
+      'Contamination-Free Microbiology & Clinical Labs: Deploying E.O. or Gamma radiation sterile pipettes in individual or bulk packs under CE and ISO certification.',
+      'OEM/ODM Laboratory Supply Programs: Tailoring custom logos, drop volumes, and pack formats for hospitals, test-kit manufacturers, and diagnostic distributors.',
+    ],
+    highlights: [
+      { title: 'High Elasticity Design', description: 'Adapted for fast liquid transfer without leakage and good repeatability.' },
+      { title: 'Heat-Seal Tip Technology', description: 'Ensures secure liquid carry and prevents spillage during transfer.' },
+      { title: 'Sterilization Options', description: 'Available in E.O. or Gamma radiation sterile for lab safety.' },
+      { title: 'OEM and ODM Support', description: 'Customized logo and product specifications available upon request.' },
+      { title: 'Multiple Drop Volumes', description: 'Offers 5UL, 0.1ml, 0.2ml, 0.3ml, 5ml, and other specific volumes.' },
+      { title: 'Flexible Packaging', description: 'Available in bulk or individual packs for various storage needs.' },
+      { title: 'LDPE Material', description: 'Made from high-quality LDPE for durability and chemical resistance.' },
+      { title: 'CE and ISO Certified', description: 'Meets international safety and quality standards for medical use.' },
+    ],
+    features: [
+      {
+        title: 'High Elasticity Design',
+        description: 'Adapted for fast liquid transfer without leakage and good repeatability.',
+        icon: 'refresh',
+      },
+      {
+        title: 'Heat-Seal Tip Technology',
+        description: 'Ensures secure liquid carry and prevents spillage during transfer.',
+        icon: 'lock',
+      },
+      {
+        title: 'Sterilization Options',
+        description: 'Available in E.O. or Gamma radiation sterile for lab safety.',
+        icon: 'shield',
+      },
+      {
+        title: 'OEM and ODM Support',
+        description: 'Customized logo and product specifications available upon request.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Multiple Drop Volumes',
+        description: 'Offers 5UL, 0.1ml, 0.2ml, 0.3ml, 5ml, and other specific volumes.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Flexible Packaging',
+        description: 'Available in bulk or individual packs for various storage needs.',
+        icon: 'tool',
+      },
+      {
+        title: 'LDPE Material',
+        description: 'Made from high-quality LDPE for durability and chemical resistance.',
+        icon: 'check',
+      },
+      {
+        title: 'CE and ISO Certified',
+        description: 'Meets international safety and quality standards for medical use.',
+        icon: 'award',
+      },
+    ],
+    specifications: [
+      { label: 'High Elasticity Design', value: 'Adapted for fast liquid transfer without leakage and good repeatability' },
+      { label: 'Heat-Seal Tip Technology', value: 'Ensures secure liquid carry and prevents spillage during transfer' },
+      { label: 'Sterilization Options', value: 'Available in E.O. or Gamma radiation sterile for lab safety' },
+      { label: 'OEM/ODM Support', value: 'Customized logo and product specifications available upon request' },
+      { label: 'Multiple Drop Volumes', value: '5UL, 0.1ml, 0.2ml, 0.3ml, 5ml, and other specific volumes' },
+      { label: 'Flexible Packaging', value: 'Available in bulk or individual packs for various storage needs' },
+      { label: 'LDPE Material', value: 'High-quality LDPE for durability and chemical resistance' },
+      { label: 'Certifications', value: 'CE and ISO certified for international medical safety and quality' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 19. Probe Cleanser
+  'probe-cleanser': {
+    productType: 'IVD Hematology Analyzer Probe Cleanser Reagent (Mindray Series Compatible)',
+    application: 'Automated Hematology Analyzer Sampling Probe & Fluidic Path Cleaning',
+    clinicalUse: 'Clinical Hematology Laboratories, Hospital Pathology Labs, Diagnostic Centers, Blood Banks',
+    manufacturer: '20+ Year Certified IVD Reagent Manufacturer (FAB Verified Supply)',
+    overview: 'The Probe Cleanser is a CE, ISO 9001, and ISO 13485 certified IVD reagent cleaning solution engineered specifically for automated hematology analyzers including Mindray BC5380, BC5300, BC1800, BC2300, and BC2800 series models. Produced by a specialist IVD reagent manufacturer with over 20 years of experience and an 80-ton daily capacity across 11 fully automatic filling lines, it delivers rapid 15-working-day lead times, OEM branding options, flexible payment support, and global export via Shanghai or Ningbo ports.',
+    howItWorks: 'Formulated under strict ISO 9001 and ISO 13485 quality controls to dissolve cellular proteins, fibrin buildup, and blood residues inside sampling probes, counting chambers, and apertures of compatible Mindray BC5380, BC5300, BC1800, BC2300, and BC2800 hematology analyzers—preserving accurate blood cell counts and preventing aperture clogging.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Analyzer Maintenance Mode & Aspiration',
+        desc: 'Place your compatible Mindray hematology analyzer (BC5380, BC5300, BC1800, BC2300, or BC2800) into probe clean mode and present the Probe Cleanser solution.',
+      },
+      {
+        num: '02',
+        title: 'Automated Probe & Fluidic Flushing',
+        desc: 'Allow the analyzer to aspirate the CE- and ISO 13485-certified IVD cleaning reagent through internal sampling probes, tubing, and counting chambers.',
+      },
+      {
+        num: '03',
+        title: 'Blank Verification & Baseline Readiness',
+        desc: 'Complete the rinse cycle and run a background check to confirm clean, accurate hematology cell-count baselines free of protein residue.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Automated Mindray Hematology Maintenance: Routine probe and aperture cleaning for Mindray BC5380, BC5300, BC1800, BC2300, and BC2800 analyzers to prevent background count drift.',
+      'High-Throughput Hospital Pathology Labs: Eliminating stubborn fibrin clots and cellular debris from blood-sampling probes to minimize instrument downtime.',
+      'Reliable Global Bulk IVD Supply: Backed by 20+ years of IVD manufacturing experience, 80 tons daily output, 11 automatic filling lines, and <=15-working-day lead times.',
+      'Custom OEM Laboratory Reagent Distribution: Offering custom branding/packaging alongside flexible global shipping (North America, Europe, Asia, Africa) and payment terms (LC, T/T, D/P, PayPal, Western Union).',
+    ],
+    highlights: [
+      { title: 'Wide Compatibility', description: 'Suitable for Mindray BC5380, BC5300 and other series models like BC1800, BC2300, BC2800.' },
+      { title: 'Certified Quality', description: 'Products hold CE, ISO 9001, and ISO 13485 certifications for medical safety.' },
+      { title: 'OEM Support', description: 'OEM service is accepted for custom branding and packaging requirements.' },
+      { title: 'Professional Manufacturer', description: 'Over 20 years of experience in IVD reagents and analyzer cleaning solutions.' },
+      { title: 'High Capacity Production', description: 'Daily production capacity of 80 tons with 11 fully automatic filling lines.' },
+      { title: 'Fast Lead Time', description: 'Peak and off-peak season lead time is within 15 working days.' },
+      { title: 'Global Shipping', description: 'Exports to North America, Europe, Asia, and Africa via Shanghai or Ningbo ports.' },
+      { title: 'Flexible Payment', description: 'Accepts LC, T/T, D/P, PayPal, Western Union, and small-amount payments.' },
+    ],
+    features: [
+      {
+        title: 'Wide Compatibility',
+        description: 'Suitable for Mindray BC5380, BC5300 and other series models like BC1800, BC2300, BC2800.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Certified Quality',
+        description: 'Products hold CE, ISO 9001, and ISO 13485 certifications for medical safety.',
+        icon: 'award',
+      },
+      {
+        title: 'OEM Support',
+        description: 'OEM service is accepted for custom branding and packaging requirements.',
+        icon: 'tool',
+      },
+      {
+        title: 'Professional Manufacturer',
+        description: 'Over 20 years of experience in IVD reagents and analyzer cleaning solutions.',
+        icon: 'shield',
+      },
+      {
+        title: 'High Capacity Production',
+        description: 'Daily production capacity of 80 tons with 11 fully automatic filling lines.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Fast Lead Time',
+        description: 'Peak and off-peak season lead time is within 15 working days.',
+        icon: 'clock',
+      },
+      {
+        title: 'Global Shipping',
+        description: 'Exports to North America, Europe, Asia, and Africa via Shanghai or Ningbo ports.',
+        icon: 'globe',
+      },
+      {
+        title: 'Flexible Payment',
+        description: 'Accepts LC, T/T, D/P, PayPal, Western Union, and small-amount payments.',
+        icon: 'check',
+      },
+    ],
+    specifications: [
+      { label: 'Wide Compatibility', value: 'Suitable for Mindray BC5380, BC5300, BC1800, BC2300, BC2800 series' },
+      { label: 'Certified Quality', value: 'CE, ISO 9001, and ISO 13485 certifications for medical safety' },
+      { label: 'OEM Support', value: 'OEM service accepted for custom branding and packaging requirements' },
+      { label: 'Manufacturer Experience', value: 'Over 20 years in IVD reagents and analyzer cleaning solutions' },
+      { label: 'Production Capacity', value: '80 tons daily capacity across 11 fully automatic filling lines' },
+      { label: 'Lead Time', value: 'Peak and off-peak lead time within 15 working days' },
+      { label: 'Global Shipping', value: 'Exports to North America, Europe, Asia, Africa via Shanghai or Ningbo ports' },
+      { label: 'Flexible Payment', value: 'LC, T/T, D/P, PayPal, Western Union, and small-amount payments' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 20. Purple Top
+  'purple-top': {
+    productType: '4.0 mL K2 EDTA Vacuum Blood Collection Tubes with BD Hemogard™ Safety Closure',
+    application: 'Whole Blood Anticoagulation, Routine Hematology (CBC, HbA1c, ESR) & Blood Typing',
+    clinicalUse: 'Clinical Hematology Labs, Blood Transfusion Centers, Outpatient Phlebotomy, Hospital Wards',
+    manufacturer: 'Diagnostic Laboratory Consumables Partner (FAB Verified Supply)',
+    overview: 'The Purple Top tube is a 13 x 75 mm sterile, shatter-resistant plastic vacuum blood collection tube calibrated for a 4.0 mL draw and spray-coated with 7.2 mg K2 EDTA (dipotassium ethylenediaminetetraacetic acid) to bind calcium ions, halt coagulation, and preserve cellular morphology. Equipped with a lavender BD Hemogard™ safety closure to shield staff from blood splatter and direct specimen exposure, it is supplied in 100-tube shelf-pack racks or 1,000-tube cases for CBC, blood smears, HbA1c, ESR, and blood typing/crossmatching.',
+    howItWorks: 'Calibrated negative vacuum pressure draws an exact 4.0 mL blood sample into the 13 x 75 mm shatter-resistant sterile plastic tube, where 7.2 mg spray-coated K2 EDTA binds calcium ions to prevent clotting while preserving red cell, white cell, and platelet morphology. The lavender BD Hemogard™ plastic shield encases the rubber stopper to eliminate splatter hazards during tube opening and processing.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Calibrated 4.0 mL Vacuum Draw',
+        desc: 'Perform venipuncture into the 13 x 75 mm sterile, shatter-resistant plastic tube until vacuum draws the full 4.0 mL blood volume.',
+      },
+      {
+        num: '02',
+        title: 'Gentle 7.2 mg K2 EDTA Mixing',
+        desc: 'Invert gently right after collection so the spray-coated 7.2 mg K2 EDTA chelates calcium ions to stop clotting without distorting cell morphology.',
+      },
+      {
+        num: '03',
+        title: 'BD Hemogard™ Safe Lab Analysis',
+        desc: 'Process directly on hematology analyzers or handle safely beneath the lavender BD Hemogard™ safety shield to avoid blood splatter and direct specimen contact.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Complete Blood Counts (CBC) & Blood Smears: Accurate red cell, white cell, and platelet measurements alongside microscopic cellular morphology preservation.',
+      'Hemoglobin A1c (HbA1c) & ESR Testing: Standardized anticoagulated whole blood specimens for chronic glycemic monitoring and erythrocyte sedimentation rate assays.',
+      'Blood Typing & Crossmatching: Preserving red blood cell surface antigens reliably for pre-transfusion compatibility testing in blood banks.',
+      'Splatter-Safe High-Volume Lab Procurement: Supplied in shelf-packs (racks) of 100 tubes or full cases of 1,000 tubes with BD Hemogard™ occupational safety closures.',
+    ],
+    highlights: [
+      { title: 'Additive & Concentration', description: 'Spray-coated with 7.2 mg K2 EDTA (dipotassium ethylenediaminetetraacetic acid), which binds calcium ions to prevent blood clotting while preserving cellular morphology.' },
+      { title: 'Draw Volume & Dimensions', description: 'Holds a 4.0 mL blood draw in a 13 x 75 mm sterile, shatter-resistant plastic tube.' },
+      { title: 'BD Hemogard™ Safety Closure', description: 'Features a lavender plastic shield over the rubber stopper to protect laboratory and clinical staff from blood splatter and direct specimen contact.' },
+      { title: 'Primary Clinical Uses', description: 'Standard tube for routine hematology determinations, including Complete Blood Counts (CBC), blood smears, Hemoglobin A1c (HbA1c), ESR, and blood typing/crossmatching.' },
+      { title: 'Standard Packaging', description: 'Typically supplied in shelf-packs (racks) of 100 tubes or full cases of 1,000 tubes.' },
+    ],
+    features: [
+      {
+        title: 'Additive & Concentration',
+        description: 'Spray-coated with 7.2 mg K2 EDTA binding calcium ions to prevent clotting while preserving cell morphology.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Draw Volume & Dimensions',
+        description: '4.0 mL blood draw in a 13 x 75 mm sterile, shatter-resistant plastic tube.',
+        icon: 'maximize',
+      },
+      {
+        title: 'BD Hemogard™ Safety Closure',
+        description: 'Lavender plastic shield over the rubber stopper prevents blood splatter and direct specimen contact.',
+        icon: 'shield',
+      },
+      {
+        title: 'Primary Clinical Uses',
+        description: 'Standard for CBC, blood smears, Hemoglobin A1c (HbA1c), ESR, and blood typing/crossmatching.',
+        icon: 'check',
+      },
+      {
+        title: 'Standard Packaging',
+        description: 'Supplied in shelf-packs (racks) of 100 tubes or full cases of 1,000 tubes.',
+        icon: 'award',
+      },
+    ],
+    specifications: [
+      { label: 'Additive & Concentration', value: 'Spray-coated with 7.2 mg K2 EDTA (dipotassium ethylenediaminetetraacetic acid)' },
+      { label: 'Draw Volume & Dimensions', value: '4.0 mL draw; 13 x 75 mm sterile, shatter-resistant plastic tube' },
+      { label: 'Safety Closure', value: 'BD Hemogard™ lavender plastic shield over rubber stopper' },
+      { label: 'Primary Clinical Uses', value: 'CBC, blood smears, Hemoglobin A1c (HbA1c), ESR, and blood typing/crossmatching' },
+      { label: 'Standard Packaging', value: 'Shelf-packs (racks) of 100 tubes or full cases of 1,000 tubes' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 21. Red Top
+  'red-top': {
+    productType: 'CE Certified PET Clot Activator Vacuum Serum Tube (Red Top)',
+    application: 'Rapid Clot Activation, Clinical Chemistry Serum Determination & Safe Blood Collection',
+    clinicalUse: 'Clinical Chemistry Labs, Serology Suites, Outpatient Phlebotomy, Blood Banks',
+    manufacturer: 'Renji / OEM Certified Laboratory Partner (FAB Verified Supply)',
+    overview: 'The Red Top tube is a CE-certified vacuum blood collection tube manufactured from durable, shatter-safe PET material in 13*75mm, 13*100mm, and 16*100mm sizes. Internally coated with clot activator additive for efficient serum separation in clinical chemistry tests and sealed with a protective red PE safety closure cap that helps prevent accidental needle sticks, it includes a two-year quality guarantee, Renji/OEM logo printing options, and free quality evaluation samples.',
+    howItWorks: 'Constructed from shatter-resistant PET plastic fitted with a red PE safety closure cap designed to prevent accidental needle-stick exposure during phlebotomy and decapping. Drawn blood immediately contacts the internal clot activator coating to accelerate coagulation so clear serum separates cleanly for diagnostic chemistry tests under CE European safety standards.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Tube Size Selection & Safe Draw',
+        desc: 'Select the required PET tube size (13*75mm, 13*100mm, or 16*100mm) and perform venipuncture securely through the red PE safety closure cap.',
+      },
+      {
+        num: '02',
+        title: 'Clot Activator Reaction',
+        desc: 'Allow blood to mix gently with the internal clot activator coating so coagulation progresses rapidly and cleanly inside the durable PET wall.',
+      },
+      {
+        num: '03',
+        title: 'Serum Separation & Chemistry Testing',
+        desc: 'Centrifuge to harvest clear serum for diagnostic chemistry determinations under CE certification and a two-year warranty period.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Clinical Chemistry Serum Determination: Efficiently yielding clean serum for liver, renal, electrolyte, and metabolic chemistry panels.',
+      'Needle-Stick Safe Phlebotomy & Lab Handling: Protecting clinicians and laboratory technicians with shatter-resistant PET tubing and a red PE safety closure cap.',
+      'Multi-Analyzer Rack Compatibility: Fitting diverse pediatric, standard, and high-volume laboratory workflows across 13*75mm, 13*100mm, and 16*100mm tube sizes.',
+      'OEM & Renji Branded Supply with Sample Trials: Offering custom logo printing, a two-year quality guarantee, and free samples to verify quality before bulk ordering.',
+    ],
+    highlights: [
+      { title: 'CE Certification', description: 'Product holds CE certification ensuring compliance with European safety standards.' },
+      { title: 'Two-Year Warranty', description: 'Comes with a guaranteed quality period of two years for peace of mind.' },
+      { title: 'Customizable Branding', description: 'Offers OEM and Renji brand options with available logo printing services.' },
+      { title: 'Multiple Size Options', description: 'Available in 13*75mm, 13*100mm, and 16*100mm sizes to suit various needs.' },
+      { title: 'Clot Activator Additive', description: 'Coated with clot activator for efficient serum determination in chemistry tests.' },
+      { title: 'PET Tube Material', description: 'Constructed from high-quality PET material for durability and safety.' },
+      { title: 'Safety Closure Design', description: 'Features a red PE cap with safety closure to prevent accidental needle sticks.' },
+      { title: 'Free Samples Available', description: 'Customers can request free samples to test product quality before ordering.' },
+    ],
+    features: [
+      {
+        title: 'CE Certification',
+        description: 'Product holds CE certification ensuring compliance with European safety standards.',
+        icon: 'award',
+      },
+      {
+        title: 'Two-Year Warranty',
+        description: 'Comes with a guaranteed quality period of two years for peace of mind.',
+        icon: 'clock',
+      },
+      {
+        title: 'Customizable Branding',
+        description: 'Offers OEM and Renji brand options with available logo printing services.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Multiple Size Options',
+        description: 'Available in 13*75mm, 13*100mm, and 16*100mm sizes to suit various needs.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Clot Activator Additive',
+        description: 'Coated with clot activator for efficient serum determination in chemistry tests.',
+        icon: 'refresh',
+      },
+      {
+        title: 'PET Tube Material',
+        description: 'Constructed from high-quality PET material for durability and safety.',
+        icon: 'shield',
+      },
+      {
+        title: 'Safety Closure Design',
+        description: 'Features a red PE cap with safety closure to prevent accidental needle sticks.',
+        icon: 'lock',
+      },
+      {
+        title: 'Free Samples Available',
+        description: 'Customers can request free samples to test product quality before ordering.',
+        icon: 'check',
+      },
+    ],
+    specifications: [
+      { label: 'CE Certification', value: 'CE certification ensuring compliance with European safety standards' },
+      { label: 'Warranty Period', value: 'Guaranteed quality period of two years' },
+      { label: 'Branding Options', value: 'OEM and Renji brand options with logo printing services' },
+      { label: 'Available Sizes', value: '13*75mm, 13*100mm, and 16*100mm' },
+      { label: 'Additive', value: 'Clot activator coating for efficient serum determination' },
+      { label: 'Tube Material', value: 'High-quality shatter-resistant PET material' },
+      { label: 'Closure Design', value: 'Red PE cap with safety closure preventing accidental needle sticks' },
+      { label: 'Sample Availability', value: 'Free samples available to test quality before ordering' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 22. Scan Stand
+  'scan-stand': {
+    productType: 'Height-Adjustable 5-Leg Mobile Monitor & Scan Stand',
+    application: 'Mobile Bedside Mounting, Sensor Storage & Ergonomic Clinical Viewing',
+    clinicalUse: 'Vital Signs Monitors, Portable Ultrasound & Diagnostic Displays Across Wards, OPD & ICU',
+    manufacturer: 'FAB Medical Clinical Equipment Partner (Verified Supply)',
+    overview:
+      'A heavy-duty 5-leg rolling stand built with a stainless steel and powder-coated telescoping column (85 cm to 135 cm height range), wide anti-tip star base, smooth 360-degree dual-wheel locking casters, a mid-pole coated wire basket for cuffs and sensors, and a quick-release top mounting plate for secure device attachment and effortless detachment.',
+    howItWorks:
+      'Weight from the mounted monitor and mid-pole accessory basket transfers straight through the stainless steel and powder-coated telescoping pole into the wide 5-leg star base, while 360-degree dual-wheel swivel casters allow quiet corridor transit and foot-operated brakes lock the stand beside the bed.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Quick-Release Monitor Mounting & Basket Loading',
+        desc: 'Lock the monitor onto the quick-release top mounting plate for secure holding (or detach it rapidly for handheld or wall use) and place BP cuffs, SpO₂ sensors, probe covers, and power cables in the wire basket.',
+      },
+      {
+        num: '02',
+        title: 'Smooth Corridor Rolling & Foot-Brake Locking',
+        desc: 'Wheel the unit smoothly across thresholds on the 5-leg anti-tip base and 360-degree dual-wheel swivel casters, then press the foot-operated brakes at the bedside for firm stability.',
+      },
+      {
+        num: '03',
+        title: 'Ergonomic Height Adjustment (85–135 cm)',
+        desc: 'Loosen the manual star-knob lock on the telescoping center column to raise or lower the screen between standing and seated viewing heights, then tighten to secure.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Bedside Vital Signs & Diagnostic Rounds: Rolling vital signs monitors or compact scan units smoothly from bed to bed during outpatient triage and ward rounds.',
+      'Organized Sensor & Cable Containment: Keeping blood pressure cuffs, SpO₂ sensors, thermometer probe covers, and power cables off the floor in the mid-pole coated wire basket.',
+      'Seated or Standing Ergonomic Viewing: Adjusting monitor screen elevation cleanly between 85 cm and 135 cm to suit seated examinations or standing clinician workflows.',
+      'Convertible Handheld & Wall Workflows: Detaching the mounted monitor quickly from the top quick-release plate whenever transport, handheld, or wall-mounted placement is required.',
+    ],
+    highlights: [
+      {
+        title: 'Height-Adjustable Telescoping Pole',
+        description:
+          'Features a stainless steel and powder-coated center column with a manual star-knob lock, allowing clinicians to adjust the monitor height (typically around 85 cm to 135 cm) for ergonomic viewing while standing or seated.',
+      },
+      {
+        title: 'Wide 5-Leg Anti-Tip Base',
+        description:
+          'Supported by a heavy-duty 5-caster star base that distributes weight evenly to prevent tipping when rolling across thresholds or hospital corridors.',
+      },
+      {
+        title: 'Smooth Locking Casters',
+        description:
+          'Fitted with five quiet, 360-degree dual-wheel swivel casters—including foot-operated brakes—for effortless bedside positioning and firm stability during readings.',
+      },
+      {
+        title: 'Integrated Wire Storage Basket',
+        description:
+          'Includes a coated metal accessory basket mounted mid-pole to neatly hold blood pressure cuffs, SpO₂ sensors, thermometer probe covers, and power cables.',
+      },
+      {
+        title: 'Quick-Release Top Mounting Plate',
+        description:
+          'Built with a dedicated top bracket that securely holds the monitor unit while allowing easy detachment when handheld or wall-mounted use is needed.',
+      },
+    ],
+    features: [
+      {
+        title: 'Height-Adjustable Telescoping Pole',
+        description: 'Stainless steel and powder-coated column with star-knob lock covering ~85 cm to 135 cm.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Wide 5-Leg Anti-Tip Base',
+        description: 'Heavy-duty 5-caster star base distributing weight evenly across thresholds and corridors.',
+        icon: 'shield',
+      },
+      {
+        title: 'Smooth Locking Casters',
+        description: 'Five quiet 360-degree dual-wheel swivel casters with foot-operated brakes.',
+        icon: 'tool',
+      },
+      {
+        title: 'Integrated Wire Storage Basket',
+        description: 'Coated metal mid-pole basket holding BP cuffs, SpO₂ sensors, probe covers, and cords.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Quick-Release Top Mounting Plate',
+        description: 'Dedicated top bracket for secure holding and rapid monitor detachment.',
+        icon: 'check',
+      },
+    ],
+    specifications: [
+      { label: 'Height Adjustment', value: 'Telescoping stainless steel & powder-coated pole (~85 cm to 135 cm) with manual star-knob lock' },
+      { label: 'Base Stability', value: 'Wide heavy-duty 5-leg anti-tip star base' },
+      { label: 'Casters & Brakes', value: '5 quiet 360-degree dual-wheel swivel casters with foot-operated brakes' },
+      { label: 'Accessory Storage', value: 'Mid-pole coated metal wire basket for BP cuffs, SpO₂ sensors, probe covers & cables' },
+      { label: 'Top Mount', value: 'Quick-release top mounting plate for secure hold and easy detachment' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 23. Mesh Nebulizer
+  'mesh-nebulizer': {
+    productType: 'CE/FDA Certified Portable Ultrasonic Mesh Nebulizer (115g, USB Rechargeable)',
+    application: 'Silent Ultrasound Aerosol Inhalation for Adult & Pediatric Respiratory Care',
+    clinicalUse: 'Pediatric Wards, Emergency Triage, Outpatient Clinics, Home Care, Travel Respiratory Support',
+    manufacturer: 'Certified Respiratory Medical Partner (FAB Verified Supply)',
+    overview: 'The Mesh Nebulizer is a 115g ultra-lightweight handheld aerosol inhalation unit certified by CE, FDA, and ISO13485 for clinical safety and quality. Powered by silent ultrasound technology via USB charging (requiring no disposable batteries), it rapidly converts larger quantities of liquid respiratory medication into fine vapor, complete with an intuitive LCD monitoring screen and high-quality silicone masks tailored for both children and adults.',
+    howItWorks: 'Utilizes silent ultrasound vibrating mesh technology powered via convenient USB charging to oscillate liquid medication at high frequency without bulky compressor noise. The built-in LCD display provides clear real-time treatment monitoring while rapidly converting liquid volumes into fine inhalable vapor delivered smoothly through the included soft silicone mask.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'USB Power & Medication Filling',
+        desc: 'Charge easily via the included USB cable (no disposable batteries required) and pour liquid medication into the compact 115g unit chamber.',
+      },
+      {
+        num: '02',
+        title: 'Silicone Mask Fitting (Child & Adult)',
+        desc: 'Attach the high-quality comfortable silicone mask tailored for either child or adult respiratory inhalation.',
+      },
+      {
+        num: '03',
+        title: 'Silent Ultrasound Nebulization & LCD Monitoring',
+        desc: 'Start silent ultrasonic vapor generation and track operation seamlessly via the integrated LCD display for fast, quiet treatment.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Quiet Pediatric & Sleeping Infant Care: Silent ultrasound technology produces far less noise than compressor nebulizers, keeping children calm and comfortable during therapy.',
+      'Fast Adult & High-Volume Inhalation: Rapidly converts larger liquid medication doses into inhalable therapeutic vapor for asthma, bronchitis, and airway relief.',
+      'Battery-Free Mobile & Home Healthcare: Compact 115g design with convenient USB cable charging lets patients carry and administer treatment anywhere without buying batteries.',
+      'Certified Clinical & Outpatient Wards: CE, FDA, and ISO13485 certified device equipped with an LCD screen and dual child/adult silicone mask compatibility.',
+    ],
+    highlights: [
+      { title: 'Portable & Lightweight', description: 'Net weight 115g, compact size suitable for children and adults.' },
+      { title: 'Dual Size Compatibility', description: 'Designed for both child and adult usage with included mask.' },
+      { title: 'Silent Ultrasound Technology', description: 'Operates with less noise than compressor models for quiet treatment.' },
+      { title: 'Fast Nebulization', description: 'Converts liquid medication to vapor quickly for large quantities.' },
+      { title: 'USB Powered', description: 'Includes USB cable for convenient charging, no batteries required.' },
+      { title: 'Medical Grade Certification', description: 'Certified by CE, FDA, and ISO13485 for safety and quality.' },
+      { title: 'LCD Display', description: 'Features an LCD screen for easy operation and monitoring.' },
+      { title: 'Silicone Mask Included', description: 'Comes with a high-quality silicone mask for comfortable use.' },
+    ],
+    features: [
+      {
+        title: 'Portable & Lightweight',
+        description: 'Net weight 115g, compact size suitable for children and adults.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Dual Size Compatibility',
+        description: 'Designed for both child and adult usage with included mask.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Silent Ultrasound Technology',
+        description: 'Operates with less noise than compressor models for quiet treatment.',
+        icon: 'volume',
+      },
+      {
+        title: 'Fast Nebulization',
+        description: 'Converts liquid medication to vapor quickly for large quantities.',
+        icon: 'clock',
+      },
+      {
+        title: 'USB Powered',
+        description: 'Includes USB cable for convenient charging, no batteries required.',
+        icon: 'tool',
+      },
+      {
+        title: 'Medical Grade Certification',
+        description: 'Certified by CE, FDA, and ISO13485 for safety and quality.',
+        icon: 'award',
+      },
+      {
+        title: 'LCD Display',
+        description: 'Features an LCD screen for easy operation and monitoring.',
+        icon: 'check',
+      },
+      {
+        title: 'Silicone Mask Included',
+        description: 'Comes with a high-quality silicone mask for comfortable use.',
+        icon: 'smile',
+      },
+    ],
+    specifications: [
+      { label: 'Weight & Dimensions', value: 'Net weight 115g, compact size suitable for children and adults' },
+      { label: 'User Compatibility', value: 'Dual size compatibility for both child and adult usage with included mask' },
+      { label: 'Technology', value: 'Silent ultrasound technology (less noise than compressor models)' },
+      { label: 'Nebulization Speed', value: 'Fast nebulization: converts liquid medication to vapor quickly for large quantities' },
+      { label: 'Power & Charging', value: 'USB powered with included cable; no disposable batteries required' },
+      { label: 'Certifications', value: 'Certified by CE, FDA, and ISO13485 for medical safety and quality' },
+      { label: 'Display Screen', value: 'LCD display for easy operation and monitoring' },
+      { label: 'Mask Included', value: 'High-quality silicone mask included for comfortable use' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 24. MVA Set
+  'mva-set': {
+    productType: 'CE Certified EO-Sterilized Manual Vacuum Aspiration (MVA) Set',
+    application: 'Safe Outpatient Uterine Evacuation, WHO-Recommended Reproductive Care & Post-Abortion Treatment',
+    clinicalUse: 'Outpatient Gynecology Clinics, Maternity Suites, Family Planning Centers, Primary Health Facilities',
+    manufacturer: 'Certified Reproductive Health Surgical Partner (FAB Verified Supply)',
+    overview: 'The MVA Set is a CE certified, ethylene oxide sterilized Manual Vacuum Aspiration kit recommended by the WHO with 98% clinical efficacy up to 12 weeks and low complication rates. Engineered as an affordable, discreet outpatient solution requiring no operating theatre or general anesthesia, its quiet manual operation protects client privacy, shortens recovery times, and includes a one-year quality guarantee alongside flexible OEM customization.',
+    howItWorks: 'Pre-sterilized via ethylene oxide (EO) for immediate sterile deployment, the manual vacuum aspirator syringe generates gentle, silent negative pressure without electric pumps or theatre equipment. Paired with flexible sterile cannulae, it enables qualified outpatient clinicians to complete safe uterine evacuation discreetly under local pain management with minimal complication risk.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'EO-Sterile Kit Unpacking & Vacuum Charge',
+        desc: 'Unpack the ethylene oxide pre-sterilized CE-certified MVA supplies directly in an outpatient procedure room and charge the manual syringe vacuum.',
+      },
+      {
+        num: '02',
+        title: 'Quiet Outpatient Placement (No Theatre Needed)',
+        desc: 'Perform gentle cervical placement safely without general anesthesia or operating theatre setup, maintaining a quiet, private client environment.',
+      },
+      {
+        num: '03',
+        title: '98% Effective Controlled Evacuation & Fast Recovery',
+        desc: 'Release the valve to achieve gentle, WHO-recommended suction evacuation up to 12 weeks, supporting rapid outpatient recovery and lower procedural costs.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'WHO-Recommended Early Uterine Evacuation (Up to 12 Weeks): Providing a 98% effective clinical procedure with low complication rates under CE-certified medical device safety standards.',
+      'Decentralized Outpatient & Primary Clinic Care: Eliminating operating theatre and general anesthesia dependencies so facilities can deliver timely, affordable care safely.',
+      'Discreet, Client-Centered Reproductive Health: Silent manual operation safeguarding patient privacy while supporting faster post-procedure recovery times.',
+      'Sterile Institutional & Custom Procurement: Pre-sterilized EO surgical readiness with a one-year quality warranty and full, minor, or sample-based customization options.',
+    ],
+    highlights: [
+      { title: 'Safe and Effective Abortion Method', description: '98% effective for surgical abortions up to 12 weeks, recommended by WHO with low complication rates.' },
+      { title: 'No Specialist or Theatre Required', description: 'Can be performed in outpatient settings without general anesthesia or operating theatre setup.' },
+      { title: 'Ethylene Oxide Sterilized', description: 'Pre-sterilized surgical supplies ensuring safety and hygiene for immediate clinical use.' },
+      { title: 'One Year Quality Guarantee', description: 'Comprehensive one-year warranty period covering quality assurance for adult surgical supplies.' },
+      { title: 'Discreet and Client-Friendly', description: 'Quiet procedure design meets client privacy needs and enables faster recovery times.' },
+      { title: 'Affordable Outpatient Solution', description: 'Reduces procedural costs by eliminating need for general anesthesia and specialized facilities.' },
+      { title: 'Flexible Customization Options', description: 'Supports full customization, minor customization, and customization from samples or designs.' },
+      { title: 'CE Certified Medical Device', description: 'Product holds CE certification, ensuring compliance with European medical device standards.' },
+    ],
+    features: [
+      {
+        title: 'Safe and Effective Abortion Method',
+        description: '98% effective for surgical abortions up to 12 weeks, recommended by WHO with low complication rates.',
+        icon: 'shield',
+      },
+      {
+        title: 'No Specialist or Theatre Required',
+        description: 'Can be performed in outpatient settings without general anesthesia or operating theatre setup.',
+        icon: 'check',
+      },
+      {
+        title: 'Ethylene Oxide Sterilized',
+        description: 'Pre-sterilized surgical supplies ensuring safety and hygiene for immediate clinical use.',
+        icon: 'refresh',
+      },
+      {
+        title: 'One Year Quality Guarantee',
+        description: 'Comprehensive one-year warranty period covering quality assurance for adult surgical supplies.',
+        icon: 'clock',
+      },
+      {
+        title: 'Discreet and Client-Friendly',
+        description: 'Quiet procedure design meets client privacy needs and enables faster recovery times.',
+        icon: 'smile',
+      },
+      {
+        title: 'Affordable Outpatient Solution',
+        description: 'Reduces procedural costs by eliminating need for general anesthesia and specialized facilities.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Flexible Customization Options',
+        description: 'Supports full customization, minor customization, and customization from samples or designs.',
+        icon: 'sliders',
+      },
+      {
+        title: 'CE Certified Medical Device',
+        description: 'Product holds CE certification, ensuring compliance with European medical device standards.',
+        icon: 'award',
+      },
+    ],
+    specifications: [
+      { label: 'Clinical Efficacy', value: '98% effective up to 12 weeks, recommended by WHO with low complication rates' },
+      { label: 'Outpatient Setting', value: 'Performed without general anesthesia or operating theatre setup' },
+      { label: 'Sterilization', value: 'Ethylene Oxide pre-sterilized surgical supplies for immediate clinical use' },
+      { label: 'Quality Guarantee', value: 'One-year warranty period covering adult surgical supplies' },
+      { label: 'Procedure Profile', value: 'Quiet, discreet design supporting privacy and faster recovery' },
+      { label: 'Cost Advantage', value: 'Reduces procedural costs by eliminating anesthesia and specialized theatre fees' },
+      { label: 'Customization Options', value: 'Full customization, minor customization, and customization from samples or designs' },
+      { label: 'Certifications', value: 'CE Certified Medical Device complying with European medical device standards' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 25. Speculum
+  'speculum': {
+    productType: 'Reusable Stainless Steel Bivalve (Duck-Bill) Vaginal Speculum',
+    application: 'Pelvic Examinations, Cervical Screening (Pap Smears), IUD Procedures & Colposcopy',
+    clinicalUse: 'Gynecology Clinics, Maternity Wards, Family Planning Suites, Colposcopy & Outpatient Rooms',
+    manufacturer: 'Surgical Stainless Instruments Partner (FAB Verified Supply)',
+    overview: 'The Speculum is a reusable clinical bivalve (duck-bill) instrument precision-crafted from medical-grade stainless steel with smooth, rounded edges to minimize tissue discomfort. Engineered with a self-retaining hinged blade design and an adjustable thumbscrew lock that frees both of the clinician’s hands, it is offered in multiple sizes (virgin/extra-small, small, medium, and large) and withstands full autoclave sterilization between patients for routine pelvic exams, Pap smears, IUD placement, and colposcopies.',
+    howItWorks: 'Available in virgin/extra-small, small, medium, and large profiles to suit individual anatomy, the smooth, rounded medical-grade stainless steel duck-bill blades are introduced gently while closed. Opening the hinged bivalve arms separates the vaginal walls cleanly, and tightening the handle’s adjustable thumbscrew lock holds the blades open at the desired width—freeing both clinician hands for examination or instrument access before autoclave sterilization between patients.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Anatomical Sizing & Gentle Insertion',
+        desc: 'Select the appropriate size (virgin/extra-small, small, medium, or large) from sterile autoclavable stock and introduce the smooth, rounded stainless steel blades gently.',
+      },
+      {
+        num: '02',
+        title: 'Bivalve Expansion & Thumbscrew Lock',
+        desc: 'Open the hinged duck-bill blades to gently separate the vaginal walls, then tighten the handle thumbscrew lock to hold the set width hands-free.',
+      },
+      {
+        num: '03',
+        title: 'Clinical Access & Autoclave Reprocessing',
+        desc: 'Perform Pap smears, IUD insertion/removal, or colposcopies with both hands free, then thoroughly clean and autoclave sterilize the stainless steel unit between patients.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Routine Pelvic Examinations: Providing clear visual and physical access to the vaginal canal and cervix with smooth, rounded blades that minimize discomfort.',
+      'Pap Smears & Cervical Cancer Screening: Maintaining steady hands-free blade separation via the thumbscrew lock so clinicians can collect cervical cytology samples accurately.',
+      'IUD Insertion & Removal Procedures: Securing unobstructed two-handed access through the duck-bill opening for safe intrauterine contraceptive placement and removal.',
+      'Colposcopies & Multi-Anatomy Gynecology Care: Accommodating varied patient anatomies across virgin/extra-small, small, medium, and large autoclave-reusable stainless steel sizes.',
+    ],
+    highlights: [
+      { title: 'Primary Purpose', description: 'Used by healthcare providers to gently separate the vaginal walls, providing clear visual and physical access to the vaginal canal and cervix.' },
+      { title: 'Common Procedures', description: 'Routine pelvic exams, Pap smears (cervical screening), intrauterine device (IUD) insertion or removal, and colposcopies.' },
+      { title: 'Self-Retaining Mechanism', description: 'Features a hinged, duck-bill (bivalve) blade design with an adjustable thumbscrew lock on the handle. This holds the blades open at a set width, freeing both of the clinician\'s hands.' },
+      { title: 'Material & Sterilization', description: 'Made from medical-grade stainless steel with smooth, rounded edges to minimize tissue discomfort. Because it is metal, it is reusable and must be thoroughly cleaned and sterilized (typically via autoclave) between each patient.' },
+      { title: 'Sizing', description: 'Manufactured in multiple sizes (such as virgin/extra-small, small, medium, and large) to accommodate different patient anatomies.' },
+    ],
+    features: [
+      {
+        title: 'Primary Purpose',
+        description: 'Gently separates vaginal walls to provide clear visual and physical access to the vaginal canal and cervix.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Common Procedures',
+        description: 'Ideal for routine pelvic exams, Pap smears, IUD insertion or removal, and colposcopies.',
+        icon: 'check',
+      },
+      {
+        title: 'Self-Retaining Mechanism',
+        description: 'Hinged duck-bill blade design with adjustable thumbscrew lock frees both clinician hands.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Material & Sterilization',
+        description: 'Reusable medical-grade stainless steel with smooth rounded edges; autoclave sterilizable between patients.',
+        icon: 'shield',
+      },
+      {
+        title: 'Multiple Sizing Options',
+        description: 'Manufactured in virgin/extra-small, small, medium, and large sizes to fit varied anatomies.',
+        icon: 'tool',
+      },
+    ],
+    specifications: [
+      { label: 'Primary Purpose', value: 'Gently separates vaginal walls for clear visual and physical access to vaginal canal and cervix' },
+      { label: 'Common Procedures', value: 'Routine pelvic exams, Pap smears (cervical screening), IUD insertion or removal, and colposcopies' },
+      { label: 'Self-Retaining Mechanism', value: 'Hinged duck-bill (bivalve) blade design with adjustable thumbscrew lock on handle' },
+      { label: 'Material & Edge Finish', value: 'Medical-grade stainless steel with smooth, rounded edges to minimize discomfort' },
+      { label: 'Reusability & Sterilization', value: 'Reusable metal construction; thoroughly cleaned and sterilized via autoclave between patients' },
+      { label: 'Size Range', value: 'Virgin/extra-small, small, medium, and large sizes for different patient anatomies' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 26. MUAC Tape
+  'muac-tape': {
+    productType: 'Eco-Friendly PP 1mm Precision MUAC Screening Tape (Up to 60cm)',
+    application: 'Pediatric & Maternal Mid-Upper Arm Circumference Nutritional Screening',
+    clinicalUse: 'Maternity & Child Health (MCH), Pediatric Wards, Antenatal Clinics, Community Health Outreach',
+    manufacturer: 'Maternal & Child Health Screening Partner (FAB Verified Supply)',
+    overview: 'The MUAC Tape is a RoHS and EN71 6P certified nutritional screening tape crafted from eco-friendly, foldable, and waterproof PP material. Gradated in exact 1mm precision with a wide measurement range up to 60cm (and customizable tape lengths), it delivers fast, accurate upper arm circumference measurements for both children and pregnant women across clinics and field outreach programs.',
+    howItWorks: 'Constructed from durable, non-stretch eco-friendly PP polymer that resists water and folds compactly for field transport. Wrapped gently around the mid-upper arm across pediatric or adult circumferences up to 60cm, the crisp 1mm precision scale provides immediate, standardized measurements under RoHS and EN71 6P material safety compliance.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Midpoint Location & Unfolding',
+        desc: 'Unfold the compact, waterproof eco-friendly PP tape and identify the midpoint along the upper arm of the child or pregnant woman.',
+      },
+      {
+        num: '02',
+        title: 'Gentle Arm Circumscription (Up to 60cm)',
+        desc: 'Wrap the flexible 1mm-gradated strip snugly around the relaxed upper arm without pinching skin tissue, covering wide arm sizes up to 60cm.',
+      },
+      {
+        num: '03',
+        title: '1mm Precision Reading & Wipe-Down',
+        desc: 'Read the exact upper arm circumference at 1mm precision for clinical nutrition charting, then wipe clean or rinse the waterproof PP surface for reuse.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Pediatric Malnutrition Screening: Accurate 1mm-precision upper arm circumference checks for infants and children in hospital wards and outreach clinics.',
+      'Pregnant Women Nutritional Assessment: Wide-range sizing up to 60cm covering adult maternal mid-upper arm monitoring during antenatal care.',
+      'All-Weather Community Field Campaigns: Waterproof, foldable eco-friendly PP material certified to RoHS and EN71 6P standards for safe mobile health use.',
+      'Custom Institutional & Program Outfitting: Supports customized tape lengths and institutional specifications for NGOs, nutrition programs, and ministries of health.',
+    ],
+    highlights: [
+      { title: 'High Precision Measurement', description: 'Gradated in 1mm precision for accurate upper arm circumference readings.' },
+      { title: 'Wide Measurement Range', description: 'Suitable for measuring ranges up to 60cm, covering various sizes.' },
+      { title: 'Eco-Friendly Material', description: 'Made from eco-friendly PP material, foldable and waterproof.' },
+      { title: 'Certified Safety', description: 'RoHS and EN71 6P certified for safety and quality assurance.' },
+      { title: 'Customizable Options', description: 'Customized product available with multiple tape length options.' },
+      { title: 'Versatile Application', description: 'Used for measuring children\'s and pregnant women\'s upper arm circumference.' },
+    ],
+    features: [
+      {
+        title: 'High Precision Measurement',
+        description: 'Gradated in 1mm precision for accurate upper arm circumference readings.',
+        icon: 'check',
+      },
+      {
+        title: 'Wide Measurement Range',
+        description: 'Suitable for measuring ranges up to 60cm, covering various sizes.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Eco-Friendly Material',
+        description: 'Made from eco-friendly PP material, foldable and waterproof.',
+        icon: 'refresh',
+      },
+      {
+        title: 'Certified Safety',
+        description: 'RoHS and EN71 6P certified for safety and quality assurance.',
+        icon: 'award',
+      },
+      {
+        title: 'Customizable Options',
+        description: 'Customized product available with multiple tape length options.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Versatile Application',
+        description: 'Used for measuring children\'s and pregnant women\'s upper arm circumference.',
+        icon: 'shield',
+      },
+    ],
+    specifications: [
+      { label: 'High Precision Measurement', value: 'Gradated in 1mm precision for accurate upper arm circumference readings' },
+      { label: 'Wide Measurement Range', value: 'Suitable for measuring ranges up to 60cm, covering various sizes' },
+      { label: 'Material & Finish', value: 'Made from eco-friendly PP material, foldable and waterproof' },
+      { label: 'Safety Certifications', value: 'RoHS and EN71 6P certified for safety and quality assurance' },
+      { label: 'Customization Options', value: 'Customized product available with multiple tape length options' },
+      { label: 'Target Application', value: 'Used for measuring children\'s and pregnant women\'s upper arm circumference' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 27. IV Stand
+  'iv-stand': {
+    productType: 'Mobile Stainless Steel Intravenous (IV) Infusion Pole Stand',
+    application: 'Intravenous Drip Infusion, Blood Transfusion & Medical Fluid Suspension',
+    clinicalUse: 'General Inpatient Wards, Emergency/ICU, Operating Theatres, Day Care Clinics',
+    manufacturer: 'Hospital Ward Infrastructure Partner (FAB Verified Supply)',
+    overview: 'The IV Stand is a durable mobile infusion pole constructed with heavy-duty stainless steel, featuring an adjustable height locking collar, multi-hook ram-horn top hangers, and a stable 5-caster weighted star base.',
+    howItWorks: 'Gravity-fed infusion bags hang securely from top hooks; clinician adjusts telescopic pole to achieve required hydrostatic pressure height for consistent fluid and medication flow rates.',
+    howSteps: [
+      { num: '01', title: 'Bag Suspension', desc: 'Hang IV saline bags, blood packs, or medication bottles securely onto ram-horn hooks.' },
+      { num: '02', title: 'Telescopic Height Adjustment', desc: 'Loosen central twist knob, slide stainless tube to desired height, and lock firmly.' },
+      { num: '03', title: 'Patient Ambulation & Transit', desc: 'Roll smoothly alongside patient during ward transfers or lock in place at bedside.' },
+    ],
+    whatItIsUsedFor: [
+      'Intravenous Fluid Rehydration: Continuous suspension of IV normal saline and Ringers lactate drips.',
+      'Blood Transfusion Support: Safe holding of blood packs during inpatient hematology infusions.',
+      'Surgical Intraoperative Irrigation: Elevating sterile saline irrigation fluid bags in theatre.',
+      'Mobile Patient Ambulation: Allowing recovering ward patients to walk safely while maintaining IV lines.',
+    ],
+    features: [
+      { title: 'Stainless Steel Column', description: 'High-grade polished stainless steel resists rust, hospital disinfectants, and impact.', icon: 'shield' },
+      { title: 'Multi-Hook Ram-Horn Hangers', description: 'Four curled safety hooks accommodate multiple IV bags and infusion pumps simultaneously.', icon: 'sliders' },
+      { title: 'Low-Center-of-Gravity Base', description: 'Heavy weighted 5-star castor base eliminates tipping hazard during transit.', icon: 'check' },
+      { title: 'Smooth-Glide Swivel Wheels', description: 'Whisper-quiet non-marking casters roll smoothly across hospital corridors and thresholds.', icon: 'tool' },
+    ],
+    specifications: [
+      { label: 'Height Adjustment Range', value: 'Telescopic extension from 1200mm to 2100mm' },
+      { label: 'Hanger Configuration', value: '4-hook stainless steel ram-horn safety assembly' },
+      { label: 'Base Construction', value: 'Heavy weighted 5-leg star base with smooth swivel casters' },
+      { label: 'Material', value: 'Medical-grade corrosion-resistant stainless steel' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 28. Microscope XSZ107BN
+  'microscope-xsz107bn': {
+    productType: 'Digital & Optical Biological Clinical Microscope',
+    application: 'Clinical Microscopy, Digital Pathology, Specimen Micrometry & Laboratory Diagnosis',
+    clinicalUse: 'Hospital Diagnostic Labs, Health Center IV Labs, Blood Banks, Pathology Suites, Medical Training',
+    manufacturer: 'Precision Optical Microscopy Partner (FAB Verified Supply)',
+    overview: 'The Microscope XSZ107BN is a versatile, high-precision desktop biological microscope combining traditional optical observation with modern digital imaging. Featuring a 1.3-megapixel camera (1280x1024 resolution) for real-time USB computer display, 40x to 1000x magnification levels, an accurate mechanical stage, and dedicated measurement software for specimen analysis, it delivers exceptional diagnostic clarity backed by a 1-year warranty and a compact 5.5kg footprint.',
+    howItWorks: 'Combines precision multi-objective optical magnification (40x, 100x, 400x, 1000x) with dual observation pathways. Specimens positioned on the mechanical stage are illuminated and magnified through optical eyepieces or simultaneously captured by an integrated 1.3-megapixel USB sensor, transmitting 1280x1024 real-time imagery directly into measurement software for point-to-point structural analysis.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Specimen Placement & Mechanical Stage Alignment',
+        desc: 'Mount the specimen slide onto the mechanical stage (compact 251x197x380mm, 5.5kg desktop chassis) and navigate precise X-Y coordinates for region-of-interest targeting.',
+      },
+      {
+        num: '02',
+        title: 'Versatile Magnification & Dual-Mode Observation',
+        desc: 'Select 40x, 100x, 400x, or 1000x magnification to examine specimen morphology directly through optical eyepieces or transmit live 1280x1024 video to a computer via USB.',
+      },
+      {
+        num: '03',
+        title: 'Digital Measurement Software & Diagnostic Recording',
+        desc: 'Utilize the included software to perform point-to-point distance calculations, capture high-resolution pathology images, and archive reports under 1-year warranty assurance.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Clinical Hematology & Pathology Diagnosis: Detailed examination of blood smears, cell morphology, and infectious pathogens at up to 1000x magnification.',
+      'Digital Telepathology & Computer Display: Real-time 1280x1024 imaging via 1.3MP USB connection for collaborative diagnosis, teaching, and digital laboratory archiving.',
+      'Specimen Micrometry & Point-to-Point Measurement: Accurate structural measurement such as cellular dimensions and inter-point distances using dedicated software.',
+      'Flexible Clinic Outfitting & Desktop Laboratory Care: Compact 5.5kg footprint with versatile OEM customization (full, minor, or sample-based) and 1-year warranty reliability.',
+    ],
+    highlights: [
+      { title: 'High-Resolution Imaging', description: '1.3-megapixel camera with 1280x1024 resolution for clear real-time display.' },
+      { title: 'Versatile Magnification', description: 'Offers 40x, 100x, 400x, and 1000x magnification levels for detailed observation.' },
+      { title: 'Dual Observation Modes', description: 'Allows viewing through eyepieces or displaying images on a computer via USB.' },
+      { title: 'Precise Positioning', description: 'Equipped with a mechanical stage for accurate specimen placement and movement.' },
+      { title: 'Measurement Software', description: 'Includes software for basic measurements such as distance between two points.' },
+      { title: 'Flexible Customization', description: 'Supports full customization, minor customization, and customization from samples or designs.' },
+      { title: 'Reliable Warranty', description: 'Comes with a 1-year warranty for peace of mind and quality assurance.' },
+      { title: 'Compact Desktop Design', description: 'Dimensions of 251x197x380mm and weight of 5.5kg for easy desktop placement.' },
+    ],
+    features: [
+      {
+        title: 'High-Resolution Imaging',
+        description: '1.3-megapixel camera with 1280x1024 resolution for clear real-time display.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Versatile Magnification',
+        description: 'Offers 40x, 100x, 400x, and 1000x magnification levels for detailed observation.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Dual Observation Modes',
+        description: 'Allows viewing through eyepieces or displaying images on a computer via USB.',
+        icon: 'refresh',
+      },
+      {
+        title: 'Precise Positioning',
+        description: 'Equipped with a mechanical stage for accurate specimen placement and movement.',
+        icon: 'tool',
+      },
+      {
+        title: 'Measurement Software',
+        description: 'Includes software for basic measurements such as distance between two points.',
+        icon: 'check',
+      },
+      {
+        title: 'Flexible Customization',
+        description: 'Supports full customization, minor customization, and customization from samples or designs.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Reliable Warranty',
+        description: 'Comes with a 1-year warranty for peace of mind and quality assurance.',
+        icon: 'shield',
+      },
+      {
+        title: 'Compact Desktop Design',
+        description: 'Dimensions of 251x197x380mm and weight of 5.5kg for easy desktop placement.',
+        icon: 'award',
+      },
+    ],
+    specifications: [
+      { label: 'Digital Camera Resolution', value: '1.3-megapixel camera with 1280x1024 resolution for clear real-time display' },
+      { label: 'Magnification Levels', value: '40x, 100x, 400x, and 1000x magnification levels for detailed observation' },
+      { label: 'Observation Modes', value: 'Dual viewing through eyepieces or displaying images on a computer via USB' },
+      { label: 'Specimen Stage', value: 'Equipped with a mechanical stage for accurate specimen placement and movement' },
+      { label: 'Measurement Software', value: 'Includes software for basic measurements such as distance between two points' },
+      { label: 'Customization Options', value: 'Supports full customization, minor customization, and customization from samples or designs' },
+      { label: 'Warranty Coverage', value: 'Comes with a 1-year warranty for peace of mind and quality assurance' },
+      { label: 'Dimensions & Weight', value: 'Dimensions of 251x197x380mm and weight of 5.5kg for easy desktop placement' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 29. Lab Stool
+  'lab-stool': {
+    productType: 'Modern Ergonomic Medical & Laboratory Stool (150kg Load, 2-Year Warranty)',
+    application: 'Ergonomic Laboratory Seating, Clinical Ward Care & Long-Shift Staff Comfort',
+    clinicalUse: 'Clinical Laboratories, Hospital Wards, Consultation Rooms, Diagnostic Stations',
+    manufacturer: '16-Year Medical Furniture Manufacturer (13,000 sqm Workshop — FAB Verified Supply)',
+    overview: 'The Lab Stool features a contemporary modern design engineered for hospital wards, clinical laboratories, and medical consultation rooms. Built on a high-strength powder-coated steel frame supporting up to 150kg (330.69lb) with high-quality leather seating, an adjustable pedal for customizable foot support, and a smooth metal pulley mechanism for reclining movement, it is produced by a 16-year manufacturer operating a 13,000 sqm workshop and 30+ product lines, backed by a 2-year mechanical warranty and online technical support.',
+    howItWorks: 'Anchored by a powder-coated steel frame rated up to 150kg (330.69lb), the seating mechanism integrates a smooth metal pulley assembly for responsive posture reclining alongside an adjustable foot support pedal. High-quality leather cushioning distributes seated pressure evenly across extended shifts while resisting clinical wear.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Adjustable Foot Pedal Customization',
+        desc: 'Set the customizable foot support pedal to match leg length and workstation elevation for reduced fatigue during long laboratory or ward hours.',
+      },
+      {
+        num: '02',
+        title: 'Smooth Metal Pulley Posture Control',
+        desc: 'Engage the precision metal pulley mechanism for smooth, effortless reclining adjustments tailored to seated diagnostic tasks.',
+      },
+      {
+        num: '03',
+        title: '150kg Steel Stability & Supported Maintenance',
+        desc: 'Work comfortably atop durable high-quality leather rated for 150kg (330.69lb), backed by a 2-year mechanical warranty and online technical setup/maintenance support.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Microscopy & Diagnostic Laboratory Shifts: Supporting laboratory staff during long hours with customizable pedal foot support and durable, comfortable high-quality leather seating.',
+      'Hospital Wards & Clinical Care Bays: Blending seamlessly into modern hospital wards and medical settings with contemporary styling and 150kg (330.69lb) steel structural reliability.',
+      'Ergonomic Reclining Clinical Workstations: Utilizing the smooth metal pulley mechanism to shift effortlessly between upright bench focus and relaxed posture.',
+      'Long-Term Institutional Furniture Supply: Sourced from a 16-year manufacturer (13,000 sqm workshop, 30+ product lines) with a 2-year mechanical warranty and online technical support.',
+    ],
+    highlights: [
+      { title: 'Customizable Foot Support', description: 'Adjustable pedal customizes foot support for comfort during long hours.' },
+      { title: 'Smooth Metal Pulley', description: 'Metal pulley ensures smooth and efficient movement for reclining.' },
+      { title: '2 Years Warranty', description: 'Extended coverage provides peace of mind for all mechanical defects.' },
+      { title: 'Online Technical Support', description: 'Assistance available for setup and maintenance via online platform.' },
+      { title: 'High-Quality Leather', description: 'Durable and comfortable seating material for long-term use.' },
+      { title: '150kg Load Capacity', description: 'Supports up to 150kg (330.69lb) with power-coated steel structure.' },
+      { title: 'Modern Style Design', description: 'Contemporary aesthetic suitable for hospital wards and medical settings.' },
+      { title: '16-Year Manufacturer', description: 'Experienced manufacturer with 13,000 sqm workshop and 30+ product lines.' },
+    ],
+    features: [
+      {
+        title: 'Customizable Foot Support',
+        description: 'Adjustable pedal customizes foot support for comfort during long hours.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Smooth Metal Pulley',
+        description: 'Metal pulley ensures smooth and efficient movement for reclining.',
+        icon: 'refresh',
+      },
+      {
+        title: '2 Years Warranty',
+        description: 'Extended coverage provides peace of mind for all mechanical defects.',
+        icon: 'clock',
+      },
+      {
+        title: 'Online Technical Support',
+        description: 'Assistance available for setup and maintenance via online platform.',
+        icon: 'globe',
+      },
+      {
+        title: 'High-Quality Leather',
+        description: 'Durable and comfortable seating material for long-term use.',
+        icon: 'smile',
+      },
+      {
+        title: '150kg Load Capacity',
+        description: 'Supports up to 150kg (330.69lb) with power-coated steel structure.',
+        icon: 'shield',
+      },
+      {
+        title: 'Modern Style Design',
+        description: 'Contemporary aesthetic suitable for hospital wards and medical settings.',
+        icon: 'maximize',
+      },
+      {
+        title: '16-Year Manufacturer',
+        description: 'Experienced manufacturer with 13,000 sqm workshop and 30+ product lines.',
+        icon: 'award',
+      },
+    ],
+    specifications: [
+      { label: 'Customizable Foot Support', value: 'Adjustable pedal customizes foot support for comfort during long hours' },
+      { label: 'Smooth Metal Pulley', value: 'Metal pulley ensures smooth and efficient movement for reclining' },
+      { label: 'Warranty Coverage', value: '2 Years Warranty for all mechanical defects' },
+      { label: 'Technical Support', value: 'Online assistance for setup and maintenance' },
+      { label: 'Seating Material', value: 'Durable and comfortable high-quality leather' },
+      { label: 'Load Capacity', value: '150kg (330.69lb) with powder-coated steel structure' },
+      { label: 'Design Style', value: 'Modern contemporary aesthetic suitable for hospital wards and medical settings' },
+      { label: 'Manufacturer Experience', value: '16-year manufacturer with 13,000 sqm workshop and 30+ product lines' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 30. First Aid Box - Safety Box
+  'first-aid-box-safety-box': {
+    productType: 'CE/FDA/ISO13485 Certified Hard Metal Complete First Aid Box & Kit',
+    application: 'Emergency First Aid Response, CPR Resuscitation & Protected Medical Supply Storage',
+    clinicalUse: 'Hospitals, Clinics, Schools, Offices, Factories, Fleet Vehicles & Emergency Stations',
+    manufacturer: 'Clinical Safety & Emergency Partner (FAB Verified Supply)',
+    overview: 'The First Aid Box - Safety Box is built from durable hard metal material to protect essential emergency medical contents—including bandages, scissors, gloves, a CPR shield, and clinical supplies—under CE, FDA, and ISO13485 medical safety standards. Offering customizable dimensions to any client specification, OEM/ODM design customization, custom logo printing, fast ~7-working-day dispatch, and free sample offers (excluding freight), it delivers turnkey readiness for clinical and workplace emergency stations.',
+    howItWorks: 'Engineered from impact-resistant hard metal material manufactured to customizable dimensions, shielding the organized internal first aid inventory—bandages, scissors, medical gloves, CPR shield, and essentials—from moisture, dust, and physical damage. Certified to CE, FDA, and ISO13485 standards, responders simply open the enclosure at the emergency point to retrieve hygienic supplies immediately.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Durable Metal Cabinet Mounting & Placement',
+        desc: 'Install the hard metal first aid box (tailored to your required dimensions and custom logo) in an accessible clinic, office, or facility corridor.',
+      },
+      {
+        num: '02',
+        title: 'Rapid Kit Retrieval (Bandages, Gloves & CPR Shield)',
+        desc: 'Open the protective hard metal housing to immediately access gloves, trauma scissors, bandages, CPR shield, and sterile first aid essentials.',
+      },
+      {
+        num: '03',
+        title: 'Certified Emergency Treatment & Replenishment',
+        desc: 'Deliver CE, FDA, and ISO13485 compliant emergency care on the spot, then restock depleted items rapidly with ~7-working-day supply turnaround.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Clinic, School & Workplace Trauma Response: Immediate access to bandages, scissors, gloves, CPR shield, and essential supplies for cuts, wounds, and acute emergencies.',
+      'Heavy-Duty Content Protection: Hard metal construction safeguarding sensitive sterile medical items from crushing, impact, and environmental wear.',
+      'Custom Institutional Branding & Sizing (OEM/ODM): Customizing box dimensions and printing organizational logos for corporate safety programs, NGOs, and health ministries.',
+      'Rapid Bulk & Sample Procurement: Fast ~7-working-day delivery backed by CE, FDA, and ISO13485 certification and free product samples (excluding freight) for evaluation.',
+    ],
+    highlights: [
+      { title: 'Customizable Dimensions', description: 'Size can be specified to any dimension as per customer requirements.' },
+      { title: 'Comprehensive Certification', description: 'Certified with CE, FDA, and ISO13485 for medical safety standards.' },
+      { title: 'OEM/ODM Service', description: 'We accept various OEM and ODM orders for custom design and branding.' },
+      { title: 'Complete First Aid Kit', description: 'Includes bandages, scissors, gloves, CPR shield, and other essential medical supplies.' },
+      { title: 'Durable Metal Construction', description: 'Made of hard metal material ensuring longevity and protection of contents.' },
+      { title: 'Logo Printing Available', description: 'Custom logo printing service is available for brand personalization.' },
+      { title: 'Fast Delivery Time', description: 'Usually takes about 7 working days, depending on the order quantity.' },
+      { title: 'Free Sample Offer', description: 'Free samples available for most products, excluding freight costs.' },
+    ],
+    features: [
+      {
+        title: 'Customizable Dimensions',
+        description: 'Size can be specified to any dimension as per customer requirements.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Comprehensive Certification',
+        description: 'Certified with CE, FDA, and ISO13485 for medical safety standards.',
+        icon: 'award',
+      },
+      {
+        title: 'OEM/ODM Service',
+        description: 'We accept various OEM and ODM orders for custom design and branding.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Complete First Aid Kit',
+        description: 'Includes bandages, scissors, gloves, CPR shield, and other essential medical supplies.',
+        icon: 'check',
+      },
+      {
+        title: 'Durable Metal Construction',
+        description: 'Made of hard metal material ensuring longevity and protection of contents.',
+        icon: 'shield',
+      },
+      {
+        title: 'Logo Printing Available',
+        description: 'Custom logo printing service is available for brand personalization.',
+        icon: 'tool',
+      },
+      {
+        title: 'Fast Delivery Time',
+        description: 'Usually takes about 7 working days, depending on the order quantity.',
+        icon: 'clock',
+      },
+      {
+        title: 'Free Sample Offer',
+        description: 'Free samples available for most products, excluding freight costs.',
+        icon: 'refresh',
+      },
+    ],
+    specifications: [
+      { label: 'Customizable Dimensions', value: 'Size can be specified to any dimension as per customer requirements' },
+      { label: 'Comprehensive Certification', value: 'Certified with CE, FDA, and ISO13485 for medical safety standards' },
+      { label: 'OEM/ODM Service', value: 'Accepts OEM and ODM orders for custom design and branding' },
+      { label: 'Complete First Aid Kit', value: 'Includes bandages, scissors, gloves, CPR shield, and essential medical supplies' },
+      { label: 'Durable Metal Construction', value: 'Made of hard metal material ensuring longevity and content protection' },
+      { label: 'Logo Printing Available', value: 'Custom logo printing service available for brand personalization' },
+      { label: 'Fast Delivery Time', value: 'Usually about 7 working days depending on order quantity' },
+      { label: 'Free Sample Offer', value: 'Free samples available for most products, excluding freight costs' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 31. Safety Pins
+  'safety-pins': {
+    productType: 'Assorted 12-Pack Corrosion-Resistant Medical Bandage Safety Pins',
+    application: 'Triangular Arm Sling Fastening, Compression Bandage Securement & First Aid Kit Compliance',
+    clinicalUse: 'Emergency Wards, Orthopedics, First Aid Stations, Workplace Safety, Home & Travel Kits',
+    manufacturer: 'Clinical Consumables Partner (FAB Verified Supply)',
+    overview: 'The Safety Pins set provides an assorted 12-pack of small (2.5 cm), medium (3 cm), and large (3.5 cm) corrosion-resistant stainless or nickel-plated steel pins strung neatly on a master pin for quick selection. Engineered to fasten triangular arm slings, elastic compression wraps, and wound dressings where tape may slip, each pin features a protective guarded clasp that locks the sharp tip securely to prevent accidental needle-stick injuries and ensure standard workplace, home, and travel first aid kit compliance.',
+    howItWorks: 'Forged from rust- and bend-resistant stainless or nickel-plated steel in 2.5 cm, 3 cm, and 3.5 cm lengths stored together on a master ring pin. Passed cleanly through thick sling fabric, compression wraps, or wound dressings, the rigid shaft springs smoothly into the shielded metal clasp head, locking the sharp tip completely inside the guard against tension.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Master-Pin Size Selection',
+        desc: 'Unfasten the required size—small (2.5 cm), medium (3 cm), or large (3.5 cm)—from the 12-pack master pin based on bandage or sling thickness.',
+      },
+      {
+        num: '02',
+        title: 'Tensioned Fabric Threading',
+        desc: 'Thread the corrosion-resistant stainless or nickel-plated steel shaft securely through overlapping triangular bandage tails, elastic wraps, or gauze dressings.',
+      },
+      {
+        num: '03',
+        title: 'Guarded Clasp Locking',
+        desc: 'Press the sharp pin point fully into the shielded metal clasp head until locked, preventing accidental unfastening or needle-stick injuries to patient or caregiver.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Triangular Bandage & Arm Sling Securement: Holding orthopedic arm slings firmly under weight-bearing tension where adhesive medical tape may peel.',
+      'Elastic Compression Wraps & Wound Dressings: Anchoring heavy multi-layer bandages cleanly across sprains, strains, and emergency trauma wounds.',
+      'Workplace, Home & Travel First Aid Compliance: Meeting standard essential content requirements for institutional, vehicle, domestic, and travel first aid kits.',
+      'Safe Emergency Care Handling: Shielded guarded clasps protecting clinicians, first-aiders, and patients from accidental needle-stick injuries in urgent situations.',
+    ],
+    highlights: [
+      { title: 'Assorted Sizes (12-Pack)', description: 'Typically includes a mix of small (2.5 cm), medium (3 cm), and large (3.5 cm) pins strung together on a master pin to handle different bandage thicknesses.' },
+      { title: 'Securing Bandages & Slings', description: 'Essential for fastening triangular bandages (for arm slings), elastic compression wraps, and wound dressings where medical tape may not hold.' },
+      { title: 'Corrosion-Resistant Metal', description: 'Made from durable stainless or nickel-plated steel to resist rust and bending under tension during emergency care.' },
+      { title: 'Protective Guarded Clasp', description: 'Features a shielded metal head that locks the sharp point safely in place, preventing accidental needle-stick injuries to the patient or caregiver.' },
+      { title: 'First Aid Kit Compliance', description: 'Standard requirement for workplace, home, and travel first aid kits.' },
+    ],
+    features: [
+      {
+        title: 'Assorted Sizes (12-Pack)',
+        description: 'Mix of small (2.5 cm), medium (3 cm), and large (3.5 cm) pins strung together on a master pin.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Securing Bandages & Slings',
+        description: 'Fastens triangular bandages for arm slings, elastic compression wraps, and wound dressings.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Corrosion-Resistant Metal',
+        description: 'Durable stainless or nickel-plated steel resists rust and bending under tension.',
+        icon: 'shield',
+      },
+      {
+        title: 'Protective Guarded Clasp',
+        description: 'Shielded metal head locks the sharp point safely to prevent accidental needle-stick injuries.',
+        icon: 'lock',
+      },
+      {
+        title: 'First Aid Kit Compliance',
+        description: 'Standard requirement for workplace, home, and travel first aid kits.',
+        icon: 'check',
+      },
+    ],
+    specifications: [
+      { label: 'Assorted Sizes (12-Pack)', value: 'Small (2.5 cm), medium (3 cm), and large (3.5 cm) pins on a master pin' },
+      { label: 'Clinical Application', value: 'Fastening triangular bandages (arm slings), elastic compression wraps, and wound dressings' },
+      { label: 'Material', value: 'Durable corrosion-resistant stainless or nickel-plated steel' },
+      { label: 'Safety Clasp', value: 'Protective guarded shielded metal head preventing needle-stick injuries' },
+      { label: 'Compliance Standard', value: 'Standard requirement for workplace, home, and travel first aid kits' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 34. Walkers
+  'walkers': {
+    productType: 'Lightweight Anodized 6063T5 Aluminum Alloy Folding Mobility Walker',
+    application: 'Assisted Ambulation, Rehabilitation Therapy & Elderly/Disabled Indoor-Outdoor Mobility',
+    clinicalUse: 'Orthopedic Rehabilitation, Physiotherapy Wards, Elderly Care, Outpatient Recovery, Home Mobility',
+    manufacturer: 'Clinical Mobility Partner (FAB Verified Supply)',
+    overview: 'The Walkers unit is an ultra-lightweight 2.1 kg clinical mobility aid constructed from high-strength 1.1mm thick 6063T5 aluminum alloy with an anodized finish. Certified to ISO, RoHS, and CE standards, it combines 8-level height adjustment, one-click spring-button folding, fatigue-reducing TPU soft-grip armrests, and 45-degree non-slip inclined footrests with built-in steel sheets for safe indoor and outdoor ambulation.',
+    howItWorks: 'Engineered around a lightweight 2.1 kg anodized 6063T5 aluminum alloy frame with 1.1mm wall thickness. The user unfolds the frame smoothly and locks the spring-button release, selects one of 8 height levels for ergonomic posture, grips the fatigue-free TPU armrests, and steps with confidence onto 45-degree non-slip inclined bases reinforced with internal steel sheets.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'One-Click Unfolding & 8-Level Height Setup',
+        desc: 'Release or snap the one-click spring button mechanism to deploy the 2.1 kg anodized frame and adjust across 8 height levels to match the user\'s stature.',
+      },
+      {
+        num: '02',
+        title: 'Ergonomic TPU Grip & Weight-Bearing Ambulation',
+        desc: 'Grip the soft TPU ergonomic armrests comfortably without palm fatigue while stepping forward safely across indoor corridors or outdoor walkways.',
+      },
+      {
+        num: '03',
+        title: '45-Degree Non-Slip Stability & Compact Folding',
+        desc: 'Rely on 45-degree non-slip inclined bases with built-in steel sheets for grounded stability, then press the spring button to fold flat for easy carrying and storage.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Post-Operative Orthopedic & Fracture Rehabilitation: Supporting controlled gait retraining and progressive weight-bearing across hospital physiotherapy wards.',
+      'Elderly Daily Indoor & Outdoor Mobility: Helping senior users move independently around homes, care facilities, and outdoor paths with a lightweight 2.1 kg frame.',
+      'Disabled & Long-Term Assisted Living Support: Minimizing hand fatigue during extended daily use with TPU soft-grip ergonomic armrests and 8-level height tuning.',
+      'Portable Travel & Caregiver Transport: Folding instantly with a one-click spring button for compact car trunk storage and ISO, RoHS, and CE certified peace of mind.',
+    ],
+    highlights: [
+      { title: 'High-Strength Material', description: 'Main frame constructed from 6063T5 aluminum alloy with 1.1mm thickness and anodized finish.' },
+      { title: 'Ergonomic Armrests', description: 'TPU soft grip design ensures comfort during long periods of use without fatigue.' },
+      { title: '8-Level Height Adjustment', description: 'Adjustable design accommodates users of different heights for diverse usage needs.' },
+      { title: 'One-Click Folding', description: 'Features a spring button mechanism for quick folding, easy storage, and outdoor carrying.' },
+      { title: 'Stable Footrests', description: '45-degree non-slip inclined footrests with built-in steel sheets for enhanced stability.' },
+      { title: 'Versatile Usage', description: 'Suitable for both indoor and outdoor environments for elderly and disabled individuals.' },
+      { title: 'Lightweight Design', description: 'Net weight is only 2.1 kg, making it easy to carry and maneuver.' },
+      { title: 'Multiple Certifications', description: 'Product certified with ISO, RoHS, and CE standards for quality and safety assurance.' },
+    ],
+    features: [
+      {
+        title: 'High-Strength Material',
+        description: 'Main frame constructed from 6063T5 aluminum alloy with 1.1mm thickness and anodized finish.',
+        icon: 'shield',
+      },
+      {
+        title: 'Ergonomic Armrests',
+        description: 'TPU soft grip design ensures comfort during long periods of use without fatigue.',
+        icon: 'smile',
+      },
+      {
+        title: '8-Level Height Adjustment',
+        description: 'Adjustable design accommodates users of different heights for diverse usage needs.',
+        icon: 'sliders',
+      },
+      {
+        title: 'One-Click Folding',
+        description: 'Features a spring button mechanism for quick folding, easy storage, and outdoor carrying.',
+        icon: 'refresh',
+      },
+      {
+        title: 'Stable Footrests',
+        description: '45-degree non-slip inclined footrests with built-in steel sheets for enhanced stability.',
+        icon: 'tool',
+      },
+      {
+        title: 'Versatile Usage',
+        description: 'Suitable for both indoor and outdoor environments for elderly and disabled individuals.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Lightweight Design',
+        description: 'Net weight is only 2.1 kg, making it easy to carry and maneuver.',
+        icon: 'check',
+      },
+      {
+        title: 'Multiple Certifications',
+        description: 'Product certified with ISO, RoHS, and CE standards for quality and safety assurance.',
+        icon: 'award',
+      },
+    ],
+    specifications: [
+      { label: 'High-Strength Material', value: '6063T5 aluminum alloy frame with 1.1mm thickness and anodized finish' },
+      { label: 'Ergonomic Armrests', value: 'TPU soft grip design for fatigue-free long-duration comfort' },
+      { label: 'Height Adjustment', value: '8-level height adjustment accommodating users of different heights' },
+      { label: 'Folding Mechanism', value: 'One-click spring button mechanism for quick folding, storage, and travel' },
+      { label: 'Footrest Stability', value: '45-degree non-slip inclined footrests with built-in steel sheets' },
+      { label: 'Usage Environment', value: 'Indoor and outdoor environments for elderly and disabled individuals' },
+      { label: 'Net Weight', value: '2.1 kg ultra-lightweight frame for easy carrying and maneuvering' },
+      { label: 'Certifications', value: 'Certified with ISO, RoHS, and CE standards for quality and safety' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 35. Stainless Steel Steam Sterilizer
+  'stainless-steel-steam-sterilizer': {
+    productType: 'Dual-Heat (Electric / LPG) Full Stainless Steel Steam Sterilizer',
+    application: 'Pressurized Saturated Steam Sterilization of Surgical Instruments, Dressings & Laboratory Apparatus',
+    clinicalUse: 'Operating Theatres, Rural & Off-Grid Clinics, CSSD Units, Dental Practices, Diagnostic Laboratories',
+    manufacturer: 'Certified Autoclave Manufacturing Partner (FAB Verified Supply)',
+    overview: 'The Stainless Steel Steam Sterilizer is a heavy-duty autoclave featuring a full stainless steel construction built for clinical hygiene and long-term durability. Certified by CE, FDA, ISO13485, TUV, and SGS, it supports versatile dual heating modes (Electric or LPG) to ensure dependable sterilization even in off-grid locations, paired with a clear double-scale pressure gauge, OEM/ODM panel and voltage customization, and worldwide freight logistics.',
+    howItWorks: 'Sealed within a corrosion-resistant full stainless steel pressure vessel, water is heated into high-pressure saturated steam using either clean electrical immersion heating or an LPG flame source. Clinicians monitor chamber pressure and temperature continuously on the user-friendly double-scale pressure gauge to achieve complete microbial sterilization across diverse facility power conditions.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Load Preparation & Water Fill',
+        desc: 'Fill the full stainless steel vessel to the indicated water level, arrange surgical instruments or dressings in the inner drum, and seal the lid tightly.',
+      },
+      {
+        num: '02',
+        title: 'Electric or LPG Heating Activation',
+        desc: 'Select either Electric power or LPG gas heating depending on facility power availability to bring water rapidly to pressurized steam generation.',
+      },
+      {
+        num: '03',
+        title: 'Double-Scale Gauge Monitoring & Release',
+        desc: 'Monitor pressure and temperature clearly on the double-scale pressure gauge throughout the sterilization cycle under CE, FDA, ISO13485, TUV, and SGS safety assurance.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Surgical Instrument & Theatre Sterilization: Decontaminating stainless steel forceps, specula, scalpels, and minor surgical trays to hospital hygiene standards.',
+      'Off-Grid & Rural Health Center Autoclaving: Dual Electric and LPG heating capability guarantees continuous instrument sterilization even during grid outages or in remote clinics.',
+      'Laboratory Glassware & Clinical Media Prep: Safe pressurized steam sterilization of flasks, culture media, and heat-resistant laboratory tools.',
+      'Custom Facility Outfitting & Global Dispatch: Supports OEM/ODM customized control panels and regional voltage configurations with fast express, air, or sea freight delivery.',
+    ],
+    highlights: [
+      { title: 'Dual Heating Options', description: 'Available with Electric or LPG heating modes for versatile use in various environments.' },
+      { title: 'Stainless Steel Construction', description: 'Fully stainless steel structure ensures exceptional durability and hygiene standards.' },
+      { title: 'OEM/ODM Customization', description: 'Offers customized options for panels and voltage to meet specific client needs.' },
+      { title: 'Global Shipping Network', description: 'Fast delivery via express, air, or sea freight with agents in major global ports.' },
+      { title: 'Multiple Certifications', description: 'Certified by CE, FDA, ISO13485, TUV, and SGS for international safety compliance.' },
+      { title: 'User-Friendly Design', description: 'Equipped with double scale pressure gauge and intuitive operation for safety.' },
+    ],
+    features: [
+      {
+        title: 'Dual Heating Options',
+        description: 'Available with Electric or LPG heating modes for versatile use in various environments.',
+        icon: 'refresh',
+      },
+      {
+        title: 'Stainless Steel Construction',
+        description: 'Fully stainless steel structure ensures exceptional durability and hygiene standards.',
+        icon: 'shield',
+      },
+      {
+        title: 'OEM/ODM Customization',
+        description: 'Offers customized options for panels and voltage to meet specific client needs.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Global Shipping Network',
+        description: 'Fast delivery via express, air, or sea freight with agents in major global ports.',
+        icon: 'globe',
+      },
+      {
+        title: 'Multiple Certifications',
+        description: 'Certified by CE, FDA, ISO13485, TUV, and SGS for international safety compliance.',
+        icon: 'award',
+      },
+      {
+        title: 'User-Friendly Design',
+        description: 'Equipped with double scale pressure gauge and intuitive operation for safety.',
+        icon: 'check',
+      },
+    ],
+    specifications: [
+      { label: 'Dual Heating Options', value: 'Electric or LPG heating modes for versatile environments' },
+      { label: 'Construction Material', value: 'Fully stainless steel structure for durability and clinical hygiene' },
+      { label: 'OEM/ODM Customization', value: 'Customized options available for panels and voltage requirements' },
+      { label: 'Global Shipping Network', value: 'Fast delivery via express, air, or sea freight through major port agents' },
+      { label: 'Certifications', value: 'Certified by CE, FDA, ISO13485, TUV, and SGS' },
+      { label: 'Gauge & Operation', value: 'Double scale pressure gauge with intuitive safe controls' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 36. Treatment Trolley 3 Shelves
+  'treatment-trolley-3-shelves': {
+    productType: '3-Tier Hygienic Stainless Steel Clinical Treatment & Procedure Trolley',
+    application: 'Multi-Tier Instrument Organization, Bedside Treatment Rounds & Sterile Supply Transport',
+    clinicalUse: 'Hospital Wards, Operating Theatres, Emergency/ICU, Outpatient Dressing Clinics, Nursing Stations',
+    manufacturer: 'Clinical Ward Furniture Partner (FAB Verified Supply)',
+    overview: 'The Treatment Trolley 3 Shelves is a high-capacity, hygienic mobile workstation constructed from corrosion-resistant, non-porous stainless steel engineered for rapid disinfection between procedures. Featuring three spacious flat shelves fitted with three-sided dual tubular protective guardrails (leaving the front edge open for immediate access), dual ergonomic curved push handles at both ends, and four quiet 360-degree lockable swivel casters, it streamlines multi-tier clinical workflows at the bedside.',
+    howItWorks: 'Built around a rigid non-porous stainless steel three-tier frame designed for rapid wiping with medical sanitizers. Staff load sterile packs, surgical instruments, and medication trays onto three flat shelves guarded on three sides by raised dual tubular rails while keeping the front unobstructed. Healthcare workers steer smoothly from either end using dual curved handles on quiet 360-degree swivel casters, then step on the foot-operated brakes to lock the cart firmly in place.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Three-Tier Clinical Organization',
+        desc: 'Arrange sterile instruments, wound dressing kits, diagnostic tools, and medications across the three spacious flat shelves, backed by three-sided dual tubular rails and an open front edge.',
+      },
+      {
+        num: '02',
+        title: 'Two-Way Ergonomic Steering',
+        desc: 'Guide the loaded trolley comfortably from either end using the dual curved ergonomic push handles and four quiet 360-degree swivel casters.',
+      },
+      {
+        num: '03',
+        title: 'Foot-Brake Locking & Sanitization',
+        desc: 'Engage the foot-operated locking brakes at bedside to keep the workstation stationary during treatment, then wipe down the non-porous stainless steel surfaces between patients.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'High-Volume Wound Dressing & Ward Rounds: Separating sterile dressings, antiseptics, and instrument trays across three spacious levels without clutter.',
+      'Operating Theatre & Surgical Instrument Staging: Keeping delicate tools and solution bottles secure behind raised dual tubular three-sided guardrails while leaving front access open.',
+      'Bedside Medication & Diagnostic Tool Delivery: Maneuvering easily through crowded inpatient bays from either end with dual curved handles and quiet 360-degree casters.',
+      'Infection-Controlled Outpatient Treatment Rooms: Maintaining strict clinical hygiene with non-porous, corrosion-resistant stainless steel built for frequent sanitizer wipe-downs.',
+    ],
+    highlights: [
+      { title: 'Hygienic Stainless Steel Construction', description: 'Built with corrosion-resistant, non-porous stainless steel that is easy to wipe down and disinfect with medical-grade sanitizers between procedures.' },
+      { title: 'Three-Tier Storage Layout', description: 'Provides three spacious flat shelves for organizing surgical instruments, wound dressing kits, medications, diagnostic tools, and sterile supplies.' },
+      { title: 'Three-Sided Protective Guardrails', description: 'Each shelf features raised dual tubular rails on three sides to prevent bottles, trays, and delicate instruments from sliding off while moving, leaving the front edge open for easy access.' },
+      { title: 'Dual Ergonomic Push Handles', description: 'Integrated curved top rails on both ends allow healthcare staff to steer and maneuver the cart comfortably from either side.' },
+      { title: 'Lockable Swivel Casters', description: 'Equipped with four smooth-rolling, quiet 360-degree swivel wheels—including foot-operated locking brakes—to keep the trolley stationary during bedside treatments.' },
+    ],
+    features: [
+      {
+        title: 'Hygienic Stainless Steel Construction',
+        description: 'Corrosion-resistant, non-porous stainless steel easy to wipe down and disinfect with medical sanitizers.',
+        icon: 'shield',
+      },
+      {
+        title: 'Three-Tier Storage Layout',
+        description: 'Three spacious flat shelves for surgical instruments, dressing kits, medications, and sterile supplies.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Three-Sided Protective Guardrails',
+        description: 'Raised dual tubular rails on three sides prevent slipping while keeping the front edge open.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Dual Ergonomic Push Handles',
+        description: 'Integrated curved top rails on both ends for comfortable steering from either side.',
+        icon: 'refresh',
+      },
+      {
+        title: 'Lockable Swivel Casters',
+        description: 'Four quiet 360-degree swivel wheels with foot-operated locking brakes keep the cart stationary.',
+        icon: 'tool',
+      },
+    ],
+    specifications: [
+      { label: 'Construction Material', value: 'Corrosion-resistant, non-porous stainless steel' },
+      { label: 'Storage Layout', value: 'Three spacious flat shelves for clinical instruments, kits, and supplies' },
+      { label: 'Protective Guardrails', value: 'Raised dual tubular rails on three sides; open front access edge' },
+      { label: 'Push Handles', value: 'Dual integrated ergonomic curved top rails on both ends' },
+      { label: 'Mobility & Brakes', value: 'Four quiet 360-degree swivel wheels with foot-operated locking brakes' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 37. Ward Screens
+  'ward-screens': {
+    productType: 'Mobile Stainless Steel Multi-Fold Hospital Ward Privacy Screen (3–6 Folds)',
+    application: 'Patient Bedside Privacy Screening, Clinical Ward Partitioning & Infection-Safe Separation',
+    clinicalUse: 'Hospital Inpatient Wards, Emergency Triage, OPD Consultation Rooms, Maternity & Recovery Bays',
+    manufacturer: 'Huakang Medical (Tianjin Factory Direct — FAB Verified Supply)',
+    overview: 'The Ward Screens system is a mobile, foldable medical privacy partition crafted with a durable 201 or SUS304 stainless steel frame (0.6–1.0 mm pipe thickness) sourced directly from Huakang Medical in Tianjin. Available in 3, 4, 5, and 6 fold configurations (150cm to 300cm length) riding on 6 silent wheels with castor brakes, it features antibacterial, flame-retardant, lightproof, and waterproof PVC or Cotton curtains in Blue, White, or Pink, backed by a 1-year warranty and after-sale service.',
+    howItWorks: 'Engineered with articulated 201 or SUS304 stainless steel tubular panels (0.6–1.0 mm wall thickness) mounted atop 6 silent swivel wheels with locking brakes. Clinicians effortlessly roll the screen to any patient bedside, unfold 3 to 6 hinged panels (spanning 150cm to 300cm) to establish immediate visual privacy behind antibacterial, flame-retardant, waterproof PVC or Cotton curtains, and engage the castor brakes to stabilize the partition.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Silent Mobile Positioning',
+        desc: 'Glide the lightweight foldable 201/SUS304 stainless steel frame smoothly to the bedside using its 6 silent swivel wheels.',
+      },
+      {
+        num: '02',
+        title: 'Multi-Fold Expansion & Castor Braking',
+        desc: 'Unfold the 3, 4, 5, or 6 articulated panels (150cm to 300cm span) around the treatment zone and lock the castor brake system for stationary stability.',
+      },
+      {
+        num: '03',
+        title: 'Hygienic Privacy & Compact Folding',
+        desc: 'Provide complete lightproof privacy behind antibacterial, flame-retardant waterproof PVC or Cotton curtains (Blue, White, or Pink), then fold flat for compact ward storage.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Inpatient Bedside Privacy & Examinations: Partitioning shared hospital wards instantaneously across 150cm–300cm widths with lightproof PVC or Cotton curtains.',
+      'Infection Control & Fire-Safe Clinical Bays: Enhancing facility compliance with antibacterial and flame-retardant curtain materials and washable stainless steel frames.',
+      'Dynamic OPD, Emergency & Maternity Triage: Rapidly creating temporary examination enclosures on 6 silent wheels with castor brakes without permanent walls.',
+      'Color-Matched Hospital Interior Outfitting: Available in Blue, White, and Pink with 3–6 fold options, backed by a 1-year after-sale warranty direct from Huakang Medical in Tianjin.',
+    ],
+    highlights: [
+      { title: 'Customizable Dimensions', description: 'Available in 3, 4, 5, and 6 folds with sizes ranging from 150cm to 300cm in length.' },
+      { title: 'Durable Stainless Steel Frame', description: 'Constructed with 201 or SUS304 stainless steel, pipe thickness 0.6-1.0 mm for longevity.' },
+      { title: 'Multi-Functional Design', description: 'Foldable and mobile structure with 6 silent wheels and castor brake system for easy movement.' },
+      { title: 'Antibacterial & Flame Retardant', description: 'Fabric features antibacterial treatment and flame retardant properties for hospital safety.' },
+      { title: 'Versatile Color Options', description: 'Available in Blue, White, and Pink colors to match various interior designs.' },
+      { title: 'High-Quality Curtain Material', description: 'Lightproof and waterproof cloth made of PVC or Cotton for privacy and durability.' },
+      { title: '1-Year After-Sale Service', description: 'Comprehensive after-sales support including 1 year warranty coverage for peace of mind.' },
+      { title: 'Source Factory Direct', description: 'Direct from Huakang Medical factory in Tianjin, ensuring quality control and competitive pricing.' },
+    ],
+    features: [
+      {
+        title: 'Customizable Dimensions',
+        description: 'Available in 3, 4, 5, and 6 folds with sizes ranging from 150cm to 300cm in length.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Durable Stainless Steel Frame',
+        description: 'Constructed with 201 or SUS304 stainless steel, pipe thickness 0.6-1.0 mm for longevity.',
+        icon: 'shield',
+      },
+      {
+        title: 'Multi-Functional Design',
+        description: 'Foldable and mobile structure with 6 silent wheels and castor brake system for easy movement.',
+        icon: 'refresh',
+      },
+      {
+        title: 'Antibacterial & Flame Retardant',
+        description: 'Fabric features antibacterial treatment and flame retardant properties for hospital safety.',
+        icon: 'award',
+      },
+      {
+        title: 'Versatile Color Options',
+        description: 'Available in Blue, White, and Pink colors to match various interior designs.',
+        icon: 'sliders',
+      },
+      {
+        title: 'High-Quality Curtain Material',
+        description: 'Lightproof and waterproof cloth made of PVC or Cotton for privacy and durability.',
+        icon: 'lock',
+      },
+      {
+        title: '1-Year After-Sale Service',
+        description: 'Comprehensive after-sales support including 1 year warranty coverage for peace of mind.',
+        icon: 'clock',
+      },
+      {
+        title: 'Source Factory Direct',
+        description: 'Direct from Huakang Medical factory in Tianjin, ensuring quality control and competitive pricing.',
+        icon: 'check',
+      },
+    ],
+    specifications: [
+      { label: 'Customizable Dimensions', value: '3, 4, 5, and 6 folds with sizes from 150cm to 300cm in length' },
+      { label: 'Stainless Steel Frame', value: '201 or SUS304 stainless steel, pipe thickness 0.6–1.0 mm' },
+      { label: 'Mobility & Brakes', value: 'Foldable frame with 6 silent wheels and castor brake system' },
+      { label: 'Safety Properties', value: 'Antibacterial treatment and flame retardant properties' },
+      { label: 'Color Options', value: 'Blue, White, and Pink curtain colors' },
+      { label: 'Curtain Material', value: 'Lightproof and waterproof cloth (PVC or Cotton)' },
+      { label: 'After-Sale Service', value: '1 year warranty coverage and comprehensive after-sales support' },
+      { label: 'Manufacturer Source', value: 'Direct from Huakang Medical factory in Tianjin' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 38. Theatre Light Single Head Ceiling
+  'theatre-light-single-head': {
+    productType: 'CE/ISO13485 Certified 48-LED Single-Head Surgical Light (40,000–160,000 Lux)',
+    application: 'Human Surgical Illumination, Veterinary Operations & Precision Tissue Differentiation',
+    clinicalUse: 'Human Operating Theatres, Minor Surgery Suites, Outpatient Clinics, Pet Hospitals & Vet Clinics',
+    manufacturer: 'Certified Surgical Lighting Partner (FAB Verified Supply)',
+    overview: 'The Theatre Light Single Head Ceiling system is a CE, ISO13485, and ISO9001 certified surgical illumination unit equipped with 48 energy-efficient LED bulbs. Delivering a wide 40,000 to 160,000 Lux illuminance range controlled via a smooth continuous dimming system and featuring 3000K to 6700K adjustable color temperature for crisp tissue differentiation, it delivers reliable, long-lasting performance for both human surgical operations and veterinary hospital examinations.',
+    howItWorks: 'Arranges 48 energy-efficient LED bulbs across a focused single optical dome certified to CE, ISO13485, and ISO9001 standards. Clinicians regulate intensity smoothly across 40,000 to 160,000 Lux via a continuous dimming control and tune color temperature between 3000K and 6700K to isolate subtle anatomical tissue contrasts.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Overhead Dome Alignment',
+        desc: 'Position the ceiling-mounted single-head dome cleanly over the surgical or examination field for unobstructed access.',
+      },
+      {
+        num: '02',
+        title: 'Continuous Dimming Calibration (40,000–160,000 Lux)',
+        desc: 'Use the continuous dimming system to scale output seamlessly across 40,000 to 160,000 Lux powered by 48 energy-efficient LED bulbs.',
+      },
+      {
+        num: '03',
+        title: '3000K–6700K Tissue Differentiation',
+        desc: 'Adjust the color temperature spectrum anywhere between 3000K and 6700K for razor-sharp tissue differentiation across human surgery or veterinary exams.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Human Surgical Operations: Delivering up to 160,000 Lux with continuous dimming for general surgery, obstetrics, and minor theatre procedures under CE, ISO13485, and ISO9001 compliance.',
+      'Pet Hospital & Veterinary Examinations: Providing cool, energy-efficient 48-LED illumination ideal for animal surgeries, dental procedures, and clinical pet diagnostics.',
+      'Precision Vascular & Tissue Contrast: Fine-tuning color temperature across 3000K to 6700K to distinguish clearly between adjacent tissues, blood vessels, and organs.',
+      'Low-Energy Clinical Outfitting: Operating long-lasting 48-LED arrays with flexible continuous dimming to suit outpatient procedure bays and compact theatres.',
+    ],
+    highlights: [
+      { title: 'High Illuminance Range', description: 'Provides 40,000-160,000 Lux for optimal surgical visibility.' },
+      { title: 'Adjustable Color Temperature', description: 'Adjustable range from 3000K to 6700K for precise tissue differentiation.' },
+      { title: 'Continuous Dimming', description: 'Features a continuous dimming system for flexible light intensity control.' },
+      { title: 'Professional Certification', description: 'Certified with CE, ISO13485, and ISO9001 standards.' },
+      { title: 'LED Technology', description: 'Equipped with 48 LED bulbs for energy-efficient and long-lasting performance.' },
+      { title: 'Versatile Application', description: 'Suitable for human surgical operations and pet hospital examinations.' },
+    ],
+    features: [
+      {
+        title: 'High Illuminance Range',
+        description: 'Provides 40,000-160,000 Lux for optimal surgical visibility.',
+        icon: 'sun',
+      },
+      {
+        title: 'Adjustable Color Temperature',
+        description: 'Adjustable range from 3000K to 6700K for precise tissue differentiation.',
+        icon: 'eye',
+      },
+      {
+        title: 'Continuous Dimming',
+        description: 'Features a continuous dimming system for flexible light intensity control.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Professional Certification',
+        description: 'Certified with CE, ISO13485, and ISO9001 standards.',
+        icon: 'award',
+      },
+      {
+        title: 'LED Technology',
+        description: 'Equipped with 48 LED bulbs for energy-efficient and long-lasting performance.',
+        icon: 'clock',
+      },
+      {
+        title: 'Versatile Application',
+        description: 'Suitable for human surgical operations and pet hospital examinations.',
+        icon: 'shield',
+      },
+    ],
+    specifications: [
+      { label: 'Illuminance Range', value: '40,000–160,000 Lux optimal surgical visibility' },
+      { label: 'Color Temperature', value: 'Adjustable from 3000K to 6700K for tissue differentiation' },
+      { label: 'Dimming Control', value: 'Continuous dimming system for flexible light intensity' },
+      { label: 'Certifications', value: 'Certified with CE, ISO13485, and ISO9001 standards' },
+      { label: 'LED Array', value: 'Equipped with 48 energy-efficient, long-lasting LED bulbs' },
+      { label: 'Applications', value: 'Suitable for human surgical operations and pet hospital examinations' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  // 39. Theatre Light Rechargeable Battery
+  'theatre-light-rechargeable-battery': {
+    productType: 'Mobile Rechargeable Battery LED Examination & Minor Surgical Light (Up to 160,000 Lux)',
+    application: 'Shadowless Clinical Examinations, Minor Surgical Procedures & Power-Outage Backup Illumination',
+    clinicalUse: 'Emergency Rooms, Minor Procedure Suites, Gynecology/Maternity, Outpatient Clinics, Surgical Theatres',
+    manufacturer: 'Mobile Surgical Lighting Partner (FAB Verified Supply)',
+    overview: 'The Theatre Light Rechargeable Battery unit is a mobile, cordless-capable clinical procedure light engineered with a long-lifespan LED array delivering up to 160,000 Lux of clear, shadowless illumination. Featuring adjustable 3500K/5000K color temperatures to suit varied clinical environments, deep light penetration, and a uniform wide light spot for unobstructed field visibility, it minimizes maintenance and bulb replacement costs across outpatient exams and minor surgical procedures.',
+    howItWorks: 'Draws clean power from AC mains or its integrated rechargeable battery pack to energize a long-lifespan multi-LED optical dome generating up to 160,000 Lux. Precision lenses converge overlapping beams into a uniform, wide light spot with deep cavity penetration and shadowless brightness, while clinicians switch effortlessly between 3500K and 5000K color temperatures for accurate tissue inspection.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Mobile Rolling & Battery Deployment',
+        desc: 'Wheel the lockable stand directly beside the procedure bed and operate either plugged in or autonomously on its rechargeable battery during power fluctuations.',
+      },
+      {
+        num: '02',
+        title: '3500K/5000K & 160,000 Lux Adjustment',
+        desc: 'Select the optimal 3500K or 5000K color temperature and direct up to 160,000 Lux of shadowless, high-brightness light onto the treatment field.',
+      },
+      {
+        num: '03',
+        title: 'Deep-Penetration Wide-Spot Illumination',
+        desc: 'Perform accurate examinations and minor surgeries aided by deep light penetration and a uniform, wide coverage light spot with low-maintenance LED longevity.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Minor Surgical Procedures & Suturing: Delivering up to 160,000 Lux with deep light penetration and shadowless clarity for laceration repairs and minor outpatient surgeries.',
+      'Gynecological, Maternity & OPD Examinations: Providing high-brightness, wide uniform light coverage with 3500K/5000K color temperature selection for accurate clinical assessment.',
+      'Uninterrupted Emergency & Power-Outage Lighting: Ensuring continuous high-intensity clinical lighting via rechargeable battery backup across emergency triage and delivery wards.',
+      'Cost-Effective Multi-Room Clinic Utility: Moving smoothly between examination bays while reducing bulb maintenance and replacement expenses with a long-lifespan LED source.',
+    ],
+    highlights: [
+      { title: 'High Illumination (Up to 160,000 Lux)', description: 'High illumination up to 160,000 Lux, providing clear and shadowless lighting for precise examination.' },
+      { title: 'Adjustable Color Temperature', description: 'Adjustable color temperature (3500K/5000K), suitable for various clinical environments.' },
+      { title: 'High Brightness & Shadowless Beam', description: 'High brightness illumination providing clear and shadowless lighting for accurate examination.' },
+      { title: 'Long-Lifespan LED Source', description: 'Long lifespan LED light source reducing maintenance and replacement cost.' },
+      { title: 'Deep Light Penetration', description: 'Deep light penetration suitable for various examination and minor surgical needs.' },
+      { title: 'Uniform Wide Light Spot', description: 'Uniform light spot with wide coverage for better visibility.' },
+    ],
+    features: [
+      {
+        title: 'High Illumination (Up to 160,000 Lux)',
+        description: 'Up to 160,000 Lux clear and shadowless lighting for precise surgical and clinical examination.',
+        icon: 'sun',
+      },
+      {
+        title: 'Adjustable Color Temperature',
+        description: 'Adjustable 3500K/5000K color temperature suitable for diverse clinical environments.',
+        icon: 'sliders',
+      },
+      {
+        title: 'High Brightness & Shadowless Beam',
+        description: 'High brightness output eliminating obstructing shadows for accurate visualization.',
+        icon: 'eye',
+      },
+      {
+        title: 'Long-Lifespan LED Source',
+        description: 'Long-lasting LED light engine lowering ongoing maintenance and bulb replacement cost.',
+        icon: 'clock',
+      },
+      {
+        title: 'Deep Light Penetration',
+        description: 'Deep optical penetration tailored for examinations and minor surgical procedures.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Uniform Wide Light Spot',
+        description: 'Uniform light spot delivering wide coverage and consistent field visibility.',
+        icon: 'check',
+      },
+    ],
+    specifications: [
+      { label: 'Maximum Illumination', value: 'Up to 160,000 Lux clear, shadowless surgical lighting' },
+      { label: 'Color Temperature', value: 'Adjustable 3500K / 5000K spectrum' },
+      { label: 'Brightness & Uniformity', value: 'Uniform wide-coverage light spot with shadowless brightness' },
+      { label: 'Light Penetration', value: 'Deep light penetration for examinations and minor surgeries' },
+      { label: 'LED Lifespan', value: 'Long-lifespan LED light source reducing maintenance cost' },
+      { label: 'Power Configuration', value: 'Mobile rolling base with rechargeable battery backup' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  'vital-signs-monitor': {
+    productType: 'Widescreen Touchscreen Vital Signs Monitor',
+    application: 'Theatre, Recovery, Ward Spot-Checks & Transport Monitoring',
+    clinicalUse: 'Real-Time Bedside Tracking of NIBP, SpO₂, PR & Temperature Across Patient Groups',
+    manufacturer: 'FAB Medical Partner OEMs',
+    overview:
+      'A portable widescreen touchscreen vital signs monitor engineered for rapid bedside assessment, operating-room recovery, and intra-hospital transport. Combines high-contrast numeric parameters and real-time plethysmograph or ECG waveforms with dedicated bezel quick-action membrane buttons, a left-side visual alarm light bar, built-in rechargeable lithium battery backup, and selectable adult, pediatric, and neonatal modes.',
+    howItWorks:
+      'The monitor continuously acquires physiological signals from noninvasive patient sensors—an oscillometric blood pressure cuff, optical pulse oximetry finger or wrap sensor, and clinical temperature probe (plus ECG leads on select configurations)—digitizing waveforms and numeric values onto the flat-panel color touchscreen while dedicated bezel controls and audio-visual alarms alert clinicians immediately to status changes.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Sensor Connection & Mode Selection',
+        desc: 'Select adult, pediatric, or neonatal monitoring mode on the touchscreen, adjust alarm thresholds, and apply the NIBP cuff, SpO₂ sensor, and temperature probe to the patient.',
+      },
+      {
+        num: '02',
+        title: 'Touchscreen Readout & Bezel Control',
+        desc: 'View high-contrast NIBP, SpO₂, PR, and TEMP numerics alongside live plethysmograph or ECG waveforms, using right-bezel buttons for instant NIBP start/stop, yellow alarm silence, blue screen freeze, or standby.',
+      },
+      {
+        num: '03',
+        title: 'Continuous Alarming & Battery Continuity',
+        desc: 'Monitor patient trends in internal memory while relying on the left-side visual alarm light bar and built-in rechargeable lithium battery for uninterrupted care during transport or power outages.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Pre-Op, Intra-Op & PACU Recovery: Tracking NIBP, SpO₂, pulse rate, and temperature continuously during perioperative induction, minor procedures, and post-anesthesia recovery.',
+      'Inpatient Ward & Emergency Triage: Conducting rapid bedside vital-signs spot checks or continuous ward surveillance across adult, pediatric, and neonatal beds.',
+      'Intra-Hospital Patient Transport: Maintaining uninterrupted waveform and numeric monitoring with lightweight battery-backed portability between theatre, ICU, imaging, and wards.',
+      'Power-Resilient Clinic & Maternity Care: Ensuring continuous patient observation during mains outages via built-in lithium battery backup and AC/battery status indicators.',
+    ],
+    highlights: [
+      {
+        title: 'Core Monitored Parameters',
+        description:
+          'Typically tracks NIBP (non-invasive blood pressure), SpO₂ (blood oxygen saturation), PR (pulse rate), and TEMP (body temperature), with select configurations adding ECG and respiration rate.',
+      },
+      {
+        title: 'Widescreen Touchscreen Display',
+        description:
+          'Features a large, flat-panel color screen that displays high-contrast numerical readings alongside real-time plethysmograph or ECG waveforms for quick bedside assessment.',
+      },
+      {
+        title: 'Dedicated Quick-Action Controls',
+        description:
+          'Includes tactile membrane buttons along the right bezel—such as NIBP start/stop (top), alarm silence/pause (yellow), screen freeze/mode (blue), and power/standby (bottom)—paired with battery/AC status indicators and a left-side visual alarm light bar.',
+      },
+      {
+        title: 'Portable & Battery-Backed',
+        description:
+          'Lightweight housing with a built-in rechargeable lithium battery ensures uninterrupted monitoring during patient transport or power outages.',
+      },
+      {
+        title: 'Patient Versatility',
+        description:
+          'Supports adult, pediatric, and neonatal monitoring modes with adjustable audio-visual alarm limits and internal memory for reviewing patient trend data.',
+      },
+    ],
+    features: [
+      {
+        title: 'Core Monitored Parameters',
+        description: 'Tracks NIBP, SpO₂, PR, and TEMP with select configurations adding ECG and respiration rate.',
+        icon: 'activity',
+      },
+      {
+        title: 'Widescreen Touchscreen Display',
+        description: 'Flat-panel color display pairing high-contrast numerics with real-time plethysmograph or ECG waveforms.',
+        icon: 'monitor',
+      },
+      {
+        title: 'Dedicated Quick-Action Controls',
+        description: 'Right-bezel NIBP, yellow alarm pause, blue screen freeze, and power buttons with visual alarm light bar.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Portable & Battery-Backed',
+        description: 'Lightweight enclosure with built-in rechargeable lithium battery for transport and outage continuity.',
+        icon: 'battery',
+      },
+      {
+        title: 'Patient Versatility',
+        description: 'Adult, pediatric, and neonatal modes with configurable audio-visual alarm limits and internal trend memory.',
+        icon: 'users',
+      },
+    ],
+    specifications: [
+      { label: 'Core Parameters', value: 'NIBP, SpO₂, PR, and TEMP (select configurations add ECG and respiration rate)' },
+      { label: 'Display Interface', value: 'Widescreen flat-panel color touchscreen with waveforms and numerics' },
+      { label: 'Quick-Action Bezel', value: 'NIBP start/stop, yellow alarm silence, blue screen freeze/mode, power/standby' },
+      { label: 'Status & Alarms', value: 'Battery/AC status indicators, left-side visual alarm light bar, adjustable audio-visual limits' },
+      { label: 'Power & Portability', value: 'Lightweight housing with built-in rechargeable lithium battery backup' },
+      { label: 'Patient Modes & Memory', value: 'Adult, pediatric, and neonatal modes with internal patient trend memory' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
 };
 
 /**

@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 
 // Authentic project photography
-import mulagoHospitalImg from '../assets/new images/mulago hospital.jpg';
+import mulagoHospitalImg from '../assets/mulago hospital.jpg';
 import labsImg from '../assets/medical laboratory.jpg';
 import healthCentresImg from '../assets/who-we-serve-medcare.jpg';
 import ngosImg from '../assets/ngos.jpg';
