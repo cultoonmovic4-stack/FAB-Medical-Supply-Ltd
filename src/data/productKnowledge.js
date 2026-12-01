@@ -4270,6 +4270,1415 @@ const equipmentKnowledge = {
       { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
     ],
   },
+
+  'lead-aprons': {
+    productType: 'CE/ISO Certified Multi-Layer Rubber & Yellow Lead Radiation Apron',
+    application: 'Nuclear Radiation Protection, CT Scan Rooms, X-Ray & Dental Shielding',
+    clinicalUse: 'CT Suites, X-Ray Rooms, Nuclear Medicine, Dental Clinics & C-Arm Theatre',
+    manufacturer: 'CE & ISO Certified Radiation Protection Partners (FAB Verified Supply)',
+    overview:
+      'A certified medical radiation protection apron crafted from high-quality natural rubber and multi-layer yellow lead achieving 98.5% shielding effectiveness with uniform lead distribution. Offered in 0.25mmPb, 0.35mmPb, 0.5mmPb, 0.75mmPb, or custom lead equivalents and sizes from S (900*600mm) to L (1100*600mm) for staff heights of 150–190 cm, backed by CE, ISO, and mill test certification plus full OEM/ODM customization and 3–5 day standard dispatch.',
+    howItWorks:
+      'Multi-layer protective cores of natural rubber compounded with uniformly distributed yellow lead attenuate 98.5% of ionizing scatter photons across the torso, while crisscross shoulder straps and side waist flaps balance garment weight comfortably across sizes tailored to 150–190 cm clinician heights.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Lead Equivalent & Size Selection',
+        desc: 'Choose your required attenuation rating (0.25mmPb, 0.35mmPb, 0.5mmPb, 0.75mmPb, or custom) and garment size from S (900*600mm) to L (1100*600mm) matching staff heights between 150 and 190 cm.',
+      },
+      {
+        num: '02',
+        title: 'Uniform Shielding Donning & Fit',
+        desc: 'Slip on the crisscross shoulder harness and fasten the side waist flaps so the uniform multi-layer natural rubber and yellow lead core covers vital organs across X-ray, CT, nuclear, or dental rooms.',
+      },
+      {
+        num: '03',
+        title: 'Certified Care & Flat/Hanger Storage',
+        desc: 'Wipe clean between cases and hang properly to preserve the multi-layer natural rubber and yellow lead structure without creasing.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'X-Ray & CT Scan Suite Shielding: Providing 98.5% uniform attenuation for radiographers and staff operating CT scan rooms and general X-ray bays.',
+      'Nuclear Radiation Protection: Supporting high-attenuation protocols up to 0.75mmPb for specialized nuclear medicine and radioactive handling environments.',
+      'Dental & Fluoroscopy Imaging: Delivering comfortable, lightweight 0.25mmPb–0.35mmPb protection during dental X-rays and bedside imaging.',
+      'Custom Hospital & OEM Procurement: Fulfilling sample-based OEM/ODM sizing and design adjustments with CE, ISO, and mill test certification within 3–5 days.',
+    ],
+    highlights: [
+      {
+        title: 'High Shield Effectiveness',
+        description:
+          '98.5% shielding effectiveness with uniform lead distribution for maximum protection.',
+      },
+      {
+        title: 'Durable Material Composition',
+        description:
+          'Made of high-quality natural rubber and yellow lead with multi-layer protective material.',
+      },
+      {
+        title: 'Customizable Lead Equivalent',
+        description:
+          'Available in 0.25mmPb, 0.35mmPb, 0.5mmPb, 0.75mmPb, or custom requests.',
+      },
+      {
+        title: 'Versatile Size Options',
+        description:
+          'Sizes available from S (900*600mm) to L (1100*600mm) suitable for heights 150-190cm.',
+      },
+      {
+        title: 'Comprehensive Certifications',
+        description:
+          'Certified by CE and ISO standards with mill test certification supplied.',
+      },
+      {
+        title: 'OEM and ODM Services',
+        description:
+          'Full customization available from samples, designs, or minor adjustments.',
+      },
+      {
+        title: 'Fast Delivery Time',
+        description:
+          'Standard delivery within 3-5 days after payment confirmation.',
+      },
+      {
+        title: 'Multi-Application Usage',
+        description:
+          'Ideal for nuclear radiation protection, CT scan rooms, X-ray, and dental applications.',
+      },
+    ],
+    features: [
+      {
+        title: '98.5% Uniform Shielding',
+        description: 'Evenly distributed multi-layer natural rubber and yellow lead attenuation.',
+        icon: 'shield',
+      },
+      {
+        title: '0.25–0.75mmPb Lead Options',
+        description: 'Available in 0.25mmPb, 0.35mmPb, 0.5mmPb, 0.75mmPb, or custom equivalents.',
+        icon: 'sliders',
+      },
+      {
+        title: 'S–L Ergonomic Sizing',
+        description: '900*600mm (S) to 1100*600mm (L) tailored for 150–190 cm operator heights.',
+        icon: 'maximize',
+      },
+      {
+        title: 'CE, ISO & Mill Certified',
+        description: 'Backed by CE and ISO compliance alongside supplied mill test certification.',
+        icon: 'check',
+      },
+      {
+        title: 'OEM/ODM & 3–5 Day Dispatch',
+        description: 'Sample/design customization with standard 3–5 day delivery after confirmation.',
+        icon: 'clock',
+      },
+    ],
+    specifications: [
+      { label: 'Shielding Effectiveness', value: '98.5% shielding effectiveness with uniform lead distribution' },
+      { label: 'Material Composition', value: 'High-quality natural rubber and yellow lead with multi-layer protective core' },
+      { label: 'Lead Equivalent Options', value: '0.25mmPb, 0.35mmPb, 0.5mmPb, 0.75mmPb, or custom requests' },
+      { label: 'Size Range & Fit', value: 'S (900*600mm) to L (1100*600mm) for heights 150–190 cm' },
+      { label: 'Certifications', value: 'CE and ISO certified with mill test certification supplied' },
+      { label: 'OEM / ODM & Delivery', value: 'Sample/design/minor customization; standard delivery 3–5 days after payment' },
+      { label: 'Applications', value: 'Nuclear radiation protection, CT scan rooms, X-ray, and dental radiography' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  'height-and-weight-scale': {
+    productType: 'Mechanical Column Scale with Rotating BMI Disc & Stadiometer',
+    application: 'Single-Step Weight (160 kg), Height (60–200 cm) & Battery-Free BMI Screening',
+    clinicalUse: 'Outpatient Triage, Nutrition Clinics, Maternity Antenatal, Pediatrics & Wards',
+    manufacturer: 'FAB Medical Clinical Diagnostics Partners',
+    overview:
+      'A heavy-duty mechanical column patient scale rated up to 160 kg (350 lbs) in 500 g (1 lb) graduations with a tilted circular dial and manual zero reset. Unlike ordinary analog scales, it incorporates an internal rotating BMI disc beneath the dial face that pairs weight and height against color-coded nutritional zones, alongside a side-mounted fold-down aluminum stadiometer (60–200 cm), ribbed non-slip low-step steel platform, leveling feet, and integrated rear transport castors.',
+    howItWorks:
+      'Step-on mechanical levers transfer patient load through the upright column to rotate the tilted 160 kg circular dial pointer, while clinicians align patient height from the 60–200 cm telescopic aluminum stadiometer against the internal rotating BMI disc beneath the dial to read color-coded underweight, normal, overweight, and obese classifications with zero batteries.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Leveling, Zero Reset & Safe Step-On',
+        desc: 'Confirm stable floor footing with the adjustable leveling feet, verify the manual reset-to-zero dial pointer, and step the patient onto the low-profile ribbed black rubber steel platform.',
+      },
+      {
+        num: '02',
+        title: 'Single-Step Weight & 60–200 cm Height',
+        desc: 'Read body weight (up to 160 kg / 350 lbs at 500 g / 1 lb graduation) on the tilted dial while raising the fold-down aluminum stadiometer rod (60–200 cm) to measure standing height.',
+      },
+      {
+        num: '03',
+        title: 'Mechanical BMI Disc Alignment & Transport',
+        desc: 'Rotate the internal BMI disc beneath the dial to align measured weight and height for instant color-coded BMI status, then tilt onto the rear transport castors when moving between rooms.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Outpatient Triage & Vitals Intake: Capturing weight, height, and color-coded BMI category in one fast standing check.',
+      'Nutritional & Obesity Clinics: Tracking underweight, normal, overweight, and obese classifications reliably without calculators or batteries.',
+      'Maternity & Pediatric Growth Care: Measuring patients from 60 cm to 200 cm on a stable, low-step non-slip steel platform.',
+      'Multi-Room Ward & Clinic Mobility: Rolling smoothly between consultation bays and wards on built-in rear transport castors.',
+    ],
+    highlights: [
+      {
+        title: 'Mechanical BMI Calculation',
+        description:
+          'Unlike standard analog dial scales, the seca 755 includes an internal rotating BMI disc beneath the dial that aligns weight and height to show color-coded nutritional categories (underweight, normal, overweight, and obese) without power or batteries.',
+      },
+      {
+        title: 'Weight Capacity & Precision',
+        description:
+          'Supports up to 160 kg (350 lbs) with 500 g (1 lb) graduation on a tilted, easy-to-read circular dial and a manual reset-to-zero adjustment.',
+      },
+      {
+        title: 'Integrated Telescopic Stadiometer',
+        description:
+          'Equipped with a side-mounted, fold-down aluminum height rod (typically measuring 60 to 200 cm) so clinicians can record height and weight in a single step.',
+      },
+      {
+        title: 'Low-Profile Non-Slip Platform',
+        description:
+          'Features a wide, low-step steel base covered with a durable, ribbed black rubber mat for safe and stable patient positioning.',
+      },
+      {
+        title: 'Built-In Transport Castors',
+        description:
+          'Fitted with integrated rear wheels and adjustable leveling feet, allowing staff to tilt and roll the unit smoothly between consultation rooms or wards.',
+      },
+    ],
+    features: [
+      {
+        title: 'Internal Rotating BMI Disc',
+        description: 'Color-coded nutritional status disc aligns weight and height without batteries.',
+        icon: 'activity',
+      },
+      {
+        title: '160 kg / 500 g Tilted Dial',
+        description: 'Clear 500 g (1 lb) graduation circular dial with manual reset-to-zero control.',
+        icon: 'eye',
+      },
+      {
+        title: '60–200 cm Aluminum Stadiometer',
+        description: 'Side-mounted fold-down rod combines weight and height measurement in one step.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Low-Step Ribbed Steel Base',
+        description: 'Wide non-slip black rubber mat provides confident footing on a steel platform.',
+        icon: 'shield',
+      },
+      {
+        title: 'Rear Transport Castors',
+        description: 'Built-in wheels and adjustable leveling feet move effortlessly between wards.',
+        icon: 'tool',
+      },
+    ],
+    specifications: [
+      { label: 'BMI Calculation', value: 'Internal rotating mechanical BMI disc with color-coded nutritional zones (no batteries)' },
+      { label: 'Weight Capacity & Graduation', value: '160 kg (350 lbs) with 500 g (1 lb) graduation on tilted circular dial + zero reset' },
+      { label: 'Integrated Stadiometer', value: 'Side-mounted fold-down aluminum height rod (60 to 200 cm)' },
+      { label: 'Platform Construction', value: 'Wide low-profile steel base with durable ribbed black rubber non-slip mat' },
+      { label: 'Mobility & Leveling', value: 'Integrated rear transport castors and adjustable leveling feet' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  'mechanical-scale-dt01': {
+    productType: 'Stainless Steel Mechanical Weighing Scale DT01 (30–300 kg)',
+    application: 'High-Precision Clinic, Commercial & Household Mechanical Weighing',
+    clinicalUse: 'Outpatient Consultation, Hospital Wards, Pharmacies, Supply Rooms & Home Care',
+    manufacturer: 'Global Export Scale Manufacturer Since 2001 (FAB Verified Supply)',
+    overview:
+      'A heavy-duty mechanical weighing scale built with stainless steel and precision mechanical structure supporting a 30–300 kg range with 1 g accuracy for reliable clinic, commercial, and household weighing. Backed by a 1-year warranty with free spare parts and repair, OEM/ODM logo/color/dimension customization (MOQ 3 pcs), sample trial support, 1–15 day lead time, and 2-working-day technical support.',
+    howItWorks:
+      'Precision stainless steel and calibrated mechanical linkages translate applied platform load smoothly across the high-contrast circular dial face across a 30–300 kg weighing range without batteries or mains electricity, maintaining long-term structural stability and mechanical repeatability.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Flat Placement & Custom Zero Setup',
+        desc: 'Set the stainless-steel mechanical platform on a firm, level surface and verify zero pointer alignment before stepping onto the textured anti-slip deck.',
+      },
+      {
+        num: '02',
+        title: 'Balanced Weigh-In (30–300 kg Range)',
+        desc: 'Place the patient or load squarely onto the platform so the durable mechanical structure registers steady, accurate dial readings across the 30–300 kg range with 1 g accuracy.',
+      },
+      {
+        num: '03',
+        title: 'Long-Term Care & Warranty Backing',
+        desc: 'Operate indefinitely without battery replacements, supported by a 1-year mechanical warranty with free spare parts and 2-working-day technical assistance.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Outpatient Clinics & Hospital Wards: Reliable battery-free patient weigh-ins during routine vital signs checks and triage.',
+      'Commercial, Pharmacy & Home Use: Versatile heavy-duty weighing across 30–300 kg for household, dispensary, and institutional supply.',
+      'Branded Clinic & Distributor Procurement: Custom logo printing, color choices, and dimension adjustments starting from an MOQ of 3 pcs with sample support.',
+      'Rapid Institutional Deployment: Fast 1–15 day fulfillment backed by over two decades of global export experience to 120+ countries.',
+    ],
+    highlights: [
+      {
+        title: 'OEM/ODM Customization',
+        description:
+          'Supports custom logo printing, color options, and dimension adjustments with MOQ of 3 pcs.',
+      },
+      {
+        title: '1-Year Warranty',
+        description:
+          "Covers mechanical defects with free spare parts and repair services for the machine's first year.",
+      },
+      {
+        title: 'High Precision',
+        description:
+          'Features 1g accuracy with a weighing range of 30-300kg for reliable household and commercial use.',
+      },
+      {
+        title: 'Durable Material',
+        description:
+          'Constructed with stainless steel and mechanical structure for long-lasting performance.',
+      },
+      {
+        title: 'Fast Delivery',
+        description:
+          'Lead time is approximately 1-15 days depending on order quantity and specific requirements.',
+      },
+      {
+        title: 'Global Export Experience',
+        description:
+          'Exported to over 120 countries since 2001 with exclusive distributors in Africa and other regions.',
+      },
+      {
+        title: 'Free Sample Support',
+        description:
+          'Samples available for free or at a discount price, with customer bearing the freight cost.',
+      },
+      {
+        title: 'Professional Technical Support',
+        description:
+          '2-person service team provides technical assistance and solutions within 2 working days.',
+      },
+    ],
+    features: [
+      {
+        title: '30–300 kg High Precision',
+        description: 'Features 1g accuracy across a 30–300 kg weighing range for home and commercial use.',
+        icon: 'activity',
+      },
+      {
+        title: 'Stainless Steel Durability',
+        description: 'Built with stainless steel and robust mechanical internals for long-term service.',
+        icon: 'shield',
+      },
+      {
+        title: 'OEM/ODM From 3 Pcs',
+        description: 'Custom logo printing, colors, and dimensions supported with an MOQ of 3 pcs.',
+        icon: 'sliders',
+      },
+      {
+        title: '1-Year Warranty & Support',
+        description: 'Free spare parts/repairs in year 1 plus 2-working-day technical support team.',
+        icon: 'tool',
+      },
+      {
+        title: '1–15 Day Global Supply',
+        description: 'Fast 1–15 day lead time backed by exports to 120+ countries since 2001.',
+        icon: 'clock',
+      },
+    ],
+    specifications: [
+      { label: 'Precision & Range', value: '1g accuracy across 30–300kg weighing range (household & commercial)' },
+      { label: 'Construction Material', value: 'Stainless steel with durable mechanical weighing structure' },
+      { label: 'OEM / ODM Options', value: 'Custom logo printing, color options, and dimensions (MOQ 3 pcs)' },
+      { label: 'Warranty Coverage', value: '1-year warranty with free spare parts and repair for mechanical defects' },
+      { label: 'Sample & Lead Time', value: 'Free or discounted sample support (freight by buyer); 1–15 days lead time' },
+      { label: 'Technical Support & Track Record', value: '2-person service team (2 working days response); 120+ countries since 2001' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  'littman-classic-ii': {
+    productType: 'Ultra-Lightweight 118 g Teardrop-Chestpiece Stethoscope',
+    application: 'Blood Pressure, Nursing Ward Rounds & Everyday Adult Auscultation',
+    clinicalUse: 'Nursing Shifts, Outpatient Consultation, Blood Pressure Checks & Wards',
+    manufacturer: 'Diagnostic Acoustic Partner (FAB Verified Supply)',
+    overview:
+      'An ultra-lightweight 118 g (4.2 oz) adult stethoscope built with an ovoid, teardrop-shaped dual-sided metal/resin composite chestpiece shaped to glide cleanly underneath blood pressure cuffs and around surgical dressings. Pairs a tunable diaphragm (light vs. firm contact pressure) and traditional reverse open bell with 28-inch (71 cm) latex-free, phthalate-free next-generation black tubing and snap-tight soft-sealing eartips.',
+    howItWorks:
+      'Acoustic pressure from the teardrop metal/resin composite chestpiece routes through a tunable diaphragm—switching between low frequencies under light touch and high frequencies under firm pressure—or the opposite open bell, traveling along 28-inch (71 cm) latex-free black tubing to snap-tight soft-sealing eartips that seal out ambient ward noise.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Comfort Headset & 118 g Carry Fit',
+        desc: 'Seat the snap-tight soft-sealing eartips comfortably to block room noise while enjoying an ultra-lightweight 118 g build suited for long nursing or ward shifts.',
+      },
+      {
+        num: '02',
+        title: 'Teardrop Cuff & Bandage Access',
+        desc: 'Slide the ovoid teardrop chestpiece smoothly underneath blood pressure cuffs or around post-op bandages and index between the tunable diaphragm or reverse open bell.',
+      },
+      {
+        num: '03',
+        title: 'Pressure Tuning & Wipe Maintenance',
+        desc: 'Vary contact pressure on the tunable diaphragm to hear low- or high-frequency sounds, and wipe the 28-inch (71 cm) latex-free tubing clean between patients.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Manual Blood Pressure Auscultation: Sliding the slim teardrop chestpiece comfortably under sphygmomanometer cuffs for clear Korotkoff detection.',
+      'All-Day Nursing & Ward Shifts: Reducing neck and pocket fatigue with the ultra-lightweight 118 g (4.2 oz) design.',
+      'Bandaged & Post-Surgical Patients: Reaching around surgical dressings to assess lung fields, bowel sounds, and cardiac rhythms.',
+      'Allergy-Safe OPD & Primary Care: Protecting sensitive staff and patients with 28-inch (71 cm) next-generation latex-free and phthalate-free tubing.',
+    ],
+    highlights: [
+      {
+        title: 'Teardrop-Shaped Chestpiece',
+        description:
+          'The ovoid, dual-sided metal/resin composite chestpiece slides easily under blood pressure cuffs and around surgical bandages.',
+      },
+      {
+        title: 'Ultra-Lightweight Build',
+        description:
+          'Weighs just 118 grams (4.2 oz), making it the lightest of all Littmann adult stethoscopes for all-day comfort during nursing shifts or ward rounds.',
+      },
+      {
+        title: 'Tunable Diaphragm & Open Bell',
+        description:
+          'Adjusts between low-frequency (light pressure) and high-frequency (firm pressure) sounds on the diaphragm side, paired with a traditional open bell on the reverse.',
+      },
+      {
+        title: 'Durable Latex-Free Tubing',
+        description:
+          'Features 28-inch (71 cm) next-generation black tubing made without natural rubber latex or phthalate plasticizers.',
+      },
+      {
+        title: 'Soft-Sealing Eartips',
+        description:
+          'Snap-tight eartips conform to the ear canal for an acoustic seal while blocking ambient noise.',
+      },
+    ],
+    features: [
+      {
+        title: 'Teardrop Composite Chestpiece',
+        description: 'Ovoid dual-sided metal/resin chestpiece glides smoothly under BP cuffs and bandages.',
+        icon: 'maximize',
+      },
+      {
+        title: '118 g (4.2 oz) Ultra-Lightweight',
+        description: 'Lightest Littmann adult stethoscope build for effortless all-day nursing shifts.',
+        icon: 'smile',
+      },
+      {
+        title: 'Tunable Diaphragm & Open Bell',
+        description: 'Light vs. firm pressure tunes frequencies on the diaphragm, plus reverse open bell.',
+        icon: 'sliders',
+      },
+      {
+        title: '28-Inch (71 cm) Latex-Free Tubing',
+        description: 'Durable black next-generation tubing free of natural rubber latex and phthalates.',
+        icon: 'shield',
+      },
+      {
+        title: 'Snap-Tight Soft-Sealing Eartips',
+        description: 'Conforms closely to ear canals for an acoustic seal blocking ambient noise.',
+        icon: 'activity',
+      },
+    ],
+    specifications: [
+      { label: 'Chestpiece Design', value: 'Ovoid teardrop-shaped dual-sided metal/resin composite chestpiece' },
+      { label: 'Total Weight', value: '118 grams (4.2 oz) ultra-lightweight adult build' },
+      { label: 'Acoustics', value: 'Tunable diaphragm (light/firm contact pressure) + traditional reverse open bell' },
+      { label: 'Tubing Length & Material', value: '28-inch (71 cm) next-generation black tubing (latex-free & phthalate-free)' },
+      { label: 'Eartips', value: 'Snap-tight soft-sealing noise-isolating eartips' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  'infrared-thermometer': {
+    productType: 'Non-Contact Dual-Mode Infrared Forehead Thermometer',
+    application: 'Sub-Second Non-Contact Fever Triage & Surface Temperature Checks',
+    clinicalUse: 'OPD Intake, Pediatrics, Maternity, Emergency Triage & Home Care',
+    manufacturer: 'FAB Medical Clinical Diagnostics Partners',
+    overview:
+      'A touch-free infrared forehead thermometer measuring emitted thermal energy from 5 to 8 cm in under 1 second to prevent skin contact and cross-contamination. Equipped with a large 3-color backlit fever-alert LCD (green, orange/yellow, and red with audible alarm), Dual Human Body (34.0°C–43.0°C) and Object/Surface (0°C–93°C) modes, 10-reading MEM recall, one-press °C/°F unit toggle, and 2 × AAA battery power with automatic 30-second shutoff.',
+    howItWorks:
+      'A precision infrared optical sensor inside the front tip captures radiant heat emitted from the center of the forehead across a 5–8 cm gap in under 1 second without touching skin. Built-in calibration logic computes human body temperature (34.0°C–43.0°C) or object/surface temperature (0°C–93°C), illuminates the LCD green, orange/yellow, or red with a high-fever beep, logs up to 10 readings in memory, and powers off automatically after 30 seconds idle.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Mode Selection & °C/°F Unit Setup',
+        desc: 'Press Mode to choose Human Body (34.0°C–43.0°C) or Object/Surface (0°C–93°C) mode and press C/F to select Celsius or Fahrenheit.',
+      },
+      {
+        num: '02',
+        title: '5–8 cm Sub-Second Aim & Trigger',
+        desc: 'Point the infrared sensor squarely at the center of the clean forehead (or target bottle/bathwater) from 5 to 8 cm away without touching, then press the trigger for an instant under-1-second reading.',
+      },
+      {
+        num: '03',
+        title: '3-Color Alert, Memory & Auto Power-Off',
+        desc: 'Check green (normal), orange/yellow (mild elevation), or red + audible beep (high fever), press MEM to review up to 10 stored readings, and allow 30-second auto-shutoff to preserve the 2 × AAA batteries.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Infection-Safe OPD & Triage Screening: Taking under-1-second forehead readings at 5–8 cm with zero skin contact to minimize cross-contamination.',
+      'Visual & Audible Fever Grading: Identifying normal, mild elevation, and high-fever patients instantly via green, orange/yellow, and red LCD backlights.',
+      'Maternity, Infant Milk & Bath Checks: Switching to Object/Surface mode (0°C–93°C) to verify baby bottles, bathwater, or clinic surfaces safely.',
+      'Serial Fever Trend Tracking: Recalling up to 10 recent MEM readings across pediatric and ward rounds on long-lasting 2 × AAA power.',
+    ],
+    highlights: [
+      {
+        title: 'Hygienic Non-Contact Measurement',
+        description:
+          'Measures infrared heat emitted from the center of the forehead at a distance of 5 to 8 cm in under 1 second, preventing skin contact and reducing cross-contamination risks.',
+      },
+      {
+        title: '3-Color Backlit Fever Alert',
+        description:
+          'Features a large LCD screen that changes backlight color based on the temperature reading—green for normal, orange/yellow for mild elevation, and red with an audible warning beep for high fever.',
+      },
+      {
+        title: 'Dual Measurement Modes',
+        description:
+          'Toggles easily between Human Body mode (typically 34.0°C – 43.0°C / 93.2°F – 109.4°F) and Object/Surface mode (0°C – 93°C / 32°F – 199.4°F) for checking baby milk bottles, bathwater, or room surfaces.',
+      },
+      {
+        title: 'Memory Recall & Unit Switching',
+        description:
+          'Stores up to 10 previous readings (MEM button) for tracking fever trends and switches between °C and °F (C/F button) with one press.',
+      },
+      {
+        title: 'Battery-Powered Portability',
+        description:
+          'Operates on 2 × AAA batteries with an automatic 30-second power-off feature to conserve battery life.',
+      },
+    ],
+    features: [
+      {
+        title: '5–8 cm Sub-Second Sensing',
+        description: 'Measures forehead infrared heat in under 1 second without skin contact.',
+        icon: 'zap',
+      },
+      {
+        title: '3-Color Fever Backlight + Beep',
+        description: 'Green (normal), orange/yellow (mild elevation), and red + beep (high fever).',
+        icon: 'eye',
+      },
+      {
+        title: 'Body & Object/Surface Modes',
+        description: 'Covers Human Body (34.0°C–43.0°C) and Object/Surface (0°C–93°C) measurements.',
+        icon: 'sliders',
+      },
+      {
+        title: '10-Reading Memory & °C/°F',
+        description: 'MEM recalls up to 10 readings; C/F switches Celsius and Fahrenheit in one press.',
+        icon: 'clock',
+      },
+      {
+        title: '2 × AAA Auto-Shutoff Power',
+        description: 'Portable 2 × AAA battery power with automatic 30-second power-off conservation.',
+        icon: 'battery',
+      },
+    ],
+    specifications: [
+      { label: 'Measurement Distance & Speed', value: 'Non-contact 5 to 8 cm forehead distance in under 1 second' },
+      { label: 'Human Body Range', value: '34.0°C – 43.0°C (93.2°F – 109.4°F)' },
+      { label: 'Object / Surface Range', value: '0°C – 93°C (32°F – 199.4°F) for baby milk bottles, bathwater & surfaces' },
+      { label: 'Fever Alert Display', value: '3-color backlit LCD (green normal, orange/yellow mild elevation, red + beep high fever)' },
+      { label: 'Memory & Units', value: '10-reading MEM recall and one-press °C / °F toggle' },
+      { label: 'Power Source', value: '2 × AAA batteries with automatic 30-second power-off' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  'knee-brace': {
+    productType: 'Elastic Open-Patella Orthopedic & Sports Compression Knee Brace',
+    application: 'Pain Relief, Tendonitis & Arthritis Recovery, and Active Gym Compression',
+    clinicalUse: 'Orthopedics, Physiotherapy, Sports Medicine, Arthritis Management & Fitness Rehab',
+    manufacturer: 'FAB Medical Orthopedic & Rehab Partners',
+    overview:
+      'An elastic orthopedic knee brace engineered to aid pain relief and recovery across runners knee, jumpers knee, arthritis, and tendonitis without restricting natural joint mobility. Built with anti-slip silicone stabilization, an open-patella support ring, and dual hook-and-loop wrap straps to keep firm, steady compression locked in place during gym workouts, squats, weightlifting, yoga, and daily physiotherapy.',
+    howItWorks:
+      'Elastic compression fabric delivers uniform circumferential support across inflamed tendons and sore joint capsules while allowing full natural flexion and extension; integrated anti-slip silicone gripping zones prevent rolling or sliding down the thigh during squats, weightlifting, and active rehabilitation.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Center Open-Patella & Silicone Grip',
+        desc: 'Wrap the brace around the knee with the open-patella ring centered over the kneecap so the anti-slip silicone interior contacts cleanly without bunching.',
+      },
+      {
+        num: '02',
+        title: 'Adjust Elastic Strap Compression',
+        desc: 'Fasten the upper and lower straps to your target support tension—comfortably snug for arthritis or tendonitis relief while letting your knee bend freely.',
+      },
+      {
+        num: '03',
+        title: 'Move Through Rehab or Active Training',
+        desc: 'Walk, stretch, squat, lift weights, or practice yoga with stable, slip-free joint support that maintains recovery compression without hindering movement.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Runners & Jumpers Knee Recovery: Reducing patellar tendon strain and joint soreness after running, jumping, or overuse.',
+      'Arthritis & Tendonitis Pain Relief: Providing soothing therapeutic compression and stability for aching or inflamed knees.',
+      'Squats, Weightlifting & Gym Workouts: Locking stable compression in place with anti-slip silicone during heavy lifts and fitness training.',
+      'Yoga, Physiotherapy & Active Mobility: Supporting controlled flexion and balance with an elastic design that never restricts movement.',
+    ],
+    highlights: [
+      {
+        title: 'Pain Relief',
+        description:
+          'Aid in recovery, runners & jumpers knee, arthritis, tendonitis.',
+      },
+      {
+        title: 'Anti-Slip Silicone',
+        description:
+          'Stable compression during gym time, squats, weightlifting, yoga, fitness.',
+      },
+      {
+        title: 'Unrestricted Elastic Design',
+        description:
+          "Elastic design won't affect your movement.",
+      },
+    ],
+    features: [
+      {
+        title: 'Targeted Recovery & Pain Relief',
+        description: 'Aids recovery from runners & jumpers knee, arthritis, and tendonitis.',
+        icon: 'shield',
+      },
+      {
+        title: 'Anti-Slip Silicone Hold',
+        description: 'Maintains stable compression during gym sessions, squats, weightlifting, yoga, and fitness.',
+        icon: 'check',
+      },
+      {
+        title: 'Freedom-of-Movement Elasticity',
+        description: 'Flexible elastic knit supports the joint without restricting natural knee motion.',
+        icon: 'activity',
+      },
+      {
+        title: 'Open-Patella & Dual Straps',
+        description: 'Customizable hook-and-loop wrap straps paired with kneecap relief opening.',
+        icon: 'sliders',
+      },
+    ],
+    specifications: [
+      { label: 'Pain Relief Indications', value: 'Recovery support, runners & jumpers knee, arthritis, tendonitis' },
+      { label: 'Anti-Slip Stability', value: 'Anti-slip silicone for stable compression during gym, squats, weightlifting, yoga, fitness' },
+      { label: 'Mobility & Fit', value: 'Elastic design that won\'t affect movement; dual wrap straps with open-patella cutout' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  'hospital-mattress-with-mackintosh': {
+    productType: '100% Waterproof PVC/Rexin Mackintosh Hospital Mattress',
+    application: 'Infection-Safe Inpatient Bedding for Crank & Electric Hospital Bed Frames',
+    clinicalUse: 'Inpatient Wards, Maternity Delivery Rooms, ICU, Emergency & Home Nursing',
+    manufacturer: 'FAB Medical Hospital Furniture Partners',
+    overview:
+      'A heavy-duty hospital bed mattress built around a firm high-density polyurethane foam core that resists sagging and pairs smoothly with standard crank or electric hospital bed frames. Fully enclosed in a 100% waterproof PVC/Rexin (faux leather) mackintosh cover with a concealed edge zipper, it seals out blood, urine, sweat, and spills while wiping dry rapidly between patients without machine washing.',
+    howItWorks:
+      'Supportive high-density polyurethane foam contours evenly beneath the patient on flat, manual crank, or electric hospital bed decks without sagging, while the 100% fluid-impervious PVC/Rexin mackintosh shell and concealed full-enclosure zipper prevent liquid absorption so wards disinfect directly with medical-grade wipes.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Zipped Cover & Frame Fitting',
+        desc: 'Confirm the concealed edge zipper encloses the high-density polyurethane foam core snugly, then seat the mattress onto a standard crank or electric hospital bed frame.',
+      },
+      {
+        num: '02',
+        title: '100% Fluid-Impervious Patient Care',
+        desc: 'Deliver even weight distribution during ward, maternity, or recovery care while the heavy-duty PVC/Rexin mackintosh shell blocks blood, urine, sweat, and spills from penetrating.',
+      },
+      {
+        num: '03',
+        title: 'Rapid Wipe-Down & Cover Inspection',
+        desc: 'Disinfect and dry the smooth non-porous surface in minutes using medical-grade wipes (no machine washing required), and unzip the concealed edge track whenever periodic core inspection or cover replacement is needed.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Crank & Electric Hospital Ward Beds: Delivering firm, sag-resistant polyurethane foam support that flexes smoothly with articulated bed decks.',
+      'Maternity & Delivery Rooms: Blocking blood and bodily fluids completely from reaching the inner foam mattress core.',
+      'Fast Emergency & Recovery Turnaround: Enabling quick spray/wipe sanitization and drying between patients without laundry downtime.',
+      'Home Care & Incontinence Nursing: Simplifying daily caregiver hygiene with a durable zipped, wipe-clean PVC/Rexin cover.',
+    ],
+    highlights: [
+      {
+        title: '100% Waterproof Mackintosh Cover',
+        description:
+          'Encased in heavy-duty, fluid-impervious PVC/Rexin (faux leather) material that blocks blood, urine, sweat, and spills from reaching the inner foam core.',
+      },
+      {
+        title: 'Easy Wipe-Down Sanitization',
+        description:
+          'Smooth, non-porous surface allows hospital staff to quickly disinfect and dry the mattress between patients using standard medical-grade wipes or disinfectants—no machine washing required.',
+      },
+      {
+        title: 'High-Density Foam Core',
+        description:
+          'Filled with firm, supportive polyurethane foam that resists sagging, distributes body weight evenly, and pairs well with standard crank or electric hospital bed frames.',
+      },
+      {
+        title: 'Zipped Full-Enclosure Design',
+        description:
+          'Features a concealed zipper along the edge for a snug fit and easy cover inspection or replacement when needed.',
+      },
+    ],
+    features: [
+      {
+        title: '100% Waterproof PVC/Rexin Shell',
+        description: 'Blocks blood, urine, sweat, and spills from soaking into the inner foam core.',
+        icon: 'shield',
+      },
+      {
+        title: 'No-Wash Wipe-Down Hygiene',
+        description: 'Smooth non-porous surface disinfects and dries quickly using standard medical wipes.',
+        icon: 'refresh',
+      },
+      {
+        title: 'High-Density Polyurethane Core',
+        description: 'Resists sagging and distributes patient weight on crank or electric bed frames.',
+        icon: 'activity',
+      },
+      {
+        title: 'Concealed Edge Zipper Enclosure',
+        description: 'Snug full enclosure allowing simple internal inspection or cover replacement.',
+        icon: 'check',
+      },
+    ],
+    specifications: [
+      { label: 'Outer Cover Material', value: '100% waterproof heavy-duty PVC / Rexin (faux leather) mackintosh cover' },
+      { label: 'Inner Core', value: 'Firm, sag-resistant high-density polyurethane foam' },
+      { label: 'Bed Compatibility', value: 'Fits standard manual crank and electric hospital bed frames' },
+      { label: 'Closure & Maintenance', value: 'Concealed edge zipper for snug fit, cover inspection, and easy replacement' },
+      { label: 'Sanitization', value: 'Smooth non-porous surface for medical wipes/disinfectants (no machine washing)' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  'electric-centrifuge': {
+    productType: 'CE Certified Compact Desktop Electric Centrifuge (80-1 Series)',
+    application: 'Hospital, Laboratory, School & Industrial Sample Centrifugation',
+    clinicalUse: 'Hospital Labs, Academic Science Labs, Diagnostic Clinics & Industrial Testing',
+    manufacturer: 'CE Certified Laboratory Equipment Partners (FAB Verified Supply)',
+    overview:
+      'A CE-certified compact desktop electric centrifuge built in a durable space-saving plastic housing powered by an energy-efficient 25W motor on AC 220V 50Hz. Engineered for versatile industry, school, hospital, and laboratory sample separation with adjustable 500–4,000 RPM speed control, 1–60 minute or normally open timing, high-speed capability exceeding 80,000 r/min, and customizable product specifications.',
+    howItWorks:
+      'A low-power 25W electric drive operating on standard AC 220V 50Hz rotates balanced specimen tubes smoothly across an adjustable 500 to 4,000 RPM turn-speed range, separating suspended particles, serum, and cellular sediment under either a 1–60 minute timer or continuous normally open operation inside a compact desktop chassis.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Bench Placement & Tube Balancing',
+        desc: 'Set the compact plastic desktop unit on a level benchtop near an AC 220V 50Hz outlet, load matched sample tubes symmetrically opposite each other, and close the lid.',
+      },
+      {
+        num: '02',
+        title: '500–4,000 RPM & Timer Setup',
+        desc: 'Switch on the illuminated green power control, dial in your 1–60 minute run duration (or select normally open continuous mode), and adjust the turn speed between 500 and 4,000 RPM.',
+      },
+      {
+        num: '03',
+        title: 'Efficient 25W Separation & Harvest',
+        desc: 'Allow the quiet 25W motor to complete separation until timer auto-stop and rotor deceleration before opening the lid to retrieve clear supernatant or serum.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Hospital & Clinical Diagnostics: Routine blood serum, plasma, and urine sediment separation on space-saving laboratory benches.',
+      'School & University Laboratories: Reliable CE-certified centrifugation for teaching chemistry, biology, and medical lab coursework.',
+      'Industrial & Quality Testing Labs: Compact low-energy (25W) separation for suspensions, emulsions, and routine bench assays.',
+      'Custom Institutional Supply: Customizable product naming and specifications tailored to clinic, educational, or institutional orders.',
+    ],
+    highlights: [
+      {
+        title: 'High Speed Performance',
+        description:
+          'Max speed exceeds 80,000 r/min for efficient separation.',
+      },
+      {
+        title: 'Versatile Applications',
+        description:
+          'Suitable for industry, school, hospital, and lab settings.',
+      },
+      {
+        title: 'CE Certified Quality',
+        description:
+          'Meets CE certification standards for safety and reliability.',
+      },
+      {
+        title: 'Customizable Options',
+        description:
+          'Product name and specifications can be customized.',
+      },
+      {
+        title: 'Compact Desktop Design',
+        description:
+          'Space-saving structure made of durable plastic material.',
+      },
+      {
+        title: 'Precise Control Range',
+        description:
+          'Turn speed adjustable from 500 to 4,000 RPM.',
+      },
+      {
+        title: 'Flexible Timing',
+        description:
+          'Timing range of 1-60 minutes or normally open mode.',
+      },
+      {
+        title: 'Low Power Consumption',
+        description:
+          'Motor power is only 25W, operating on AC 220V 50Hz.',
+      },
+    ],
+    features: [
+      {
+        title: '500–4,000 RPM Adjustable Speed',
+        description: 'Precise rotary turn-speed control range from 500 up to 4,000 RPM (max speed >80,000 r/min).',
+        icon: 'sliders',
+      },
+      {
+        title: '1–60 Min or Continuous Timing',
+        description: 'Flexible mechanical timing from 1 to 60 minutes plus normally open mode.',
+        icon: 'clock',
+      },
+      {
+        title: 'Energy-Saving 25W AC Drive',
+        description: 'Low 25W motor power running smoothly on standard AC 220V 50Hz mains.',
+        icon: 'zap',
+      },
+      {
+        title: 'CE Certified & Customizable',
+        description: 'CE-certified reliability with customizable product name and specifications.',
+        icon: 'shield',
+      },
+      {
+        title: 'Space-Saving Plastic Chassis',
+        description: 'Compact desktop footprint crafted from durable plastic for schools, labs, and hospitals.',
+        icon: 'maximize',
+      },
+    ],
+    specifications: [
+      { label: 'Max Speed & Turn Range', value: 'Max speed exceeds 80,000 r/min; turn speed adjustable 500–4,000 RPM' },
+      { label: 'Timing Control', value: '1–60 minutes or normally open continuous mode' },
+      { label: 'Power & Electrical', value: '25W motor power, AC 220V 50Hz' },
+      { label: 'Structure & Material', value: 'Compact space-saving desktop housing made of durable plastic' },
+      { label: 'Certification & Customization', value: 'CE certified; customizable product name and specifications' },
+      { label: 'Applications', value: 'Suitable for industry, school, hospital, and laboratory settings' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  'electric-lab-centrifuge-80-2': {
+    productType: 'CE/ISO Certified Compact Vertical Low-Speed Centrifuge (80-2, 12-Tube)',
+    application: 'Layered Solution Separation for Hospital, School, Industry & Lab Samples',
+    clinicalUse: 'Hospital Central Labs, Hematology, Schools, Blood Banks & Industrial Labs',
+    manufacturer: 'CE & ISO Certified OEM/ODM Lab Equipment Partners (FAB Verified Supply)',
+    overview:
+      'A CE and ISO certified Model 80-2 12-tube electric laboratory centrifuge housed in a space-saving vertical desktop cabinet measuring 33*28*27cm. Engineered as a dependable low-speed centrifuge up to 4000 R/Min for clean layered separation across industry, school, hospital, and laboratory settings, supported by a 1-year warranty, online technical support, and full OEM/ODM customization (weight, layout forms, and dimensions).',
+    howItWorks:
+      'Seated inside its compact 33*28*27cm vertical desktop housing, the 12-tube rotor accelerates smoothly up to 4000 R/Min under slanted front TIME and SPEED control dials, applying controlled low-speed centrifugal force that settles denser components cleanly by layers without disrupting delicate sample fractions.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Compact Bench & Balanced Tube Setup',
+        desc: 'Position the space-saving 33*28*27cm unit on a level laboratory benchtop, balance paired sample tubes across the 12-place rotor, and close the hinged protective lid.',
+      },
+      {
+        num: '02',
+        title: 'Low-Speed & Timer Selection (Up to 4000 R/Min)',
+        desc: 'Switch on the illuminated green power rocker and set run time and separation speed up to 4000 R/Min on the slanted front panel to separate solutions by layers.',
+      },
+      {
+        num: '03',
+        title: 'Clean Layer Harvest & Technical Support',
+        desc: 'Allow the rotor to decelerate completely before lifting out separated tubes, backed by a 12-month warranty and online technical support.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Hospital Serum & Plasma Layering: Clean low-speed (up to 4000 R/Min) layered separation of blood tubes across 12-tube hospital batches.',
+      'School & Academic Science Labs: Space-saving 33*28*27cm vertical desktop unit ideal for biology, chemistry, and medical training.',
+      'Industrial & Quality Control Solutions: Separating suspended solids and immiscible layers cleanly across industrial laboratory protocols.',
+      'OEM/ODM & Tailored Lab Supply: Custom weight, layout forms, and dimensional builds backed by CE/ISO compliance and 1-year warranty.',
+    ],
+    highlights: [
+      {
+        title: 'Customized Options',
+        description:
+          'Supports customized weight, layout forms, and dimensions to meet specific needs.',
+      },
+      {
+        title: 'CE and ISO Certified',
+        description:
+          'Meets international safety and quality standards with CE and ISO certifications.',
+      },
+      {
+        title: 'Online Technical Support',
+        description:
+          'Provides professional online technical support for troubleshooting and assistance.',
+      },
+      {
+        title: '1-Year Warranty',
+        description:
+          'Comes with a 12-month warranty covering product quality and performance.',
+      },
+      {
+        title: 'Versatile Applications',
+        description:
+          'Suitable for industry, school, hospital, and lab environments for various substances.',
+      },
+      {
+        title: 'Compact Desktop Design',
+        description:
+          'Space-saving vertical type structure with dimensions of 33*28*27cm.',
+      },
+      {
+        title: 'Low Speed Centrifuge',
+        description:
+          'Max speed of 4000 R/Min ideal for separating substances in solution by layers.',
+      },
+      {
+        title: 'OEM and ODM Accepted',
+        description:
+          'Manufacturer accepts OEM and ODM orders for tailored production solutions.',
+      },
+    ],
+    features: [
+      {
+        title: 'Up to 4000 R/Min Low-Speed Control',
+        description: 'Ideal for gentle, clean separation of substances in solution by layers (12 tubes).',
+        icon: 'sliders',
+      },
+      {
+        title: 'Compact 33*28*27cm Vertical Build',
+        description: 'Space-saving vertical desktop design suited to hospitals, schools, and labs.',
+        icon: 'maximize',
+      },
+      {
+        title: 'CE & ISO Certified Quality',
+        description: 'Certified to international CE and ISO safety and performance benchmarks.',
+        icon: 'shield',
+      },
+      {
+        title: '1-Year Warranty & Online Support',
+        description: '12-month warranty backed by professional online technical troubleshooting.',
+        icon: 'tool',
+      },
+      {
+        title: 'Custom Weight, Layout & OEM/ODM',
+        description: 'Tailored weight, layout forms, dimensions, and full OEM/ODM order support.',
+        icon: 'check',
+      },
+    ],
+    specifications: [
+      { label: 'Model & Capacity', value: '80-2 Low Speed Centrifuge (12-tube rotor, up to 4000 R/Min)' },
+      { label: 'Dimensions & Structure', value: 'Compact vertical desktop structure: 33*28*27cm' },
+      { label: 'Certifications', value: 'CE and ISO certified' },
+      { label: 'Customization & OEM/ODM', value: 'Custom weight, layout forms, and dimensions; OEM and ODM accepted' },
+      { label: 'Warranty & Technical Support', value: '1-year (12-month) warranty with professional online technical support' },
+      { label: 'Applications', value: 'Industry, school, hospital, and lab separation of substances in solution by layers' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  'hb-meter': {
+    productType: '15-Second Micro-Volume Portable Hemoglobin Meter (10 µL)',
+    application: 'Rapid 15-Second Point-of-Care Hemoglobin (g/dL) & Hematocrit (HCT %) Screening',
+    clinicalUse: 'Antenatal Clinics, Blood Banks, Pediatrics, OPD Anemia Triage & Outreach Labs',
+    manufacturer: 'ACON / Mission® OEM-Capable Partner (FAB Verified Supply)',
+    overview:
+      'A portable handheld hemoglobin testing meter delivering quantitative hemoglobin (g/dL) and calculated hematocrit (HCT %) results in just 15 seconds from a minimal 10 µL blood drop. Supported by OEM/ODM custom logo and brand options alongside overseas engineer service availability for institutional and clinic deployments.',
+    howItWorks:
+      'A 10 µL whole-blood micro-sample transfers cleanly onto the optical Mission® Hb strip holder, where dry chemistry reaction and reflectance photometry quantify hemoglobin (g/dL) and hematocrit (HCT %) onto the high-contrast LCD in just 15 seconds.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Strip Insertion & Code Check',
+        desc: 'Confirm the lot code chip and slide a fresh hemoglobin test strip smoothly into the blue front strip channel.',
+      },
+      {
+        num: '02',
+        title: 'Low-Volume 10 µL Blood Application',
+        desc: 'Apply a tiny 10 µL (10UL) drop of whole blood onto the test zone using a capillary transfer tube for comfortable fingerstick sampling.',
+      },
+      {
+        num: '03',
+        title: '15-Second Digital Readout & Recall',
+        desc: 'View accurate hemoglobin (g/dL) and hematocrit (HCT %) numbers within 15 seconds and browse stored records via the MEM buttons.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Antenatal & Maternity Anemia Screening: Checking maternal hemoglobin in 15 seconds using only 10 µL of fingerstick blood.',
+      'Blood Bank Pre-Donation Checks: Screening donor hemoglobin levels rapidly before blood collection drives.',
+      'Pediatric & Malnourished Child Triage: Minimizing patient discomfort in infants and children via ultra-low 10 µL sample volume.',
+      'OEM Clinics & Supported Deployments: Custom logo/brand OEM/ODM supply backed by overseas engineer servicing support.',
+    ],
+    highlights: [
+      {
+        title: '15s Quick Test',
+        description:
+          'Fast hemoglobin testing with a test time of only 15 seconds.',
+      },
+      {
+        title: 'Low Sample Volume',
+        description:
+          'Requires only 10UL of sample volume for accurate results.',
+      },
+      {
+        title: 'OEM/ODM Service',
+        description:
+          'Most products support OEM or ODM with your logo and brand.',
+      },
+      {
+        title: 'Overseas Engineer Support',
+        description:
+          'Engineers available to service machinery overseas.',
+      },
+    ],
+    features: [
+      {
+        title: '15-Second Rapid Result',
+        description: 'Fast hemoglobin testing completing in only 15 seconds at the bedside.',
+        icon: 'clock',
+      },
+      {
+        title: '10 µL Micro Sample Volume',
+        description: 'Requires only 10UL of blood for comfortable, accurate fingerstick readings.',
+        icon: 'activity',
+      },
+      {
+        title: 'OEM / ODM Brand Support',
+        description: 'Supports OEM or ODM customization with your institutional logo and branding.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Overseas Engineer Servicing',
+        description: 'Engineers available to service and support equipment overseas.',
+        icon: 'tool',
+      },
+    ],
+    specifications: [
+      { label: 'Test Speed', value: '15 seconds quick hemoglobin test time' },
+      { label: 'Required Sample Volume', value: 'Only 10UL (10 µL) whole blood sample for accurate results' },
+      { label: 'Measured Display', value: 'Digital LCD reporting Hb (g/dL) & HCT (%) with MEM recall' },
+      { label: 'OEM / ODM Service', value: 'Supports OEM or ODM customization with your logo and brand' },
+      { label: 'After-Sales Engineering', value: 'Engineers available to service machinery overseas' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  'hb-meter-strips': {
+    productType: 'Mission Hb / Mission Plus Hb Dry-Chemistry Test Strips (50 Tests)',
+    application: 'Whole-Blood Hemoglobin (4.0–25.6 g/dL) & Hematocrit (13%–75%) Consumables',
+    clinicalUse: 'Antenatal Clinics, Blood Banks, OPD Anemia Triage & Mission Hb Analyzers',
+    manufacturer: 'ACON Laboratories / Mission® (FAB Verified Supply)',
+    overview:
+      'Complete 50-test kit of Mission® Hb Hemoglobin Test Strips (2 canisters of 25 strips) bundled with 50 capillary transfer tubes (10 µL), 1 batch-specific code chip, and 1 package insert. Engineered for Mission Hb and Mission Plus Hb analyzers using reflectance photometry to quantify 4.0–25.6 g/dL hemoglobin (4.5–25.6 g/dL per firmware) and 13%–75% hematocrit in under 15 seconds from 10 µL capillary or venous whole blood, with 2-year unopened / 3-month opened shelf stability at 2°C–30°C.',
+    howItWorks:
+      'Inserting the batch-specific code chip calibrates Mission Hb or Mission Plus Hb analyzers to the optical reagent lot before testing; applying a 10 µL capillary or venous whole-blood drop via the included transfer tube initiates a rapid dry-reagent color change read via reflectance photometry in under 15 seconds across 4.0–25.6 g/dL Hb and 13%–75% Hct.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Batch Code Chip Calibration',
+        desc: 'Insert the included batch-specific code chip into your Mission Hb or Mission Plus Hb meter to calibrate automatically to the new strip lot.',
+      },
+      {
+        num: '02',
+        title: '10 µL Capillary or Venous Application',
+        desc: 'Collect a single 10 µL drop of fingerstick capillary or venous whole blood with an included capillary transfer tube and apply it onto a fresh strip, then recap the 25-strip canister tightly.',
+      },
+      {
+        num: '03',
+        title: 'Under-15s Readout & 2°C–30°C Storage',
+        desc: 'Read quantitative Hb (4.0–25.6 g/dL) and Hct (13%–75%) within 15 seconds, storing remaining sealed strips at 2°C–30°C (never refrigerated or frozen; use opened canisters within 3 months).',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Mission Hb & Mission Plus Hb Testing: Direct factory-calibrated strip and code-chip consumables matched to Mission Hb meters.',
+      'Rapid Anemia & Severe Low-Hb Screening: Quantifying hemoglobin across 4.0–25.6 g/dL and hematocrit 13%–75% in under 15 seconds.',
+      'Antenatal, Pediatric & Venous Phlebotomy: Accepting either 10 µL fingerstick capillary blood or venous whole blood with included transfer tubes.',
+      'Ambient 2°C–30°C Clinic Supply: Carrying a 2-year unopened shelf life and 3-month post-opening window without cold-chain refrigeration.',
+    ],
+    highlights: [
+      {
+        title: 'Box Contents',
+        description:
+          'Includes 50 test strips (typically sealed in 2 canisters of 25), 50 capillary transfer tubes (10 µL), 1 code chip, and 1 package insert.',
+      },
+      {
+        title: 'Rapid Results & Small Sample Volume',
+        description:
+          'Delivers quantitative hemoglobin (Hb) and calculated hematocrit (Hct) readings in under 15 seconds from a single 10 µL drop of capillary (fingerstick) or venous whole blood.',
+      },
+      {
+        title: 'Wide Measuring Range',
+        description:
+          'Measures hemoglobin from 4.0 to 25.6 g/dL (or 4.5 to 25.6 g/dL depending on meter firmware) and calculates hematocrit from 13% to 75% using reflectance photometry.',
+      },
+      {
+        title: 'Meter Compatibility & Calibration',
+        description:
+          'Compatible with Mission Hb and Mission Plus Hb hemoglobin meters; includes a batch-specific code chip that automatically calibrates the meter when inserted.',
+      },
+      {
+        title: 'Storage & Shelf Life',
+        description:
+          'Store tightly capped at 2°C – 30°C (do not refrigerate or freeze); unopened canisters carry a 2-year shelf life, while opened canisters must be used within 3 months.',
+      },
+    ],
+    features: [
+      {
+        title: '50 Strips + 50 × 10 µL Tubes',
+        description: 'Complete 2×25 canister pack with 50 capillary transfer tubes, 1 code chip, and insert.',
+        icon: 'check',
+      },
+      {
+        title: 'Under 15s Hb & Hct Output',
+        description: 'Reflectance photometry reports Hb (g/dL) and Hct (%) from 10 µL whole blood.',
+        icon: 'clock',
+      },
+      {
+        title: 'Wide 4.0–25.6 g/dL Range',
+        description: 'Measures Hb 4.0–25.6 g/dL (4.5–25.6 g/dL per firmware) and Hct 13%–75%.',
+        icon: 'activity',
+      },
+      {
+        title: 'Auto Batch Code Calibration',
+        description: 'Fits Mission Hb and Mission Plus Hb meters using the included batch code chip.',
+        icon: 'sliders',
+      },
+      {
+        title: '2-Year Sealed / 3-Month Open Life',
+        description: 'Stores tightly capped at 2°C–30°C without refrigeration or freezing.',
+        icon: 'shield',
+      },
+    ],
+    specifications: [
+      { label: 'Box Contents', value: '50 test strips (2 canisters of 25), 50 × 10 µL capillary transfer tubes, 1 code chip, 1 insert' },
+      { label: 'Sample & Test Time', value: '10 µL capillary (fingerstick) or venous whole blood; results in under 15 seconds' },
+      { label: 'Measuring Range', value: 'Hb: 4.0–25.6 g/dL (4.5–25.6 g/dL per firmware); Hct: 13%–75% (reflectance photometry)' },
+      { label: 'Compatible Analyzers', value: 'Mission Hb & Mission Plus Hb meters (auto calibration via batch code chip)' },
+      { label: 'Storage & Shelf Life', value: '2°C–30°C tightly capped (no freeze/fridge); 2-year unopened, 3 months once opened' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  'lab-coat': {
+    productType: 'Anti-Static, Breathable Extreme-Stretch Medical & Laboratory Coat',
+    application: 'Hospital, Laboratory, Pharmacy & Institutional Apparel (XS–5XL, OEM/Pantone)',
+    clinicalUse: 'Diagnostic Laboratories, Hospital Wards, Pharmacies, Research & Universities',
+    manufacturer: '15+ Year Global Export Medical Apparel Partner (FAB Verified Supply)',
+    overview:
+      'A comfortable, high-mobility clinical and laboratory coat crafted from 100% polyester or custom fabric engineered with extreme stretch, anti-pilling, breathable, sustainable, and anti-static properties. Available across sizes XS to 5XL with Pantone color and print customization from a low 100-set custom MOQ, 5–7 working-day sample turnaround, and flexible polybag/60pcs carton export packaging.',
+    howItWorks:
+      'Breathable, anti-pilling, anti-static extreme-stretch polyester fabric drapes cleanly with notched lapel collar, 4-button front closure, and multi-pocket storage over clinical attire—flexing freely during lab bench work and ward rounds while shielding clothing and minimizing static buildup near sensitive analyzers.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Size Selection & Pantone Specification',
+        desc: 'Choose fitted multi-size runs from XS to 5XL (or custom tailoring) and verify Pantone colors, custom prints, or institutional branding via 5–7 workday sample delivery.',
+      },
+      {
+        num: '02',
+        title: 'Breathable, Anti-Static Shift Wear',
+        desc: 'Button the 4-button front over scrubs or uniform; extreme-stretch breathable weave moves naturally during lab bench work while anti-static finish suits instrument rooms.',
+      },
+      {
+        num: '03',
+        title: 'Anti-Pilling Durability & Bulk Supply',
+        desc: 'Launder repeatedly with anti-pilling resilience, supported by flexible 1pc/polybag or 60pcs/carton packaging from an MOQ of 100 customized sets.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Clinical & Diagnostic Laboratories: Anti-static, breathable protection for laboratory technicians operating near hematology and chemistry analyzers.',
+      'Doctor, Nurse & Ward Rounds: Comfortable extreme-stretch mobility from XS to 5XL with deep chest and hip pockets.',
+      'Branded Hospital & College Uniforms: Custom Pantone colors, prints, and institutional logos starting from an MOQ of only 100 sets.',
+      'Wholesale & NGO Uniform Procurement: Proven 15+ year export quality supplied in 1pc/polybag or 60pcs/carton bulk configurations.',
+    ],
+    highlights: [
+      {
+        title: 'Extreme Stretch Fabric',
+        description:
+          'Made with 100% polyester or custom fabric offering extreme stretch and comfort.',
+      },
+      {
+        title: 'Customizable Size',
+        description:
+          'Available in multi-size options from XS to 5XL or fully customized to fit.',
+      },
+      {
+        title: 'Custom Color & Print',
+        description:
+          'Various colors and prints available, customizable to specific Pantone shades.',
+      },
+      {
+        title: 'Quick Sample Delivery',
+        description:
+          'Sample orders supported with a lead time of 5-7 working days.',
+      },
+      {
+        title: 'Low MOQ for Custom',
+        description:
+          'Minimum order quantity is only 100 sets for customized lab coats.',
+      },
+      {
+        title: 'Functional Features',
+        description:
+          'Features include anti-pilling, breathable, sustainable, and anti-static properties.',
+      },
+      {
+        title: 'Flexible Packaging',
+        description:
+          'Packed as 1pc/polybag or 60pcs/carton, or customized per client requirements.',
+      },
+      {
+        title: 'Global Export Experience',
+        description:
+          'Over 15 years of experience exporting to America, Europe, and Oceania.',
+      },
+    ],
+    features: [
+      {
+        title: 'Extreme Stretch & Comfort',
+        description: '100% polyester or custom fabric providing flexible movement across shifts.',
+        icon: 'activity',
+      },
+      {
+        title: 'Anti-Pilling, Breathable & Anti-Static',
+        description: 'Functional sustainable textile resisting pilling and static in instrument labs.',
+        icon: 'shield',
+      },
+      {
+        title: 'XS–5XL & Custom Pantone Colors',
+        description: 'Full XS–5XL sizing with Pantone shade and custom print options (MOQ 100 sets).',
+        icon: 'sliders',
+      },
+      {
+        title: '5–7 Workday Sample Turnaround',
+        description: 'Rapid sample evaluation supported before bulk uniform production.',
+        icon: 'clock',
+      },
+      {
+        title: 'Flexible Export Packaging',
+        description: '1pc/polybag or 60pcs/carton packaging backed by 15+ years global export experience.',
+        icon: 'check',
+      },
+    ],
+    specifications: [
+      { label: 'Fabric & Stretch', value: '100% polyester or custom fabric with extreme stretch and comfort' },
+      { label: 'Performance Properties', value: 'Anti-pilling, breathable, sustainable, and anti-static' },
+      { label: 'Size Range', value: 'XS to 5XL multi-size options or fully customized fit' },
+      { label: 'Colors, Prints & MOQ', value: 'Custom prints and Pantone shades; custom MOQ only 100 sets' },
+      { label: 'Samples & Packaging', value: 'Samples in 5–7 working days; 1pc/polybag, 60pcs/carton, or custom packaging' },
+      { label: 'Export Track Record', value: 'Over 15 years exporting to America, Europe, and Oceania' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  'kidney-dishes': {
+    productType: 'CE/FDA/ISO13485 Deep Stainless Steel 304 Kidney Dishes',
+    application: 'Sterile Surgical Dressings, Irrigation Catching & Medical Waste Containment',
+    clinicalUse: 'Operating Theatres, Surgical Dressing Trolleys, OPD, Maternity & Wards',
+    manufacturer: 'CE, FDA & ISO13485 Certified Surgical Ware Partner (FAB Verified Supply)',
+    overview:
+      'A certified deep-model kidney basin crafted from high-quality Stainless Steel 304 with a smooth mirror-polished finish for effortless cleaning and clinical durability. Complying with CE, FDA, and ISO13485 medical device standards and fully autoclavable for safe sterile reuse, it is offered across L (22.5cm), M (21cm), and S (19.5cm) sizes to contain dressings, swabs, irrigating fluids, and clinical waste cleanly.',
+    howItWorks:
+      'The deep crescent kidney contour fits flush against a limb, cheek, or sterile dressing field to hold soiled swabs, irrigating saline, or sterile instruments without spilling, while corrosion-resistant Stainless Steel 304 and its mirror-polished surface withstand repeated steam autoclave cycles cleanly.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Size Selection & Autoclave Cycle',
+        desc: 'Select S (19.5cm), M (21cm), or L (22.5cm) matching your procedure kit and sterilize in a steam autoclave ahead of sterile theatre or ward dressing tasks.',
+      },
+      {
+        num: '02',
+        title: 'Contoured Deep-Basin Containment',
+        desc: 'Position the curved kidney rim comfortably beside the treatment site so the deep Stainless Steel 304 cavity captures soiled dressings, swabs, and irrigation fluids safely.',
+      },
+      {
+        num: '03',
+        title: 'Mirror-Finish Wash & Reuse',
+        desc: 'Discard medical waste, rinse clean effortlessly thanks to the smooth mirror finish, and return the Stainless Steel 304 basin through standard CE/ISO13485 autoclave reprocessing.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Surgical & Ward Wound Dressing: Holding sterile swabs and securely containing soiled dressings inside the deep Stainless Steel 304 basin.',
+      'Ear, Dental & Wound Irrigation: Nestling flush against body contours in S (19.5cm), M (21cm), or L (22.5cm) sizes to catch rinsing solutions cleanly.',
+      'Operating Theatre & Delivery Trays: Receiving small sterile instruments, sutures, sponges, and specimens during sterile procedures.',
+      'Sterile Autoclave Reuse Programs: Meeting CE, FDA, and ISO13485 device reliability across high-turnover hospital sterilization departments.',
+    ],
+    highlights: [
+      {
+        title: 'Medical Grade Material',
+        description:
+          'Made of high-quality Stainless Steel 304, ensuring durability and clinical safety.',
+      },
+      {
+        title: 'Autoclavable Design',
+        description:
+          'Fully autoclavable for effective sterilization and safe reuse in medical settings.',
+      },
+      {
+        title: 'Certified Quality',
+        description:
+          'Complies with CE, FDA, and ISO13485 standards for medical device reliability.',
+      },
+      {
+        title: 'Deep Model Structure',
+        description:
+          'Deep kidney-shaped design effectively contains soiled dressings and medical waste.',
+      },
+      {
+        title: 'Mirror Finish',
+        description:
+          'Polished mirror finish surface for easy cleaning and professional appearance.',
+      },
+      {
+        title: 'Multi-Size Options',
+        description:
+          'Available in L (22.5cm), M (21cm), and S (19.5cm) sizes to fit various needs.',
+      },
+    ],
+    features: [
+      {
+        title: 'Stainless Steel 304 Build',
+        description: 'Medical-grade Stainless Steel 304 ensures corrosion resistance and longevity.',
+        icon: 'shield',
+      },
+      {
+        title: 'Autoclavable & Mirror Polished',
+        description: 'Mirror finish rinses clean easily and endures repeated steam autoclaving.',
+        icon: 'refresh',
+      },
+      {
+        title: 'Deep Kidney Containment',
+        description: 'Deep basin shape holds soiled dressings, fluids, and waste without spilling.',
+        icon: 'maximize',
+      },
+      {
+        title: 'S (19.5cm), M (21cm) & L (22.5cm)',
+        description: 'Three graduated lengths suit outpatient dressings through major theatre trays.',
+        icon: 'sliders',
+      },
+      {
+        title: 'CE, FDA & ISO13485 Compliant',
+        description: 'Certified medical device reliability across surgical and clinical wards.',
+        icon: 'check',
+      },
+    ],
+    specifications: [
+      { label: 'Material Grade', value: 'Medical-grade Stainless Steel 304 with polished mirror finish' },
+      { label: 'Available Sizes', value: 'S (19.5cm), M (21cm), and L (22.5cm) deep kidney-shaped models' },
+      { label: 'Sterilization', value: 'Fully autoclavable for effective sterilization and safe reuse' },
+      { label: 'Certifications', value: 'CE, FDA, and ISO13485 compliant' },
+      { label: 'Design Function', value: 'Deep basin geometry containing soiled dressings, fluids, and medical waste' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  'medical-crocs': {
+    productType: 'Premium EVA Shock-Absorbing Anti-Slip Clogs (Sizes 36–45)',
+    application: 'Hospital, Theatre, Indoor/Bathroom, Poolside & All-Day Comfort Footwear',
+    clinicalUse: 'Operating Theatres, Nursing Shifts, Patient Care, Bathroom & Leisure Wear',
+    manufacturer: 'OEM-Capable EVA Footwear Factory (FAB Verified Supply)',
+    overview:
+      'Versatile waterproof EVA clogs molded with a chunky comfort sole and ergonomic shock-absorbing footbed engineered to cushion the plantar fascia and prevent foot fatigue during all-day standing. Built from durable, odor-resistant, quick-drying EVA that resists cracking and peeling over a textured anti-slip outsole across EUR/US/UK sizes 36–45, with full OEM customization for logos (imprint, embroidery, label), colors, and materials.',
+    howItWorks:
+      'Thick closed-cell EVA compresses gently beneath heel and forefoot strike to dampen joint impact and relieve plantar fascia strain, while multi-directional outsole treading channels moisture away for wet-and-dry traction and waterproof EVA rinses and dries rapidly after exposure.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Size Selection & Strap Setup (36–45)',
+        desc: 'Select the right fit across sizes 36–45 (covering EUR, US, and UK standards) and position the heel strap behind the ankle for active theatre shifts or forward for quick slip-on wear.',
+      },
+      {
+        num: '02',
+        title: 'Shock-Absorbing Cushioned Support',
+        desc: 'Walk comfortably through hospital wards, bathrooms, wet decks, or indoor suites on the chunky EVA sole and ergonomic footbed designed to ease plantar fascia stress.',
+      },
+      {
+        num: '03',
+        title: 'Quick-Dry Waterproof Rinse & Care',
+        desc: 'Wash dirt or spills right off the waterproof, odor-resistant EVA surface—built to withstand cracking and peeling—and wipe dry in moments.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Theatre, Ward & Standing Shifts: Preventing plantar fascia stress and foot fatigue with a chunky cushioned EVA sole.',
+      'Wet-Floor, Shower & Poolside Traction: Gripping wet tiles, bathrooms, and pool decks safely via the textured anti-slip outsole.',
+      'Indoor Recovery & Patient Comfort: Quick-drying, odor-resistant slip-on footwear for indoor rooms, patient suites, and leisure wear.',
+      'OEM Uniform & Branded Footwear: Custom factory runs in sizes 36–45 supporting custom imprints, embroidery, labels, colors, and materials.',
+    ],
+    highlights: [
+      {
+        title: 'Chunky Comfort Sole',
+        description:
+          'Thick EVA sole provides exceptional cushioning and shock absorption for all-day wear.',
+      },
+      {
+        title: 'Anti-Slip Design',
+        description:
+          'Textured outsole delivers superior traction on wet and dry surfaces like pool decks.',
+      },
+      {
+        title: 'Premium EVA Material',
+        description:
+          'Waterproof, quick-drying, odor-resistant, and durable against cracking and peeling.',
+      },
+      {
+        title: 'Customizable Logo',
+        description:
+          'Supports imprint, embroidery, or label customization per customer request.',
+      },
+      {
+        title: 'Versatile Usage',
+        description:
+          'Ideal for indoor slippers, bathroom slides, poolside wear, and outdoor leisure.',
+      },
+      {
+        title: 'Shock-Absorbing Footbed',
+        description:
+          'Ergonomic design reduces stress on plantar fascia and prevents foot fatigue.',
+      },
+      {
+        title: 'OEM Order Accepted',
+        description:
+          'Factory offers full OEM customization for logo, color, and material options.',
+      },
+      {
+        title: 'Wide Size Range',
+        description:
+          'Available in sizes 36-45 covering EUR, US, and UK standard measurements.',
+      },
+    ],
+    features: [
+      {
+        title: 'Chunky Cushion & Plantar Support',
+        description: 'Thick EVA sole and ergonomic footbed cushion impact and reduce foot fatigue.',
+        icon: 'smile',
+      },
+      {
+        title: 'Wet & Dry Anti-Slip Outsole',
+        description: 'Textured outsole delivers dependable grip on wet hospital tiles and pool decks.',
+        icon: 'shield',
+      },
+      {
+        title: 'Waterproof, Odor-Resistant EVA',
+        description: 'Quick-drying EVA body resists cracking, peeling, and odor retention.',
+        icon: 'refresh',
+      },
+      {
+        title: 'Wide Size Run (36–45)',
+        description: 'Covers sizes 36–45 across EUR, US, and UK standard footwear measurements.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Full OEM Logo, Color & Material',
+        description: 'Supports imprint, embroidery, or label branding plus custom color and material runs.',
+        icon: 'sliders',
+      },
+    ],
+    specifications: [
+      { label: 'Material', value: 'Premium waterproof, quick-drying, odor-resistant EVA (crack & peel resistant)' },
+      { label: 'Sole & Footbed', value: 'Chunky shock-absorbing EVA sole + ergonomic plantar-relief footbed + anti-slip outsole' },
+      { label: 'Size Range', value: 'Sizes 36–45 covering EUR, US, and UK standard measurements' },
+      { label: 'OEM & Logo Options', value: 'Imprint, embroidery, or label logo; custom colors and material OEM orders accepted' },
+      { label: 'Versatile Applications', value: 'Hospital/theatre duty, indoor slippers, bathroom slides, poolside, and leisure wear' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
 };
 
 /**

@@ -59,6 +59,22 @@ import ivStandImg from '../assets/products/iv_stand_infusion_mobile.webp';
 import firstAidBoxSafetyBoxImg from '../assets/products/first_aid_box_safety_box.webp';
 import safetyPinsImg from '../assets/products/safety_pins_medical.webp';
 
+// Authentic Client-Supplied Photography - Batch 4
+import centrifuge801ElectricImg from '../assets/products/centrifuge_80_1_electric.webp';
+import centrifuge802LabImg from '../assets/products/centrifuge_80_2_lab.webp';
+import scaleHeightAndWeightImg from '../assets/products/scale_height_and_weight.webp';
+import scaleMechanicalDt01Img from '../assets/products/scale_mechanical_dt01.webp';
+import hbMeterImg from '../assets/products/hb_meter_hemoglobin.webp';
+import hbMeterStripsImg from '../assets/products/hb_meter_strips.webp';
+import stethoscopeLittmanClassicIiImg from '../assets/products/stethoscope_littman_classic_ii.webp';
+import thermometerInfraredSingleImg from '../assets/products/thermometer_infrared_single.webp';
+import leadApronImg from '../assets/products/lead_apron_radiation.webp';
+import labCoatImg from '../assets/products/lab_coat_clinical.webp';
+import medicalCrocsImg from '../assets/products/medical_crocs_footwear.webp';
+import kneeBraceImg from '../assets/products/knee_brace_orthopedic.webp';
+import kidneyDishesImg from '../assets/products/kidney_dishes_stainless.webp';
+import hospitalMattressMackintoshImg from '../assets/products/hospital_mattress_mackintosh.webp';
+
 
 export const categories = [
   {
@@ -135,6 +151,26 @@ export const products = [
       'Supply & Verification: Supplied ready for monitor installation and verified through FAB Medical Supplies Ltd.',
     ],
     image: scanStandImg,
+  },
+  {
+    id: 'lead-aprons',
+    isReal: true,
+    name: 'Lead Aprons',
+    categoryId: 'radiology-imaging',
+    categoryName: 'Radiology and Imaging Equipment (Diagnostic)',
+    summary: 'CE and ISO certified radiation protection lead apron delivering 98.5% shielding effectiveness from natural rubber and multi-layer yellow lead, in 0.25mmPb–0.75mmPb options and sizes S (900*600mm) to L (1100*600mm).',
+    specifications: [
+      'High Shield Effectiveness: 98.5% shielding effectiveness with uniform lead distribution for maximum protection.',
+      'Durable Material Composition: Made of high-quality natural rubber and yellow lead with multi-layer protective material.',
+      'Customizable Lead Equivalent: Available in 0.25mmPb, 0.35mmPb, 0.5mmPb, 0.75mmPb, or custom requests.',
+      'Versatile Size Options: Sizes available from S (900*600mm) to L (1100*600mm) suitable for heights 150-190cm.',
+      'Comprehensive Certifications: Certified by CE and ISO standards with mill test certification supplied.',
+      'OEM and ODM Services: Full customization available from samples, designs, or minor adjustments.',
+      'Fast Delivery Time: Standard delivery within 3-5 days after payment confirmation.',
+      'Multi-Application Usage: Ideal for nuclear radiation protection, CT scan rooms, X-ray, and dental applications.',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: leadApronImg,
   },
   {
     id: 'ct-scanner',
@@ -365,6 +401,77 @@ export const products = [
       { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
     ],
     image: nurseWatchFobImg,
+  },
+  {
+    id: 'height-and-weight-scale',
+    isReal: true,
+    name: 'Height and Weight Scale',
+    categoryId: 'opd-consultation',
+    categoryName: 'Outpatient Department (OPD) and Consultation Room',
+    summary: 'Mechanical seca 755-style column dial patient scale up to 160 kg (500 g graduation) featuring an internal rotating color-coded BMI disc, 60–200 cm telescopic stadiometer, ribbed non-slip steel base, and built-in transport castors.',
+    specifications: [
+      'Mechanical BMI Calculation: Unlike standard analog dial scales, the seca 755 includes an internal rotating BMI disc beneath the dial that aligns weight and height to show color-coded nutritional categories (underweight, normal, overweight, and obese) without power or batteries.',
+      'Weight Capacity & Precision: Supports up to 160 kg (350 lbs) with 500 g (1 lb) graduation on a tilted, easy-to-read circular dial and a manual reset-to-zero adjustment.',
+      'Integrated Telescopic Stadiometer: Equipped with a side-mounted, fold-down aluminum height rod (typically measuring 60 to 200 cm) so clinicians can record height and weight in a single step.',
+      'Low-Profile Non-Slip Platform: Features a wide, low-step steel base covered with a durable, ribbed black rubber mat for safe and stable patient positioning.',
+      'Built-In Transport Castors: Fitted with integrated rear wheels and adjustable leveling feet, allowing staff to tilt and roll the unit smoothly between consultation rooms or wards.',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: scaleHeightAndWeightImg,
+  },
+  {
+    id: 'mechanical-scale-dt01',
+    isReal: true,
+    name: 'Mechanical Scale DT01',
+    categoryId: 'opd-consultation',
+    categoryName: 'Outpatient Department (OPD) and Consultation Room',
+    summary: 'Durable stainless steel and mechanical DT01 weighing scale rated 30–300 kg with 1 g high precision, 1-year warranty with free spares, OEM/ODM support from MOQ 3 pcs, and 1–15 day dispatch.',
+    specifications: [
+      'OEM/ODM Customization: Supports custom logo printing, color options, and dimension adjustments with MOQ of 3 pcs.',
+      '1-Year Warranty: Covers mechanical defects with free spare parts and repair services for the machine\'s first year.',
+      'High Precision: Features 1g accuracy with a weighing range of 30-300kg for reliable household and commercial use.',
+      'Durable Material: Constructed with stainless steel and mechanical structure for long-lasting performance.',
+      'Fast Delivery: Lead time is approximately 1-15 days depending on order quantity and specific requirements.',
+      'Global Export Experience: Exported to over 120 countries since 2001 with exclusive distributors in Africa and other regions.',
+      'Free Sample Support: Samples available for free or at a discount price, with customer bearing the freight cost.',
+      'Professional Technical Support: 2-person service team provides technical assistance and solutions within 2 working days.',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: scaleMechanicalDt01Img,
+  },
+  {
+    id: 'littman-classic-ii',
+    isReal: true,
+    name: 'Littman Classic II',
+    categoryId: 'opd-consultation',
+    categoryName: 'Outpatient Department (OPD) and Consultation Room',
+    summary: 'Ultra-lightweight 118 g (4.2 oz) adult acoustic stethoscope featuring a teardrop-shaped metal/resin composite chestpiece, tunable diaphragm and open bell, 28-inch (71 cm) latex-free tubing, and snap-tight soft-sealing eartips.',
+    specifications: [
+      'Teardrop-Shaped Chestpiece: The ovoid, dual-sided metal/resin composite chestpiece slides easily under blood pressure cuffs and around surgical bandages.',
+      'Ultra-Lightweight Build: Weighs just 118 grams (4.2 oz), making it the lightest of all Littmann adult stethoscopes for all-day comfort during nursing shifts or ward rounds.',
+      'Tunable Diaphragm & Open Bell: Adjusts between low-frequency (light pressure) and high-frequency (firm pressure) sounds on the diaphragm side, paired with a traditional open bell on the reverse.',
+      'Durable Latex-Free Tubing: Features 28-inch (71 cm) next-generation black tubing made without natural rubber latex or phthalate plasticizers.',
+      'Soft-Sealing Eartips: Snap-tight eartips conform to the ear canal for an acoustic seal while blocking ambient noise.',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: stethoscopeLittmanClassicIiImg,
+  },
+  {
+    id: 'infrared-thermometer',
+    isReal: true,
+    name: 'Infrared Thermometer',
+    categoryId: 'opd-consultation',
+    categoryName: 'Outpatient Department (OPD) and Consultation Room',
+    summary: 'Non-contact forehead infrared thermometer measuring from 5–8 cm in under 1 second with 3-color backlit fever alert LCD, Human Body (34.0°C–43.0°C) and Object/Surface (0°C–93°C) modes, 10-reading MEM recall, °C/°F switching, and 2×AAA auto power-off portability.',
+    specifications: [
+      'Hygienic Non-Contact Measurement: Measures infrared heat emitted from the center of the forehead at a distance of 5 to 8 cm in under 1 second, preventing skin contact and reducing cross-contamination risks.',
+      '3-Color Backlit Fever Alert: Large LCD screen changes backlight color based on the temperature reading—green for normal, orange/yellow for mild elevation, and red with an audible warning beep for high fever.',
+      'Dual Measurement Modes: Toggles easily between Human Body mode (typically 34.0°C – 43.0°C / 93.2°F – 109.4°F) and Object/Surface mode (0°C – 93°C / 32°F – 199.4°F) for checking baby milk bottles, bathwater, or room surfaces.',
+      'Memory Recall & Unit Switching: Stores up to 10 previous readings (MEM button) for tracking fever trends and switches between °C and °F (C/F button) with one press.',
+      'Battery-Powered Portability: Operates on 2 × AAA batteries with an automatic 30-second power-off feature to conserve battery life.',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: thermometerInfraredSingleImg,
   },
 
   // 3. Emergency and ICU (Critical Care)
@@ -749,6 +856,21 @@ export const products = [
     image: mobilityWalkerImg,
   },
   {
+    id: 'knee-brace',
+    isReal: true,
+    name: 'Knee Brace',
+    categoryId: 'specialized-departments',
+    categoryName: 'Specialized Departments',
+    summary: 'Elastic compression orthopedic knee brace engineered to aid recovery from runners & jumpers knee, arthritis, and tendonitis, with anti-slip silicone grip for squats, weightlifting, yoga, and unrestricted movement.',
+    specifications: [
+      'Pain Relief: Aid in recovery, runners & jumpers knee, arthritis, tendonitis.',
+      'Anti-Slip Silicone: Stable compression during gym time, squats, weightlifting, yoga, fitness.',
+      "Movement Freedom: Elastic design won't affect your movement.",
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: kneeBraceImg,
+  },
+  {
     id: 'dental-chair-unit',
     name: 'Dental Chair & Unit',
     categoryId: 'specialized-departments',
@@ -1057,6 +1179,22 @@ export const products = [
     specifications: [],
     image: ivStandImg,
   },
+  {
+    id: 'hospital-mattress-with-mackintosh',
+    isReal: true,
+    name: 'Hospital Mattress With Mackintosh',
+    categoryId: 'hospital-furniture',
+    categoryName: 'General Hospital Furniture',
+    summary: 'Hospital mattress with a firm high-density polyurethane foam core inside a 100% waterproof PVC/Rexin mackintosh cover with concealed edge zipper for rapid wipe-down sanitization without machine washing.',
+    specifications: [
+      '100% Waterproof Mackintosh Cover: Encased in heavy-duty, fluid-impervious PVC/Rexin (faux leather) material that blocks blood, urine, sweat, and spills from reaching the inner foam core.',
+      'Easy Wipe-Down Sanitization: Smooth, non-porous surface allows hospital staff to quickly disinfect and dry the mattress between patients using standard medical-grade wipes or disinfectants—no machine washing required.',
+      'High-Density Foam Core: Filled with firm, supportive polyurethane foam that resists sagging, distributes body weight evenly, and pairs well with standard crank or electric hospital bed frames.',
+      'Zipped Full-Enclosure Design: Features a concealed zipper along the edge for a snug fit and easy cover inspection or replacement when needed.',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: hospitalMattressMackintoshImg,
+  },
 
   // 8. Laboratory
   {
@@ -1221,6 +1359,99 @@ export const products = [
       { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
     ],
     image: labStoolImg,
+  },
+  {
+    id: 'electric-centrifuge',
+    isReal: true,
+    name: 'Electric Centrifuge',
+    categoryId: 'laboratory',
+    categoryName: 'Laboratory',
+    summary: 'CE-certified compact desktop 80-1 electric centrifuge in durable plastic housing with 500–4,000 RPM adjustable speed, 1–60 minute or continuous timer, and energy-saving 25W motor (AC 220V 50Hz).',
+    specifications: [
+      'High Speed Performance: Max speed exceeds 80,000 r/min for efficient separation.',
+      'Versatile Applications: Suitable for industry, school, hospital, and lab settings.',
+      'CE Certified Quality: Meets CE certification standards for safety and reliability.',
+      'Customizable Options: Product name and specifications can be customized.',
+      'Compact Desktop Design: Space-saving structure made of durable plastic material.',
+      'Precise Control Range: Turn speed adjustable from 500 to 4,000 RPM.',
+      'Flexible Timing: Timing range of 1-60 minutes or normally open mode.',
+      'Low Power Consumption: Motor power is only 25W, operating on AC 220V 50Hz.',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: centrifuge801ElectricImg,
+  },
+  {
+    id: 'electric-lab-centrifuge-80-2',
+    isReal: true,
+    name: 'Electric Lab Centrifuge 80-2',
+    categoryId: 'laboratory',
+    categoryName: 'Laboratory',
+    summary: 'CE and ISO certified compact vertical desktop 80-2 centrifuge (33×28×27 cm) with 4,000 R/Min max low-speed separation for 12-tube batches, 1-year warranty, online technical support, and OEM/ODM customization.',
+    specifications: [
+      'Customized Options: Supports customized weight, layout forms, and dimensions to meet specific needs.',
+      'CE and ISO Certified: Meets international safety and quality standards with CE and ISO certifications.',
+      'Online Technical Support: Provides professional online technical support for troubleshooting and assistance.',
+      '1-Year Warranty: Comes with a 12-month warranty covering product quality and performance.',
+      'Versatile Applications: Suitable for industry, school, hospital, and lab environments for various substances.',
+      'Compact Desktop Design: Space-saving vertical type structure with dimensions of 33*28*27cm.',
+      'Low Speed Centrifuge: Max speed of 4000 R/Min ideal for separating substances in solution by layers.',
+      'OEM and ODM Accepted: Manufacturer accepts OEM and ODM orders for tailored production solutions.',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: centrifuge802LabImg,
+  },
+  {
+    id: 'hb-meter',
+    isReal: true,
+    name: 'Hb Meter',
+    categoryId: 'laboratory',
+    categoryName: 'Laboratory',
+    summary: 'Portable Mission® Hb hemoglobin testing meter delivering rapid 15-second Hb (g/dL) and HCT (%) results from a low 10 µL blood sample, with OEM/ODM branding support and overseas engineer service backing.',
+    specifications: [
+      '15s Quick Test: Fast hemoglobin testing with a test time of only 15 seconds.',
+      'Low Sample Volume: Requires only 10UL of sample volume for accurate results.',
+      'OEM/ODM Service: Most products support OEM or ODM with your logo and brand.',
+      'Overseas Engineer Support: Engineers available to service machinery overseas.',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: hbMeterImg,
+  },
+  {
+    id: 'hb-meter-strips',
+    isReal: true,
+    name: 'Hb Meter Strips',
+    categoryId: 'laboratory',
+    categoryName: 'Laboratory',
+    summary: 'Mission Hb / Mission Plus Hb compatible hemoglobin test strips (50 strips in 2 canisters of 25, 50 × 10 µL capillary tubes, 1 code chip, 1 insert) measuring 4.0–25.6 g/dL Hb and 13%–75% Hct in under 15 seconds.',
+    specifications: [
+      'Box Contents: Includes 50 test strips (typically sealed in 2 canisters of 25), 50 capillary transfer tubes (10 µL), 1 code chip, and 1 package insert.',
+      'Rapid Results & Small Sample Volume: Delivers quantitative hemoglobin (Hb) and calculated hematocrit (Hct) readings in under 15 seconds from a single 10 µL drop of capillary (fingerstick) or venous whole blood.',
+      'Wide Measuring Range: Measures hemoglobin from 4.0 to 25.6 g/dL (or 4.5 to 25.6 g/dL depending on meter firmware) and calculates hematocrit from 13% to 75% using reflectance photometry.',
+      'Meter Compatibility & Calibration: Compatible with Mission Hb and Mission Plus Hb hemoglobin meters; includes a batch-specific code chip that automatically calibrates the meter when inserted.',
+      'Storage & Shelf Life: Store tightly capped at 2°C – 30°C (do not refrigerate or freeze); unopened canisters carry a 2-year shelf life, while opened canisters must be used within 3 months.',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: hbMeterStripsImg,
+  },
+  {
+    id: 'lab-coat',
+    isReal: true,
+    name: 'Lab Coat',
+    categoryId: 'laboratory',
+    categoryName: 'Laboratory',
+    summary: 'Breathable, anti-pilling, and anti-static extreme-stretch 100% polyester or custom fabric lab coat in XS–5XL sizing with Pantone color/print customization (100-set custom MOQ, 5–7 workday samples).',
+    specifications: [
+      'Extreme Stretch Fabric: Made with 100% polyester or custom fabric offering extreme stretch and comfort.',
+      'Customizable Size: Available in multi-size options from XS to 5XL or fully customized to fit.',
+      'Custom Color & Print: Various colors and prints available, customizable to specific Pantone shades.',
+      'Quick Sample Delivery: Sample orders supported with a lead time of 5-7 working days.',
+      'Low MOQ for Custom: Minimum order quantity is only 100 sets for customized lab coats.',
+      'Functional Features: Features include anti-pilling, breathable, sustainable, and anti-static properties.',
+      'Flexible Packaging: Packed as 1pc/polybag or 60pcs/carton, or customized per client requirements.',
+      'Global Export Experience: Over 15 years of experience exporting to America, Europe, and Oceania.',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: labCoatImg,
   },
   {
     id: 'centrifuges',
@@ -1429,6 +1660,44 @@ export const products = [
       'Supply & Verification: Supplied with sensors matched to facility patient populations and supported by pre-dispatch functional check.',
     ],
     image: vitalSignsTouchMonitorImg,
+  },
+  {
+    id: 'kidney-dishes',
+    isReal: true,
+    name: 'Kidney Dishes',
+    categoryId: 'theatre-room',
+    categoryName: 'Theatre Room',
+    summary: 'CE, FDA, and ISO13485 certified deep-model kidney dish crafted from autoclavable Stainless Steel 304 with polished mirror finish in L (22.5cm), M (21cm), and S (19.5cm) sizes.',
+    specifications: [
+      'Medical Grade Material: Made of high-quality Stainless Steel 304, ensuring durability and clinical safety.',
+      'Autoclavable Design: Fully autoclavable for effective sterilization and safe reuse in medical settings.',
+      'Certified Quality: Complies with CE, FDA, and ISO13485 standards for medical device reliability.',
+      'Deep Model Structure: Deep kidney-shaped design effectively contains soiled dressings and medical waste.',
+      'Mirror Finish: Polished mirror finish surface for easy cleaning and professional appearance.',
+      'Multi-Size Options: Available in L (22.5cm), M (21cm), and S (19.5cm) sizes to fit various needs.',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: kidneyDishesImg,
+  },
+  {
+    id: 'medical-crocs',
+    isReal: true,
+    name: 'Medical Crocs',
+    categoryId: 'theatre-room',
+    categoryName: 'Theatre Room',
+    summary: 'Waterproof, quick-drying, and odor-resistant premium EVA clogs featuring a chunky cushioned sole, shock-absorbing plantar footbed, anti-slip textured outsole, EUR 36–45 sizing, and full OEM logo/color customization.',
+    specifications: [
+      'Chunky Comfort Sole: Thick EVA sole provides exceptional cushioning and shock absorption for all-day wear.',
+      'Anti-Slip Design: Textured outsole delivers superior traction on wet and dry surfaces like pool decks.',
+      'Premium EVA Material: Waterproof, quick-drying, odor-resistant, and durable against cracking and peeling.',
+      'Customizable Logo: Supports imprint, embroidery, or label customization per customer request.',
+      'Versatile Usage: Ideal for indoor slippers, bathroom slides, poolside wear, and outdoor leisure.',
+      'Shock-Absorbing Footbed: Ergonomic design reduces stress on plantar fascia and prevents foot fatigue.',
+      'OEM Order Accepted: Factory offers full OEM customization for logo, color, and material options.',
+      'Wide Size Range: Available in sizes 36-45 covering EUR, US, and UK standard measurements.',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: medicalCrocsImg,
   },
   {
     id: 'surgical-instruments',

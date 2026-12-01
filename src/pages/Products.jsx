@@ -77,7 +77,11 @@ export default function Products({ onNavigate }) {
         name.includes('watch') ||
         name.includes('stand') ||
         name.includes('speculum') ||
-        name.includes('muac')
+        name.includes('muac') ||
+        name.includes('scale') ||
+        name.includes('thermometer') ||
+        name.includes('littman') ||
+        name.includes('apron')
       );
     }
     if (applicationFilter === 'critical-care') {
@@ -111,7 +115,9 @@ export default function Products({ onNavigate }) {
         name.includes('suction') ||
         name.includes('light') ||
         name.includes('mva') ||
-        name.includes('speculum')
+        name.includes('speculum') ||
+        name.includes('kidney') ||
+        name.includes('crocs')
       );
     }
     if (applicationFilter === 'laboratory') {
@@ -127,7 +133,9 @@ export default function Products({ onNavigate }) {
         name.includes('cleanser') ||
         name.includes('stool') ||
         name.includes('xsz') ||
-        name.includes('top')
+        name.includes('top') ||
+        name.includes('hb') ||
+        name.includes('coat')
       );
     }
     if (applicationFilter === 'furniture') {
@@ -147,7 +155,9 @@ export default function Products({ onNavigate }) {
         name.includes('stool') ||
         name.includes('box') ||
         name.includes('pin') ||
-        name.includes('bin')
+        name.includes('bin') ||
+        name.includes('mattress') ||
+        name.includes('brace')
       );
     }
     return true;
