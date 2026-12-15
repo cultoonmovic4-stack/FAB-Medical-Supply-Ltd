@@ -75,6 +75,11 @@ import kneeBraceImg from '../assets/products/knee_brace_orthopedic.webp';
 import kidneyDishesImg from '../assets/products/kidney_dishes_stainless.webp';
 import hospitalMattressMackintoshImg from '../assets/products/hospital_mattress_mackintosh.webp';
 
+// Authentic Client-Supplied Photography - Batch 5
+import dialysisChairImg from '../assets/products/dialysis_chair.webp';
+import dentalUnitPortableImg from '../assets/products/dental_unit_portable.webp';
+import hospitalBlanketsImg from '../assets/products/hospital_blankets.webp';
+
 
 export const categories = [
   {
@@ -827,6 +832,23 @@ export const products = [
     image: null,
   },
   {
+    id: 'dialysis-chair',
+    isReal: true,
+    name: 'Dialysis Chair',
+    categoryId: 'specialized-departments',
+    categoryName: 'Specialized Departments',
+    summary: 'Multi-position dialysis and infusion chair with 2–3 electric actuators or gas springs (backrest, leg rest, Trendelenburg), swing-out/adjustable wide armrests, integrated dual-hook stainless steel IV pole, seamless waterproof PVC/PU cushions, and lockable 200–240 kg caster base.',
+    specifications: [
+      'Multi-Position Adjustability: Powered by electric actuators (often 2 to 3 motors) or gas springs, allowing smooth, independent adjustments of the backrest, leg rest, and Trendelenburg (shock) positioning for patient safety and comfort.',
+      'Ergonomic Armrests: Wide, padded armrests provide stable support during extended blood draws or IV therapy; they typically swing outward, adjust in height/angle, or fold flat to ease patient entry and exit.',
+      'Integrated Stainless Steel IV Pole: Includes a height-adjustable, dual-hook stainless steel infusion stand mounted directly to the frame for convenient fluid delivery.',
+      'Hygienic, High-Density Cushioning: Built with high-density polyurethane foam wrapped in waterproof, seamless, easy-to-disinfect PVC or PU medical-grade leather, complete with an adjustable/removable headrest pillow and padded footrest.',
+      'Mobile & Lockable Base: Mounted on four heavy-duty medical casters (with locking brakes) over a powder-coated steel frame, typically supporting a safe working load of 200 kg to 240 kg (440–530 lbs).',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: dialysisChairImg,
+  },
+  {
     id: 'physiotherapy-equipment',
     name: 'Physiotherapy Equipment',
     categoryId: 'specialized-departments',
@@ -878,6 +900,23 @@ export const products = [
     summary: 'For dental checkups and procedures.',
     specifications: [],
     image: null,
+  },
+  {
+    id: 'dental-units',
+    isReal: true,
+    name: 'Dental Units',
+    categoryId: 'specialized-departments',
+    categoryName: 'Specialized Departments',
+    summary: 'Self-contained 16–20 kg aluminum-alloy flight case portable dental unit featuring a silent 550W–600W oil-free air compressor, 4-hole/2-hole handpiece delivery console, dual pressure gauges, air/water/scaler valves, and 600 ml clean water + suction bottles with foot pedal.',
+    specifications: [
+      'All-in-One Portable Suitcase Design: Housed in a durable, reinforced aluminum-alloy flight case (typically weighing 16–20 kg) with heavy-duty latches and a top carry handle, making it easy to transport for outreach camps, home visits, or compact clinics.',
+      'Built-In Oil-Free Air Compressor: Features an internal silent, oil-less air compressor (typically 550W–600W, operating around 40–50 dB) with a stainless steel air tank that powers the dental instruments without requiring external clinic air lines.',
+      'Complete Handpiece & Delivery System: Equipped with a 4-hole (or 2-hole) delivery console that supports a high-speed air turbine handpiece, a low-speed air motor handpiece, a 3-way air/water syringe, and a weak/strong saliva ejector suction system.',
+      'Independent Air, Water & Scaler Controls: Top control panel includes dual pressure gauges, a main pressure regulator knob, and dedicated quick-connect ports and flow-adjustment valves for air, water, and an optional ultrasonic scaler.',
+      'Self-Contained Water & Drainage Bottles: Includes an integrated clean water supply bottle (typically 600 ml) and a suction collection bottle inside the lower compartment, controlled hands-free via an included foot pedal.',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: dentalUnitPortableImg,
   },
   {
     id: 'ent-unit',
@@ -1194,6 +1233,23 @@ export const products = [
       'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
     ],
     image: hospitalMattressMackintoshImg,
+  },
+  {
+    id: 'hospital-blankets',
+    isReal: true,
+    name: 'Hospital Blankets',
+    categoryId: 'hospital-furniture',
+    categoryName: 'General Hospital Furniture',
+    summary: 'Breathable cellular waffle-weave medical blankets crafted from commercial-grade 100% ring-spun cotton or 80/20 poly-cotton in snag-free low-lint finish with side snap fasteners and department color coding (navy blue, cream/white, olive green).',
+    specifications: [
+      'Breathable Cellular Waffle Weave: Recessed honeycomb/waffle knit traps warm body air inside small pockets while allowing airflow, keeping patients warm without overheating.',
+      'Commercial-Grade Cotton or Poly-Cotton Fabric: Made from 100% ring-spun cotton or an 80/20 cotton-polyester blend engineered to withstand repeated high-temperature commercial laundering and industrial sanitization without shrinking or unraveling.',
+      'Snag-Free & Low-Lint Construction: Tightly woven borders and snag-resistant loops prevent catching on hospital bed rails, IV lines, or medical monitoring equipment while minimizing airborne lint in clinical areas.',
+      'Adaptive Snap Fasteners (Model-Dependent): Versions equipped with side snap buttons (shown on cream and olive models) allow the blanket to fasten around shoulders like a cape, secure to wheelchair armrests, or join together for extra coverage.',
+      'Color-Coded Ward Management: Available in distinct colors (navy blue, cream/white, and sage/olive green) for easy separation across ICU, maternity, general wards, and pediatrics.',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: hospitalBlanketsImg,
   },
 
   // 8. Laboratory

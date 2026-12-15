@@ -157,7 +157,9 @@ export default function Products({ onNavigate }) {
         name.includes('pin') ||
         name.includes('bin') ||
         name.includes('mattress') ||
-        name.includes('brace')
+        name.includes('brace') ||
+        name.includes('chair') ||
+        name.includes('blanket')
       );
     }
     return true;

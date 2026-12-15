@@ -5679,6 +5679,294 @@ const equipmentKnowledge = {
       { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
     ],
   },
+
+  'dialysis-chair': {
+    productType: 'Multi-Position Electric/Gas-Spring Dialysis & Infusion Chair',
+    application: 'Hemodialysis, Blood Donation, Chemotherapy & Prolonged IV Therapy',
+    clinicalUse: 'Renal Dialysis Units, Blood Banks, Oncology Infusion Suites & Outpatient Clinics',
+    manufacturer: 'FAB Medical Clinical Furniture & Renal Care Partners',
+    overview:
+      'A multi-position clinical dialysis and treatment chair engineered around a powder-coated steel frame rated for 200 kg to 240 kg (440–530 lbs) on four heavy-duty locking medical casters. Powered by electric actuators (often 2 to 3 motors) or gas springs for independent backrest, leg rest, and Trendelenburg shock positioning, it pairs wide swing-out/adjustable padded armrests, an integrated dual-hook stainless steel IV pole, removable headrest pillow, and padded footrest wrapped in waterproof seamless medical PVC/PU leather.',
+    howItWorks:
+      'Smooth electric motors (2–3 actuators) or gas-spring struts articulate the backrest, leg rest, and full chair pitch independently—including rapid Trendelenburg shock tilt during hypotensive episodes—while wide swing-out armrests stabilize vascular access lines and the frame-mounted dual-hook stainless steel IV pole travels smoothly with the chair on four locking casters.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Locking Caster Base & Easy Patient Entry',
+        desc: 'Roll the 200–240 kg rated powder-coated steel frame into position, engage all four caster brakes, and swing outward or fold flat the padded ergonomic armrest for safe seating.',
+      },
+      {
+        num: '02',
+        title: 'Armrest, Headrest & IV Pole Positioning',
+        desc: 'Adjust armrest height/angle for stable fistula, blood draw, or IV cannula access, position the removable headrest pillow and padded footrest, and hang infusion bags on the dual-hook stainless steel IV pole.',
+      },
+      {
+        num: '03',
+        title: 'Multi-Position Recline & Wipe Sanitization',
+        desc: 'Use electric actuator or gas-spring controls for smooth backrest, leg rest, or Trendelenburg positioning during therapy, then disinfect the seamless waterproof PVC/PU leather cushions cleanly between patients.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Renal Hemodialysis Sessions: Supporting patients comfortably across 3–4 hour dialysis cycles with smooth backrest, leg rest, and Trendelenburg shock positioning.',
+      'Blood Bank & Phlebotomy Drives: Stabilizing donor arms on wide padded armrests during extended whole-blood or apheresis collections.',
+      'Oncology & Outpatient IV Infusions: Pairing an integrated dual-hook stainless steel IV pole with multi-hour pressure-relieving polyurethane foam.',
+      'Infection-Controlled Clinic Turnaround: Wiping down waterproof, seamless PVC/PU medical-grade leather cushions rapidly across high-volume bays.',
+    ],
+    highlights: [
+      {
+        title: 'Multi-Position Adjustability',
+        description:
+          'Powered by electric actuators (often 2 to 3 motors) or gas springs, allowing smooth, independent adjustments of the backrest, leg rest, and Trendelenburg (shock) positioning for patient safety and comfort.',
+      },
+      {
+        title: 'Ergonomic Armrests',
+        description:
+          'Wide, padded armrests provide stable support during extended blood draws or IV therapy; they typically swing outward, adjust in height/angle, or fold flat to ease patient entry and exit.',
+      },
+      {
+        title: 'Integrated Stainless Steel IV Pole',
+        description:
+          'Includes a height-adjustable, dual-hook stainless steel infusion stand mounted directly to the frame for convenient fluid delivery.',
+      },
+      {
+        title: 'Hygienic, High-Density Cushioning',
+        description:
+          'Built with high-density polyurethane foam wrapped in waterproof, seamless, easy-to-disinfect PVC or PU medical-grade leather, complete with an adjustable/removable headrest pillow and padded footrest.',
+      },
+      {
+        title: 'Mobile & Lockable Base',
+        description:
+          'Mounted on four heavy-duty medical casters (with locking brakes) over a powder-coated steel frame, typically supporting a safe working load of 200 kg to 240 kg (440–530 lbs).',
+      },
+    ],
+    features: [
+      {
+        title: 'Backrest, Leg Rest & Trendelenburg',
+        description: '2–3 motor electric actuators or gas springs deliver smooth shock and comfort positioning.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Swing-Out Adjustable Armrests',
+        description: 'Wide padded armrests adjust in height/angle or fold flat for blood draws and easy exit.',
+        icon: 'activity',
+      },
+      {
+        title: 'Dual-Hook Stainless Steel IV Pole',
+        description: 'Height-adjustable infusion stand mounted directly to the chair frame.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Seamless Waterproof PVC/PU Leather',
+        description: 'High-density foam with removable headrest pillow and padded footrest that wipes clean.',
+        icon: 'shield',
+      },
+      {
+        title: '200–240 kg Lockable Caster Frame',
+        description: 'Powder-coated steel chassis on 4 heavy-duty medical casters with locking brakes.',
+        icon: 'check',
+      },
+    ],
+    specifications: [
+      { label: 'Actuation & Positions', value: 'Electric actuators (2–3 motors) or gas springs; independent backrest, leg rest & Trendelenburg' },
+      { label: 'Armrest Design', value: 'Wide padded ergonomic armrests (swing-out, height/angle adjustable, or fold-flat)' },
+      { label: 'IV Infusion Stand', value: 'Frame-mounted, height-adjustable dual-hook stainless steel IV pole' },
+      { label: 'Upholstery & Accessories', value: 'High-density PU foam, waterproof seamless PVC/PU medical leather, headrest pillow, padded footrest' },
+      { label: 'Base & Load Capacity', value: 'Powder-coated steel frame, 4 locking medical casters; 200 kg–240 kg (440–530 lbs) load' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  'dental-units': {
+    productType: 'Self-Contained Portable Aluminum Flight-Case Dental Unit',
+    application: 'Mobile Outreach Camps, Home Dental Visits & Compact Clinical Operatories',
+    clinicalUse: 'Restorative Dentistry, Scaling, Extractions, Endodontics & Field Missions',
+    manufacturer: 'FAB Medical Dental & Operatory Partners',
+    overview:
+      'A complete portable dental delivery unit housed in a rugged reinforced aluminum-alloy suitcase (typically 16–20 kg) with latches and top carry handle. Built around an internal quiet oil-free air compressor (550W–600W, 40–50 dB) and stainless steel tank, it powers 4-hole (or 2-hole) high-speed and low-speed handpieces, a 3-way air/water syringe, weak/strong saliva ejector suction, dual pressure gauges, independent air/water/scaler valves, and 600 ml clean water plus suction bottles with hands-free foot pedal control.',
+    howItWorks:
+      'An integrated silent oil-free compressor (550W–600W, ~40–50 dB) pressurizes an internal stainless steel air tank, distributing regulated pneumatic power across the top control manifold via dual gauges, independent air/water/scaler valves, a 600 ml pressurized clean water supply bottle, and the foot pedal to drive high- and low-speed handpieces, 3-way syringe spray, and saliva suction anywhere with standard power.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Unlatch Flight Case & Fill Water Bottle',
+        desc: 'Release the heavy-duty latches on the 16–20 kg aluminum-alloy flight case, fill the integrated ~600 ml clean water bottle, connect the foot pedal, and attach desired 4-hole or 2-hole handpieces.',
+      },
+      {
+        num: '02',
+        title: 'Compressor Startup & Panel Regulation',
+        desc: 'Power on the silent 550W–600W oil-free compressor (~40–50 dB) to charge the stainless steel air tank, then dial working air pressure via the regulator knob and dual gauges alongside air, water, and scaler valves.',
+      },
+      {
+        num: '03',
+        title: 'Foot-Pedal Operation & Bottle Drainage',
+        desc: 'Operate the high-speed turbine, low-speed air motor, 3-way syringe, and saliva ejector hands-free via the foot pedal while fluids drain into the lower suction bottle for tidy camp or clinic cleanup.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Outreach Dental Camps & Rural Missions: Transporting a full 16–20 kg aluminum flight-case operatory to schools, community camps, and off-site screenings.',
+      'Bedside & Homebound Dental Care: Delivering silent (40–50 dB), clean oil-free treatment for elderly or immobile patients without plumbed clinic air lines.',
+      'Compact Clinics & Starter Operatories: Saving floor space and plumbing installation costs with self-contained water supply and suction collection bottles.',
+      'Restorative, Scaling & Extractions: Running high/low-speed handpieces, 3-way syringe, saliva ejector, and optional ultrasonic scaler from one portable console.',
+    ],
+    highlights: [
+      {
+        title: 'All-in-One Portable Suitcase Design',
+        description:
+          'Housed in a durable, reinforced aluminum-alloy flight case (typically weighing 16–20 kg) with heavy-duty latches and a top carry handle, making it easy to transport for outreach camps, home visits, or compact clinics.',
+      },
+      {
+        title: 'Built-In Oil-Free Air Compressor',
+        description:
+          'Features an internal silent, oil-less air compressor (typically 550W–600W, operating around 40–50 dB) with a stainless steel air tank that powers the dental instruments without requiring external clinic air lines.',
+      },
+      {
+        title: 'Complete Handpiece & Delivery System',
+        description:
+          'Equipped with a 4-hole (or 2-hole) delivery console that supports a high-speed air turbine handpiece, a low-speed air motor handpiece, a 3-way air/water syringe, and a weak/strong saliva ejector suction system.',
+      },
+      {
+        title: 'Independent Air, Water & Scaler Controls',
+        description:
+          'The top control panel includes dual pressure gauges, a main pressure regulator knob, and dedicated quick-connect ports and flow-adjustment valves for air, water, and an optional ultrasonic scaler.',
+      },
+      {
+        title: 'Self-Contained Water & Drainage Bottles',
+        description:
+          'Includes an integrated clean water supply bottle (typically 600 ml) and a suction collection bottle inside the lower compartment, controlled hands-free via an included foot pedal.',
+      },
+    ],
+    features: [
+      {
+        title: '16–20 kg Aluminum Flight Case',
+        description: 'Reinforced portable suitcase with heavy-duty latches and top handle.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Silent 550–600W Oil-Free Compressor',
+        description: 'Operates at ~40–50 dB with stainless steel tank—no external air lines needed.',
+        icon: 'shield',
+      },
+      {
+        title: '4-Hole / 2-Hole Handpiece Console',
+        description: 'Supports high-speed turbine, low-speed motor, 3-way syringe, and saliva ejector.',
+        icon: 'tool',
+      },
+      {
+        title: 'Dual Gauges & Air/Water/Scaler Valves',
+        description: 'Main pressure regulator paired with dedicated quick-connect ports and flow valves.',
+        icon: 'sliders',
+      },
+      {
+        title: '600 ml Supply & Foot-Pedal Control',
+        description: 'Self-contained water supply and drainage bottles operated via hands-free pedal.',
+        icon: 'check',
+      },
+    ],
+    specifications: [
+      { label: 'Portable Case & Weight', value: 'Reinforced aluminum-alloy flight case (~16–20 kg) with heavy-duty latches & handle' },
+      { label: 'Internal Compressor', value: 'Oil-free silent air compressor (550W–600W, ~40–50 dB) with stainless steel air tank' },
+      { label: 'Delivery Console', value: '4-hole (or 2-hole) high-speed turbine, low-speed air motor, 3-way syringe, saliva ejector' },
+      { label: 'Panel Controls', value: 'Dual pressure gauges, main regulator knob, independent air, water & scaler valves/ports' },
+      { label: 'Bottles & Pedal', value: 'Self-contained clean water bottle (~600 ml), lower suction bottle, included foot pedal' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  'hospital-blankets': {
+    productType: 'Commercial-Grade Cellular Waffle-Weave Thermal Hospital Blankets',
+    application: 'Patient Thermal Comfort, Ward Linen Color Coding & Wheelchair/Cape Draping',
+    clinicalUse: 'ICU, Maternity Wards, Pediatrics, Operating Recovery, Dialysis & General Wards',
+    manufacturer: 'FAB Medical Clinical Textiles & Ward Linen Partners',
+    overview:
+      'Breathable cellular waffle-weave hospital blankets crafted from 100% ring-spun cotton or commercial-grade 80/20 cotton-polyester blends to withstand repeated high-temperature laundering without shrinking or unraveling. Engineered with snag-free tightly woven borders, low-lint clinical construction, model-dependent side snap fasteners (allowing shoulder cape or wheelchair securing), and color-coded finishes including navy blue, cream/white, and sage/olive green.',
+    howItWorks:
+      'Hundreds of recessed honeycomb waffle pockets trap a gentle insulating cushion of warmed body air while promoting steady breathability so recovering patients stay warm without overheating. Reinforced borders resist snagging on bed rails and IV tubing, while snap-equipped versions button securely around shoulders, armrests, or adjacent blankets during high-turnover laundering workflows.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Color-Coded Department Assignment',
+        desc: 'Assign navy blue, cream/white, or sage/olive green cellular blankets cleanly to ICU, maternity, pediatric, or general wards for simple infection-control linen sorting.',
+      },
+      {
+        num: '02',
+        title: 'Breathable Draping & Optional Snap Securing',
+        desc: 'Spread the cellular waffle blanket across hospital beds without snagging IV lines or bed rails, or fasten the side snap buttons on cream/olive models as a shoulder cape or wheelchair wrap.',
+      },
+      {
+        num: '03',
+        title: 'High-Temperature Commercial Laundering',
+        desc: 'Cycle repeatedly through commercial hospital washers and industrial sanitization temperatures with low-lint stability and minimal shrinkage or unraveling.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Inpatient, ICU & Recovery Bed Warming: Regulating patient warmth gently through breathable honeycomb air pockets without moisture buildup or overheating.',
+      'Wheelchair & Shoulder Cape Fastening: Using side snap buttons on cream and olive models to wear as a cape, lock onto armrests, or join multiple blankets.',
+      'Maternity, Pediatric & Ward Color Coding: Separating ward linens effortlessly across departments with navy blue, cream/white, and sage/olive green colorways.',
+      'High-Temp Industrial Hospital Laundry: Surviving repeated heavy institutional wash and thermal sanitization cycles in clean low-lint ring-spun cotton or 80/20 poly-cotton.',
+    ],
+    highlights: [
+      {
+        title: 'Breathable Cellular Waffle Weave',
+        description:
+          'The recessed honeycomb/waffle knit traps warm body air inside small pockets while allowing airflow, keeping patients warm without overheating.',
+      },
+      {
+        title: 'Commercial-Grade Cotton or Poly-Cotton Fabric',
+        description:
+          'Typically made from 100% ring-spun cotton or an 80/20 cotton-polyester blend engineered to withstand repeated high-temperature commercial laundering and industrial sanitization without shrinking or unraveling.',
+      },
+      {
+        title: 'Snag-Free & Low-Lint Construction',
+        description:
+          'Tightly woven borders and snag-resistant loops prevent catching on hospital bed rails, IV lines, or medical monitoring equipment while minimizing airborne lint in clinical areas.',
+      },
+      {
+        title: 'Adaptive Snap Fasteners (Model-Dependent)',
+        description:
+          "Versions equipped with side snap buttons (as seen on the cream and olive blankets in the product photo) allow the blanket to be fastened around a patient's shoulders like a cape, secured around wheelchair armrests, or joined together for extra coverage.",
+      },
+      {
+        title: 'Color-Coded Ward Management',
+        description:
+          'Available in distinct colors (such as navy blue, cream/white, and sage/olive green) so facilities can easily separate linens by department (e.g., ICU, maternity, general ward, or pediatrics).',
+      },
+    ],
+    features: [
+      {
+        title: 'Cellular Honeycomb Waffle Weave',
+        description: 'Insulates warm air inside breathable pockets while preventing overheating.',
+        icon: 'activity',
+      },
+      {
+        title: '100% Cotton / 80/20 Poly-Cotton',
+        description: 'Resists shrinking and unraveling across commercial high-temp hospital washing.',
+        icon: 'refresh',
+      },
+      {
+        title: 'Snag-Free & Low-Lint Borders',
+        description: 'Protects IV lines, monitors, and bed rails while minimizing airborne clinical lint.',
+        icon: 'shield',
+      },
+      {
+        title: 'Side Snap Cape & Wheelchair Fit',
+        description: 'Snap buttons on equipped models secure over shoulders, wheelchairs, or twin joins.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Department Color Separation',
+        description: 'Navy blue, cream/white, and sage/olive green organize ICU, maternity, and pediatric wards.',
+        icon: 'check',
+      },
+    ],
+    specifications: [
+      { label: 'Weave Structure', value: 'Breathable cellular honeycomb / waffle knit thermal weave' },
+      { label: 'Fabric Options', value: 'Commercial-grade 100% ring-spun cotton or 80/20 cotton-polyester blend' },
+      { label: 'Finish & Safety', value: 'Snag-free tightly woven borders and low-lint construction for IV lines & bed rails' },
+      { label: 'Snap Fasteners', value: 'Model-dependent side snap buttons (cream & olive styles) for cape or wheelchair wrap' },
+      { label: 'Colors & Laundering', value: 'Navy blue, cream/white, sage/olive green; high-temperature commercial wash durable' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
 };
 
 /**
