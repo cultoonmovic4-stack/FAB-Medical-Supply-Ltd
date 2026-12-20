@@ -135,7 +135,9 @@ export default function Products({ onNavigate }) {
         name.includes('xsz') ||
         name.includes('top') ||
         name.includes('hb') ||
-        name.includes('coat')
+        name.includes('coat') ||
+        name.includes('hematology') ||
+        name.includes('mindray')
       );
     }
     if (applicationFilter === 'furniture') {

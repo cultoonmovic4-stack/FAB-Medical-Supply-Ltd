@@ -79,6 +79,10 @@ import hospitalMattressMackintoshImg from '../assets/products/hospital_mattress_
 import dialysisChairImg from '../assets/products/dialysis_chair.webp';
 import dentalUnitPortableImg from '../assets/products/dental_unit_portable.webp';
 import hospitalBlanketsImg from '../assets/products/hospital_blankets.webp';
+import suctionMachineDoubleBottleImg from '../assets/products/suction_machine_double_bottle.webp';
+import mindrayBc10Img from '../assets/products/mindray_bc10_hematology_analyzer.webp';
+import absEmergencyCrashCartImg from '../assets/products/abs_emergency_crash_cart_trolley.webp';
+import centrifuge801BenchtopImg from '../assets/products/centrifuge_80_1_benchtop.webp';
 
 
 export const categories = [
@@ -524,6 +528,23 @@ export const products = [
     summary: 'Mobile unit with emergency resuscitation equipment.',
     specifications: [],
     image: null,
+  },
+  {
+    id: 'abs-medical-emergency-crash-cart-trolley',
+    isReal: true,
+    name: 'ABS Medical Emergency Crash Cart Trolley',
+    categoryId: 'emergency-icu',
+    categoryName: 'Emergency and ICU (Critical Care)',
+    summary: 'Reinforced high-impact ABS emergency crash cart featuring 5 centrally locked divider drawers, retractable stainless-steel left side shelf, recessed top countertop with three-sided stainless guardrails, telescopic IV pole, sharps basket, color-coded waste bins, and 4 silent locking casters.',
+    specifications: [
+      'Tiered Storage & Central Locking: 5 smooth-gliding drawers (two small upper, two medium middle, and one deep bottom) with internal adjustable dividers, exterior label slots, and keyed central lock to secure emergency medications.',
+      'Slide-Out Side Work Shelf: Retractable stainless-steel side tray (on left) that pulls out to expand workspace during urgent procedures.',
+      'Recessed Top Tray with Guardrails: Raised-edge blue ABS countertop with three-sided stainless-steel guardrails keeps monitors, defibrillators, or drug trays from sliding off during transport.',
+      'Integrated Clinical Accessories: Outfitted with a height-adjustable telescopic IV pole, side utility basket holding yellow/red sharps containers, and color-coded waste bins for clinical waste sorting.',
+      'Durable & Maneuverable Frame: High-impact, easy-to-sanitize ABS plastic reinforced with corner columns on four heavy-duty silent swivel casters with front foot brakes.',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: absEmergencyCrashCartImg,
   },
   {
     id: 'treatment-trolley-2-shelves',
@@ -1263,6 +1284,24 @@ export const products = [
     image: null,
   },
   {
+    id: 'mindray-bc10-auto-hematology-analyzer',
+    isReal: true,
+    name: 'Mindray BC-10 Auto Hematology Analyzer',
+    categoryId: 'laboratory',
+    categoryName: 'Laboratory',
+    summary: '3-part WBC differential auto hematology analyzer measuring 20 parameters + 3 synchronized histograms (WBC, RBC, PLT) at up to 30 samples/hr from ≤9 µL whole blood using 3 cyanide-free reagents, 8.4-inch color TFT touchscreen, 50,000-result storage, thermal printer, 4 USB ports, and HL7 LAN LIS connectivity.',
+    specifications: [
+      'Comprehensive CBC Testing: Measures 20 clinical parameters (including a 3-part WBC differential) and displays 3 synchronized histograms for WBC, RBC, and PLT on a single screen.',
+      'Steady Throughput: Processes up to 30 samples per hour, making it ideal for daily routine complete blood counts in primary care clinics.',
+      'Minimal Sample Volume: Requires only ≤9 µL of whole blood (or ≤20 µL in prediluted mode), especially helpful for pediatric or capillary draws.',
+      'Low Operating Cost: Operates with just three cyanide-free reagents (diluent, lyse, and probe cleanser), reducing consumable expenses and maintenance.',
+      'Intuitive Touchscreen & Large Storage: 8.4-inch color TFT touchscreen, built-in thermal printer, and onboard memory for up to 50,000 patient results.',
+      'Flexible Connectivity: Equipped with 4 USB ports and a LAN port supporting HL7 bi-directional LIS integration for seamless lab data management.',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: mindrayBc10Img,
+  },
+  {
     id: 'microscopes',
     name: 'Microscopes',
     categoryId: 'laboratory',
@@ -1455,6 +1494,23 @@ export const products = [
       'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
     ],
     image: centrifuge802LabImg,
+  },
+  {
+    id: '80-1-electric-benchtop-centrifuge',
+    isReal: true,
+    name: '80-1 Electric Benchtop Centrifuge',
+    categoryId: 'laboratory',
+    categoryName: 'Laboratory',
+    summary: 'Compact painted steel/iron 80-1 benchtop centrifuge with 6 × 20 mL 45-degree fixed-angle rotor, stepless 3,000–4,000 RPM speed dial (~1,790 × g RCF), built-in 0–30 min mechanical timer (0–60 min versions common), hinged dust cover, rubber suction feet, and illuminated green power switch.',
+    specifications: [
+      '6-Tube Fixed-Angle Rotor: Holds 6 × 20 mL centrifuge tubes in a 45-degree fixed-angle rotor for routine blood serum/plasma separation, urine sedimentation, and PRP preparation.',
+      'Stepless Speed Regulation: Adjusts smoothly up to 3,000–4,000 RPM (generating up to ~1,790 × g relative centrifugal force) via the right-hand rotary speed dial.',
+      'Built-In Mechanical Timer: Front timer dial (0–30 minutes on this panel, with 0–60 minute versions also common) for automatic shutoff once a spin cycle finishes.',
+      'Compact & Stable Metal Housing: Durable painted steel/iron chassis, hinged top dust cover, and rubber suction feet minimizing vibration and noise on lab countertops.',
+      'Simple Analog Controls: Illuminated green rocker power switch alongside two large mechanical dials for straightforward, low-maintenance daily operation.',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: centrifuge801BenchtopImg,
   },
   {
     id: 'hb-meter',
@@ -1690,6 +1746,23 @@ export const products = [
       { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
     ],
     image: suctionMachinePortableImg,
+  },
+  {
+    id: 'portable-double-bottle-suction-machine',
+    isReal: true,
+    name: 'Portable Double-Bottle Electric Medical Suction Machine',
+    categoryId: 'theatre-room',
+    categoryName: 'Theatre Room',
+    summary: 'Oil-free double-bottle electric medical suction aspirator featuring dual transparent graduated glass collection jars (1,000 mL markings visible; 2,500 mL options), MPa analog vacuum gauge with rotary Vacuum Regulator knob, inline disc bacterial filter & overflow valves, and easy-clean molded ABS housing with top handle and rear pull bar.',
+    specifications: [
+      'Dual Collection System: Two transparent, graduated glass collection jars (1,000 mL markings visible on unit; larger 2,500 mL versions in same chassis) held securely by front-facing brackets for continuous fluid monitoring.',
+      'Adjustable Vacuum Control: Analog negative-pressure gauge (measured in MPa) paired with a central rotary Vacuum Regulator knob for precise suction adjustment.',
+      'Overflow & Contamination Protection: Built-in overflow valves inside the bottle stoppers and an inline bacterial filter (circular disc between the jars) prevent fluids or aerosols from entering and damaging the internal pump.',
+      'Oil-Free Pump Design: Maintenance-free, oil-free piston or diaphragm pump engineered for low-noise operation and long service life without oil mist pollution.',
+      'Portable & Easy-Clean Housing: Molded ABS plastic shell with top molded carry handle and rear pull bar for moving between hospital wards, operating rooms, or clinics.',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: suctionMachineDoubleBottleImg,
   },
   {
     id: 'patient-monitors-theatre',

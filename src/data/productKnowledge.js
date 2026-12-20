@@ -5967,6 +5967,394 @@ const equipmentKnowledge = {
       { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
     ],
   },
+
+  'portable-double-bottle-suction-machine': {
+    productType: 'Dual-Jar Oil-Free Electric Medical Suction Machine',
+    application: 'Surgical Aspiration, Airway Mucus Clearance & Continuous Fluid Collection',
+    clinicalUse: 'Operating Theatres, Emergency Bays, Maternity Delivery, ICU & General Wards',
+    manufacturer: 'FAB Medical Theatre & Critical Care Partners',
+    overview:
+      'A double-bottle electric surgical suction aspirator housed in an easy-clean molded ABS plastic shell with top carry handle and rear pull bar. Powered by a quiet, maintenance-free oil-free piston or diaphragm pump without oil mist pollution, it pairs two transparent graduated glass collection jars (1,000 mL markings visible; larger 2,500 mL configurations supported) with front-facing jar brackets, an analog MPa negative-pressure gauge, central rotary Vacuum Regulator knob, built-in stopper overflow valves, and an inline disc bacterial filter.',
+    howItWorks:
+      'The internal oil-free piston or diaphragm pump creates controlled negative pressure monitored on the analog MPa vacuum gauge and tuned via the rotary Vacuum Regulator knob. Aspirated clinical fluids enter the primary graduated glass jar before cascading smoothly to the second jar while stopper overflow floats and the central white inline bacterial filter block fluids and aerosols from entering the pump.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Jar Seating, Overflow & Filter Check',
+        desc: 'Seat both transparent graduated glass jars squarely in the front-facing brackets, verify stopper overflow valves move freely, and confirm the inline circular bacterial filter disc is cleanly connected.',
+      },
+      {
+        num: '02',
+        title: 'MPa Vacuum Gauge & Regulator Tuning',
+        desc: 'Switch on power for the quiet oil-free pump and turn the central rotary Vacuum Regulator knob while reading the analog MPa negative-pressure gauge to match adult, pediatric, or surgical suction levels.',
+      },
+      {
+        num: '03',
+        title: 'Fluid Monitoring & Easy-Clean Care',
+        desc: 'Track aspirate volumes continuously through the graduated glass markings (1,000 mL), empty and sanitize jars cleanly, and wipe down the molded ABS housing before moving via the top carry handle or rear pull bar.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Operating Theatre Surgical Aspiration: Clearing blood, irrigation saline, and secretions steadily into dual glass jars during theatre procedures.',
+      'Ward Tracheostomy & Airway Clearance: Delivering low-noise, oil-mist-free mucus suctioning safely beside ICU and inpatient beds.',
+      'Maternity & Obstetric Fluid Evacuation: Tracking high fluid volumes visibly across dual graduated transparent glass jars protected by overflow shutoff valves.',
+      'Emergency & Outpatient Minor Procedures: Transporting dependable vacuum suction quickly between treatment bays via the top handle and rear pull bar.',
+    ],
+    highlights: [
+      {
+        title: 'Dual Collection System',
+        description:
+          'Features two transparent, graduated glass collection jars (1,000 mL markings visible on this unit; larger 2,500 mL versions exist in the same chassis) held securely by front-facing brackets for continuous fluid monitoring.',
+      },
+      {
+        title: 'Adjustable Vacuum Control',
+        description:
+          'Includes an analog negative-pressure gauge (measured in MPa) paired with a central rotary Vacuum Regulator knob for precise suction adjustment.',
+      },
+      {
+        title: 'Overflow & Contamination Protection',
+        description:
+          'Built-in overflow valves inside the bottle stoppers and an inline bacterial filter (the white circular disc between the jars) prevent fluids or aerosols from entering and damaging the internal pump.',
+      },
+      {
+        title: 'Oil-Free Pump Design',
+        description:
+          'Utilizes a maintenance-free, oil-free piston or diaphragm pump engineered for low-noise operation and long service life without oil mist pollution.',
+      },
+      {
+        title: 'Portable & Easy-Clean Housing',
+        description:
+          'Constructed with a molded ABS plastic shell, a top molded carry handle, and a rear pull bar for moving between hospital wards, operating rooms, or clinics.',
+      },
+    ],
+    features: [
+      {
+        title: 'Dual Graduated Glass Jars',
+        description: 'Two transparent collection jars (1,000 mL markings; 2,500 mL options) in front brackets.',
+        icon: 'maximize',
+      },
+      {
+        title: 'MPa Gauge & Rotary Regulator',
+        description: 'Analog MPa negative-pressure dial paired with central Vacuum Regulator knob.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Overflow Valves & Bacterial Filter',
+        description: 'Stopper overflow protection plus inline disc bacterial filter safeguard the pump.',
+        icon: 'shield',
+      },
+      {
+        title: 'Quiet Oil-Free Piston/Diaphragm Pump',
+        description: 'Maintenance-free, low-noise aspiration with zero oil-mist contamination.',
+        icon: 'activity',
+      },
+      {
+        title: 'Molded ABS Carry & Pull Shell',
+        description: 'Easy-clean ABS body with top handle and rear pull bar for ward and OR mobility.',
+        icon: 'check',
+      },
+    ],
+    specifications: [
+      { label: 'Collection System', value: 'Dual transparent graduated glass jars (1,000 mL markings; 2,500 mL chassis options) in front brackets' },
+      { label: 'Vacuum Control', value: 'Analog MPa negative-pressure gauge + central rotary Vacuum Regulator knob' },
+      { label: 'Pump Protection', value: 'Built-in stopper overflow valves and inline disc bacterial filter between jars' },
+      { label: 'Pump Mechanism', value: 'Maintenance-free, low-noise oil-free piston or diaphragm pump (no oil mist)' },
+      { label: 'Housing & Portability', value: 'Easy-clean molded ABS shell with top molded carry handle and rear pull bar' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  'mindray-bc10-auto-hematology-analyzer': {
+    productType: 'Mindray BC-10 3-Part Differential Auto Hematology Analyzer',
+    application: '20-Parameter CBC Testing, 3 Histograms & Bi-Directional HL7 LIS Workflow',
+    clinicalUse: 'Primary Care Clinics, Pediatric Labs, Outpatient Laboratories & Small Hospitals',
+    manufacturer: 'Mindray Bio-Medical Electronics (FAB Verified Supply)',
+    overview:
+      'A compact Mindray BC-10 3-part automated hematology analyzer engineered to measure 20 clinical CBC parameters and display 3 synchronized histograms (WBC, RBC, PLT) on a crisp 8.4-inch color TFT touchscreen. Processing up to 30 samples per hour from just ≤9 µL whole blood (or ≤20 µL prediluted), it runs economically on three cyanide-free reagents (diluent, lyse, and probe cleanser), stores up to 50,000 results onboard with an integrated thermal printer, and links cleanly via 4 USB ports and an HL7 bi-directional LAN LIS port.',
+    howItWorks:
+      'The analyzer aspirates ≤9 µL of whole blood (or ≤20 µL prediluted micro-sample) through the front probe and mixes it cleanly with cyanide-free diluent and lyse reagents inside counting chambers. Electrical impedance and colorimetric hemoglobin sensors quantify 20 parameters—including a 3-part WBC differential—and plot live WBC, RBC, and PLT histograms onto the 8.4-inch TFT touchscreen before printing or transmitting results via HL7 LIS.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Three-Reagent Setup & 8.4" TFT Mode Selection',
+        desc: 'Connect the three cyanide-free reagents (diluent, lyse, and probe cleanser), confirm QC readiness on the 8.4-inch color TFT touchscreen, and choose Whole Blood (≤9 µL) or Prediluted (≤20 µL) mode.',
+      },
+      {
+        num: '02',
+        title: 'Precision Probe Aspiration & Counting',
+        desc: 'Present an open EDTA sample tube or prediluted micro-vial beneath the sampling probe to initiate automated 20-parameter analysis at up to 30 samples per hour.',
+      },
+      {
+        num: '03',
+        title: 'Synchronized Histograms, Storage & HL7 Export',
+        desc: 'Inspect the 3 synchronized WBC/RBC/PLT histograms alongside numeric counts on one screen, archive automatically in the 50,000-result memory, print thermally, or push via USB/LAN HL7 LIS.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Primary Care & Clinic Routine CBCs: Running up to 30 complete 20-parameter 3-part differential blood counts every hour smoothly.',
+      'Pediatric & Capillary Micro-Sampling: Minimizing draw volume discomfort in infants and elderly patients using ≤9 µL whole blood or ≤20 µL prediluted blood.',
+      'Hospital Labs with LIS Connectivity: Syncing records directly to hospital LIS systems over bi-directional HL7 LAN and 4 USB ports alongside 50,000-result internal backup.',
+      'Cost-Controlled Reagent Operations: Simplifying inventory and cutting per-test cost using only three cyanide-free reagents (diluent, lyse, probe cleanser).',
+    ],
+    highlights: [
+      {
+        title: 'Comprehensive CBC Testing',
+        description:
+          'Measures 20 clinical parameters (including a 3-part WBC differential) and displays 3 synchronized histograms for WBC, RBC, and PLT on a single screen.',
+      },
+      {
+        title: 'Steady Throughput',
+        description:
+          'Processes up to 30 samples per hour, making it ideal for daily routine complete blood counts in primary care clinics.',
+      },
+      {
+        title: 'Minimal Sample Volume',
+        description:
+          'Requires only ≤9 µL of whole blood (or ≤20 µL in prediluted mode), which is especially helpful for pediatric or capillary draws.',
+      },
+      {
+        title: 'Low Operating Cost',
+        description:
+          'Operates with just three cyanide-free reagents (diluent, lyse, and probe cleanser), reducing consumable expenses and maintenance.',
+      },
+      {
+        title: 'Intuitive Touchscreen & Large Storage',
+        description:
+          'Features an 8.4-inch color TFT touchscreen, a built-in thermal printer, and onboard memory for up to 50,000 patient results.',
+      },
+      {
+        title: 'Flexible Connectivity',
+        description:
+          'Equipped with 4 USB ports and a LAN port supporting HL7 bi-directional LIS integration for seamless lab data management.',
+      },
+    ],
+    features: [
+      {
+        title: '20 Parameters + 3-Part Diff + Histograms',
+        description: 'Displays 20 CBC metrics with synchronized WBC, RBC, and PLT histograms on one screen.',
+        icon: 'activity',
+      },
+      {
+        title: '30 Samples/Hr & ≤9 µL Micro-Volume',
+        description: 'Steady clinic throughput using ≤9 µL whole blood or ≤20 µL in prediluted mode.',
+        icon: 'zap',
+      },
+      {
+        title: '3 Cyanide-Free Economical Reagents',
+        description: 'Diluent, lyse, and probe cleanser minimize consumable cost and routine maintenance.',
+        icon: 'shield',
+      },
+      {
+        title: '8.4" TFT Touchscreen & 50,000 Memory',
+        description: 'Color TFT interface paired with built-in thermal printer and 50,000-result storage.',
+        icon: 'monitor',
+      },
+      {
+        title: '4 × USB & HL7 Bi-Directional LAN LIS',
+        description: 'Seamless external device support and automated lab information system integration.',
+        icon: 'sliders',
+      },
+    ],
+    specifications: [
+      { label: 'Parameters & Histograms', value: '20 parameters (3-part WBC differential) + 3 synchronized histograms (WBC, RBC, PLT)' },
+      { label: 'Throughput & Sample Volume', value: 'Up to 30 samples/hour; ≤9 µL whole blood or ≤20 µL prediluted mode' },
+      { label: 'Reagent System', value: '3 cyanide-free reagents only: diluent, lyse, and probe cleanser' },
+      { label: 'Display & Printout', value: '8.4-inch color TFT touchscreen with built-in thermal printer' },
+      { label: 'Data Storage & Interfaces', value: 'Onboard memory for 50,000 results; 4 USB ports + LAN port (HL7 bi-directional LIS)' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  'abs-medical-emergency-crash-cart-trolley': {
+    productType: '5-Drawer Reinforced ABS Emergency Resuscitation Crash Cart',
+    application: 'Code Blue Cardiac Resuscitation, Locked Emergency Medications & Airway Staging',
+    clinicalUse: 'Emergency Rooms, ICU, Operating Theatres, Recovery Bays & General Wards',
+    manufacturer: 'FAB Medical Critical Care & Emergency Partners',
+    overview:
+      'A high-impact, easy-to-sanitize ABS emergency crash cart trolley reinforced with sturdy corner columns and four heavy-duty silent swivel casters with front foot brakes. Built for rapid clinical organization with 5 smooth-gliding central-locking drawers (two small upper, two medium middle, and one deep bottom drawer with adjustable dividers and exterior labels), a recessed blue ABS top tray with three-sided stainless steel guardrails, a retractable stainless steel left work shelf, height-adjustable IV pole, sharps container basket, and color-coded side waste bins.',
+    howItWorks:
+      'When an emergency occurs, clinicians release the front caster brakes and roll the reinforced ABS cart directly to the bedside with defibrillators or patient monitors secured inside the recessed guardrail top tray. Unlocking the keyed central lock gives instant access to labeled, subdivided emergency medications and airway kits while the left pull-out stainless shelf expands sterile prep workspace alongside integrated IV infusion and sharps/waste disposal.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Divider Organization & Keyed Central Lock',
+        desc: 'Arrange emergency drugs, syringes, intubation blades, and resuscitation kits inside the 5 divided drawers, insert exterior drawer labels, and engage the keyed central lock until deployment.',
+      },
+      {
+        num: '02',
+        title: 'Rapid Transit & Front Brake Locking',
+        desc: 'Roll swiftly across corridors with monitors and defibrillators held safely inside the raised blue ABS top guardrail tray, then press the front caster foot brakes beside the patient.',
+      },
+      {
+        num: '03',
+        title: 'Slide-Out Workspace & Clinical Waste Sorting',
+        desc: 'Unlock all drawers, pull out the left stainless-steel work shelf for emergency drug preparation, adjust the telescopic IV pole, and dispose needles and waste safely into the sharps basket and color-coded bins.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Cardiac Arrest & Code Blue Response: Carrying defibrillators, CPR boards, airway tubes, and resuscitation medications to inpatient emergencies in seconds.',
+      'ICU & High-Dependency Airway Care: Organizing vascular access, suction consumables, and ACLS medications across 5 clearly labeled divider drawers.',
+      'Operating Theatre Anesthesia Staging: Expanding preparation space cleanly using the retractable stainless-steel left side shelf and telescopic IV pole.',
+      'Emergency Triage & Ward Medications: Sorting biohazard sharps (yellow/red holders) and general clinical refuse right at the point of emergency care.',
+    ],
+    highlights: [
+      {
+        title: 'Tiered Storage & Central Locking',
+        description:
+          'Features 5 smooth-gliding drawers (two small upper drawers, two medium middle drawers, and one deep bottom drawer) equipped with internal adjustable dividers, exterior label slots, and a keyed central lock to secure emergency medications.',
+      },
+      {
+        title: 'Slide-Out Side Work Shelf',
+        description:
+          'Includes a retractable stainless-steel side tray (visible on the left) that pulls out to expand workspace during urgent procedures.',
+      },
+      {
+        title: 'Recessed Top Tray with Guardrails',
+        description:
+          'Built with a raised-edge blue ABS countertop and three-sided stainless-steel guardrails to keep monitors, defibrillators, or drug trays from sliding off during transport.',
+      },
+      {
+        title: 'Integrated Clinical Accessories',
+        description:
+          'Comes outfitted with a height-adjustable telescopic IV pole, a side utility basket holding sharps/needle disposal containers (yellow/red), and color-coded waste bins for clinical waste sorting.',
+      },
+      {
+        title: 'Durable & Maneuverable Frame',
+        description:
+          'Constructed from high-impact, easy-to-sanitize ABS plastic reinforced with corner columns, rolling on four heavy-duty silent swivel casters with front foot brakes.',
+      },
+    ],
+    features: [
+      {
+        title: '5-Drawer Divider & Keyed Central Lock',
+        description: '2 small upper, 2 medium middle, and 1 deep bottom drawer with labels and central key lock.',
+        icon: 'shield',
+      },
+      {
+        title: 'Slide-Out Stainless Side Work Shelf',
+        description: 'Retractable left-side stainless-steel tray expands urgent procedure workspace instantly.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Recessed Top & 3-Sided Guardrails',
+        description: 'Raised blue ABS deck with stainless rails secures monitors and defibrillators in transit.',
+        icon: 'sliders',
+      },
+      {
+        title: 'IV Pole, Sharps Basket & Waste Bins',
+        description: 'Telescopic IV pole paired with needle sharps containers and color-coded waste bins.',
+        icon: 'activity',
+      },
+      {
+        title: 'ABS Corner-Reinforced Swivel Frame',
+        description: 'High-impact easy-clean ABS body on 4 heavy-duty silent casters with front foot brakes.',
+        icon: 'check',
+      },
+    ],
+    specifications: [
+      { label: 'Drawer Configuration', value: '5 smooth-gliding drawers (2 small upper, 2 medium middle, 1 deep bottom) + dividers & labels' },
+      { label: 'Security & Work Surface', value: 'Keyed central drawer lock; recessed blue ABS top with 3-sided stainless guardrails; slide-out left shelf' },
+      { label: 'Integrated Accessories', value: 'Telescopic height-adjustable IV pole, side sharps basket (yellow/red containers), color-coded waste bins' },
+      { label: 'Body & Mobility', value: 'High-impact easy-clean ABS plastic with corner columns; 4 silent swivel casters with front foot brakes' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+
+  '80-1-electric-benchtop-centrifuge': {
+    productType: '6-Tube Fixed-Angle 80-1 Electric Benchtop Centrifuge',
+    application: 'Routine Blood Serum/Plasma Separation, Urine Sedimentation & PRP Prep',
+    clinicalUse: 'Hospital Labs, Primary Care Clinics, Aesthetics/PRP & Academic Laboratories',
+    manufacturer: 'FAB Medical Laboratory Equipment Partners',
+    overview:
+      'A classic 80-1 electric benchtop laboratory centrifuge housed in a compact painted steel/iron chassis with a hinged blue top dust cover and anti-vibration rubber suction feet. Accommodates 6 × 20 mL tubes inside a 45-degree fixed-angle rotor driven smoothly up to 3,000–4,000 RPM (~1,790 × g RCF) via an illuminated green rocker power switch, right-hand stepless rotary speed dial, and front mechanical timer (0–30 minutes; 0–60 minute variants also common).',
+    howItWorks:
+      'A balanced 45-degree 6 × 20 mL fixed-angle rotor spins smoothly inside the heavy painted steel/iron chamber anchored by countertop rubber suction feet. Clinicians toggle the illuminated green rocker switch, set spin time on the mechanical timer dial for auto-shutoff, and ramp RPM cleanly with the stepless right-hand dial up to 3,000–4,000 RPM (~1,790 × g RCF) to pellet cells and sediments cleanly.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Balanced 6 × 20 mL 45° Rotor Loading',
+        desc: 'Ensure the rubber suction feet grip a flat countertop cleanly, load matched pairs of 20 mL tubes evenly opposite each other in the 6-tube 45-degree fixed-angle rotor, and lower the hinged top dust cover.',
+      },
+      {
+        num: '02',
+        title: 'Timer Setting & Stepless Speed Dialing',
+        desc: 'Press the illuminated green rocker power switch, turn the left mechanical timer dial (0–30 minutes) to the required duration, and gradually turn the right rotary speed dial up to 3,000–4,000 RPM (~1,790 × g).',
+      },
+      {
+        num: '03',
+        title: 'Automatic Shutoff & Clean Harvesting',
+        desc: 'Let the built-in mechanical timer stop power automatically and allow the rotor to spin down gently before raising the hinged cover to aspirate serum, plasma, or PRP.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Blood Serum & Plasma Separation: Pelleting red cells cleanly from 6 × 20 mL blood tubes for chemistry, serology, and diagnostics.',
+      'Urine Sedimentation & Microscopy: Concentrating urinary casts, crystals, and cells at controlled low-to-medium speeds.',
+      'PRP (Platelet-Rich Plasma) Prep: Separating autologous platelet-rich plasma smoothly in outpatient clinics and minor regenerative workflows.',
+      'Routine Clinic & Teaching Lab Duty: Running simple, low-maintenance analog spins daily on quiet vibration-damped countertops.',
+    ],
+    highlights: [
+      {
+        title: '6-Tube Fixed-Angle Rotor',
+        description:
+          'Holds 6 × 20 mL centrifuge tubes in a 45-degree fixed-angle rotor, making it ideal for routine blood serum/plasma separation, urine sedimentation, and PRP preparation.',
+      },
+      {
+        title: 'Stepless Speed Regulation',
+        description:
+          'Adjusts smoothly up to 3,000–4,000 RPM (generating up to ~1,790 × g relative centrifugal force) via the right-hand rotary speed dial.',
+      },
+      {
+        title: 'Built-In Mechanical Timer',
+        description:
+          'Features a front timer dial (0–30 minutes on this specific panel, with 0–60 minute versions also common) for automatic shutoff once a spin cycle finishes.',
+      },
+      {
+        title: 'Compact & Stable Metal Housing',
+        description:
+          'Built with a durable painted steel/iron chassis, hinged top dust cover, and rubber suction feet to minimize vibration and noise on lab countertops.',
+      },
+      {
+        title: 'Simple Analog Controls',
+        description:
+          'Uses an illuminated green rocker power switch alongside two large mechanical dials for straightforward, low-maintenance daily operation.',
+      },
+    ],
+    features: [
+      {
+        title: '6 × 20 mL 45° Fixed-Angle Rotor',
+        description: 'Sized cleanly for routine serum/plasma tubes, urine sedimentation, and PRP.',
+        icon: 'activity',
+      },
+      {
+        title: 'Stepless 3,000–4,000 RPM (~1,790 × g)',
+        description: 'Right-hand rotary dial delivers smooth stepless speed control up to ~1,790 × g.',
+        icon: 'sliders',
+      },
+      {
+        title: '0–30 Min Auto-Shutoff Timer',
+        description: 'Front mechanical timer dial (0–30 min / 0–60 min versions) ends runs automatically.',
+        icon: 'clock',
+      },
+      {
+        title: 'Painted Steel/Iron + Suction Feet',
+        description: 'Heavy metal housing, hinged dust lid, and suction feet keep noise and vibration low.',
+        icon: 'shield',
+      },
+      {
+        title: 'Illuminated Rocker & Dual Dials',
+        description: 'Green illuminated power rocker and twin analog dials for low-maintenance daily use.',
+        icon: 'check',
+      },
+    ],
+    specifications: [
+      { label: 'Model & Rotor', value: '80-1 Electric Benchtop Centrifuge; 6 × 20 mL tubes in 45-degree fixed-angle rotor' },
+      { label: 'Speed & RCF', value: 'Stepless rotary speed regulation up to 3,000–4,000 RPM (~1,790 × g RCF)' },
+      { label: 'Timer Range', value: 'Built-in front mechanical timer (0–30 minutes on this panel; 0–60 min versions available)' },
+      { label: 'Housing & Stability', value: 'Painted steel/iron chassis, hinged top dust cover, and vibration-damping rubber suction feet' },
+      { label: 'Controls & Uses', value: 'Illuminated green power switch + dual mechanical dials; serum/plasma, urine, PRP' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
 };
 
 /**
