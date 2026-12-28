@@ -6355,6 +6355,784 @@ const equipmentKnowledge = {
       { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
     ],
   },
+
+  'modern-neonatal-care-station': {
+    productType: 'Dual Infant Radiant Warmer & Enclosed Neonatal Incubator Care Station',
+    application: 'Open Delivery-Room Resuscitation & Closed NICU Intensive Thermal Care',
+    clinicalUse: 'Maternity Delivery Suites, NICU, Special Care Baby Units (SCBU) & Pediatrics',
+    manufacturer: 'FAB Medical Maternal & Neonatal Partners',
+    overview:
+      'An integrated open-to-closed neonatal thermal care workstation combining an Infant Radiant Warmer (15 kg capacity waterproof mattress, four fold-down acrylic guardrails, manual Trendelenburg tilt crank, overhead exam light, APGAR timer, stainless-steel IV pole, swivel monitor tray, and under-bed X-ray cassette tray) with an enclosed Neonatal Incubator (clear acrylic canopy, two elbow-operated front hand ports, and tubing grommets). Both units incorporate microprocessor servo LED controllers supporting Air, Manual, and Baby (skin-sensor) modes, comprehensive audible/visual alarms, lower storage shelves, and four lockable casters.',
+    howItWorks:
+      'Microprocessor LED servo controllers on both units continuously read skin-probe and chamber sensors across Air, Manual, and Baby modes to regulate radiant heater output on the open warmer bed and warm convected air inside the enclosed acrylic incubator canopy—triggering immediate audible and visual alarms for over-temperature, sensor faults, airflow changes, or power failure while elbow hand ports and tilt/X-ray trays allow intervention without thermal loss.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Pre-Warming, APGAR & Open Resuscitation',
+        desc: 'Pre-warm the 15 kg waterproof radiant warmer mattress, engage overhead examination lighting and the built-in APGAR timer at birth, drop the fold-down acrylic guardrails for unobstructed team access, and tilt smoothly via the Trendelenburg hand crank.',
+      },
+      {
+        num: '02',
+        title: 'Servo Temperature Regulation & Procedures',
+        desc: 'Select Baby (skin-sensor), Air, or Manual mode on the digital LED controller, stage monitors and infusions on the swivel side tray and stainless IV pole, and slide imaging cassettes under the bed X-ray tray without disturbing the newborn.',
+      },
+      {
+        num: '03',
+        title: 'Closed Incubator Thermal Continuity',
+        desc: 'Transfer stabilized or preterm neonates into the enclosed acrylic incubator hood, accessing the infant cleanly through the two elbow-operated front hand ports and tubing grommets while audible/visual safety alarms guard temperature, sensors, airflow, and power.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Delivery Room Newborn Resuscitation: Providing immediate open radiant heat, overhead exam lighting, APGAR timing, and 15 kg tilt-bed access right at birth.',
+      'NICU Intensive Thermal Isolation: Maintaining steady warmth and humidity inside the clear acrylic incubator canopy using Air or Baby skin-servo control.',
+      'Bedside Phototherapy, IV & X-Ray Care: Supporting lines via the stainless IV pole, swivel monitor tray, tubing grommets, and under-bed X-ray cassette tray without moving the baby.',
+      'Maternity-to-NICU Seamless Transfers: Rolling stably across wards on powder-coated steel carts with spacious storage shelves and four lockable swivel casters.',
+    ],
+    highlights: [
+      {
+        title: 'Complete Open-to-Closed Neonatal Workflow',
+        description:
+          'Combines an overhead Infant Radiant Warmer for immediate delivery-room resuscitation with an enclosed Neonatal Incubator for sustained intensive thermal care.',
+      },
+      {
+        title: 'Microprocessor Servo Temperature Control',
+        description:
+          'Both units feature intuitive digital LED controllers offering Air, Manual, and Baby (skin-sensor) modes to maintain precise, stable warmth.',
+      },
+      {
+        title: 'Comprehensive Safety Alarm System',
+        description:
+          'Built-in audible and visual alerts immediately notify staff of over-temperature conditions, sensor disconnections, airflow deviations, or power failures.',
+      },
+      {
+        title: 'Unobstructed Resuscitation & Tilt Bed',
+        description:
+          'The warmer features a 15 kg capacity waterproof mattress, four fold-down acrylic guardrails, and a manual hand-crank wheel for effortless Trendelenburg/anti-Trendelenburg bed tilting.',
+      },
+      {
+        title: 'Heat-Retaining Incubator Hood & Access Ports',
+        description:
+          'The incubator uses a clear acrylic canopy with two elbow-operated front hand ports and tubing grommets so clinicians can handle the infant without losing internal heat or humidity.',
+      },
+      {
+        title: 'Built-In APGAR Timer & Examination Light',
+        description:
+          'Integrated overhead examination lighting and a dedicated APGAR timer on the warmer streamline critical newborn assessments right after birth.',
+      },
+      {
+        title: 'Clinical Mounting & Diagnostic Convenience',
+        description:
+          'Equipped with a stainless-steel IV pole, a swivel side monitor tray, and an under-bed X-ray cassette tray to perform procedures and imaging without moving the baby.',
+      },
+      {
+        title: 'Heavy-Duty Mobile Ward Design',
+        description:
+          'Both units sit on powder-coated steel carts with spacious lower storage shelves and four lockable swivel casters for smooth, stable movement across maternity and NICU wards.',
+      },
+    ],
+    features: [
+      {
+        title: 'Open Warmer + Closed Incubator',
+        description: 'Complete neonatal workflow spanning delivery-room resuscitation to intensive NICU care.',
+        icon: 'activity',
+      },
+      {
+        title: 'Microprocessor Air / Manual / Baby Servo',
+        description: 'Dual digital LED controllers with audible/visual temp, sensor, airflow, and power alarms.',
+        icon: 'sliders',
+      },
+      {
+        title: '15 kg Tilt Bed, Exam Light & APGAR Timer',
+        description: 'Waterproof bed with 4 fold-down rails, Trendelenburg hand crank, exam light, and APGAR timer.',
+        icon: 'clock',
+      },
+      {
+        title: 'Acrylic Canopy & Elbow Hand Ports',
+        description: 'Dual elbow-operated front ports and tubing grommets preserve internal heat and humidity.',
+        icon: 'shield',
+      },
+      {
+        title: 'IV Pole, Monitor & X-Ray Cassette Trays',
+        description: 'Stainless IV stand, swivel monitor tray, under-bed X-ray tray, and lockable mobile carts.',
+        icon: 'maximize',
+      },
+    ],
+    specifications: [
+      { label: 'Integrated System', value: 'Open Infant Radiant Warmer + Enclosed Neonatal Incubator dual station' },
+      { label: 'Temperature Control', value: 'Microprocessor digital LED servo controllers (Air, Manual, and Baby skin-sensor modes)' },
+      { label: 'Safety Alarms', value: 'Audible/visual alerts for over-temperature, sensor disconnect, airflow deviation, and power failure' },
+      { label: 'Warmer Bed & Imaging', value: '15 kg waterproof mattress, 4 fold-down guardrails, Trendelenburg crank, APGAR timer, exam light, X-ray tray' },
+      { label: 'Incubator Canopy', value: 'Clear acrylic hood with 2 elbow-operated front hand ports and tubing grommets' },
+      { label: 'Mobility & Mounting', value: 'Powder-coated steel carts, lower storage shelves, 4 lockable casters, stainless IV pole & monitor tray' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+  'stainless-steel-medical-examination-couch': {
+    productType: 'Clinical OPD & Consultation Room Examination Table',
+    application: 'Patient Physical Examinations, Consultations & Minor Outpatient Procedures',
+    clinicalUse: 'Outpatient Departments (OPD), General Clinics, Maternity Checkups & Triage Bays',
+    manufacturer: 'FAB Medical Clinical Furniture Partners',
+    overview: 'Heavy-duty Stainless Steel Medical Examination Couch built from Grade 201 or 304 square tubing with welded H-frame crossbars (150–200 kg load rating), a multi-angle manual ratchet backrest (0° to 60°–70°), waterproof PU/PVC high-density foam padding, and non-slip rubber feet.',
+    howItWorks: 'The examination couch combines a rigid knock-down H-frame stainless steel chassis with a hinged two-piece padded deck supported beneath the head section by a multi-notch mechanical ratchet bar for rapid, power-free posture positioning.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Knock-Down Assembly & Non-Slip Footing',
+        desc: 'Assemble the welded square stainless steel side frames and H-frame crossbars on-site, ensuring the four heavy-duty black rubber end caps rest evenly on the clinic floor to prevent slipping and floor damage.',
+      },
+      {
+        num: '02',
+        title: 'Multi-Angle Ratchet Backrest Adjustment',
+        desc: 'Lift the head cushion section smoothly from flat (0°) up to 60°–70° so the manual mechanical ratchet support bar locks into the desired examination or consultation angle.',
+      },
+      {
+        num: '03',
+        title: 'Disinfectant Wipe-Down & 150–200 kg Stability',
+        desc: 'Position patients safely up to 150–200 kg across the two-piece high-density foam mattress, and wipe the waterproof black PU/PVC synthetic leather clean with clinical disinfectants between appointments.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Outpatient Consultations & Diagnostics: Provides a stable, hygienic examination platform for general practitioners, OPD rooms, and specialist clinics.',
+      'Vital Signs & Physical Exams: Supports flat (0°) or elevated (up to 60°–70°) patient positioning for abdominal, respiratory, ECG, and blood pressure checks.',
+      'Clinic & Minor Procedures: Accommodates wound dressing changes, suturing, injections, and routine point-of-care patient assessments.',
+      'Maternity & General Ward Checkups: Offers corrosion-resistant, wipe-clean clinical seating and examination support across triage, antenatal, and ward treatment bays.',
+    ],
+    highlights: [
+      {
+        title: 'Rust-Resistant Stainless Steel Frame',
+        description: 'Built from heavy-duty square stainless steel tubing (typically Grade 201 or 304) with welded H-frame crossbars for long-term corrosion resistance and high load stability (rated up to 150–200 kg).',
+      },
+      {
+        title: 'Multi-Angle Ratchet Backrest',
+        description: 'Features a manual mechanical ratchet support bar beneath the head section that adjusts smoothly from flat (0°) up to 60°–70° to accommodate different consultation and examination postures.',
+      },
+      {
+        title: 'Waterproof & Easy-Clean Padded Mattress',
+        description: 'Topped with a two-piece high-density foam cushion upholstered in black waterproof PU/PVC synthetic leather that resists tears and wipes clean easily with clinical disinfectants.',
+      },
+      {
+        title: 'Non-Slip Protective Rubber Feet',
+        description: 'Equipped with heavy-duty black rubber end caps on all four legs to prevent floor scratching and keep the table firmly planted during patient transfers.',
+      },
+      {
+        title: 'Standard Clinical Dimensions & Knock-Down Design',
+        description: 'Typically measures around 180–190 cm (L) × 60–65 cm (W) × 65–75 cm (H) and disassembles easily for compact shipping and quick clinic setup.',
+      },
+    ],
+    features: [
+      {
+        title: 'Rust-Resistant H-Frame Steel (150–200 kg)',
+        description: 'Grade 201 or 304 square stainless steel tubing with welded H-frame crossbars.',
+        icon: 'shield',
+      },
+      {
+        title: 'Multi-Angle Ratchet Backrest (0°–70°)',
+        description: 'Manual mechanical ratchet bar adjusts smoothly from flat up to 60°–70°.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Waterproof PU/PVC Foam Cushion',
+        description: 'Two-piece high-density foam mattress wipes clean fast with clinical disinfectants.',
+        icon: 'activity',
+      },
+      {
+        title: 'Non-Slip Feet & Knock-Down Frame',
+        description: 'Heavy-duty rubber end caps protect floors; 180–190 × 60–65 × 65–75 cm knock-down frame.',
+        icon: 'maximize',
+      },
+    ],
+    specifications: [
+      { label: 'Frame Construction', value: 'Heavy-duty square stainless steel tubing (Grade 201 or 304) with welded H-frame crossbars' },
+      { label: 'Load Stability Rating', value: '150–200 kg' },
+      { label: 'Backrest Adjustment', value: 'Manual mechanical ratchet support bar, flat (0°) up to 60°–70°' },
+      { label: 'Mattress & Upholstery', value: 'Two-piece high-density foam cushion with waterproof black PU/PVC synthetic leather' },
+      { label: 'Base Feet', value: 'Heavy-duty non-slip black rubber end caps on all four legs' },
+      { label: 'Dimensions & Assembly', value: '180–190 cm (L) × 60–65 cm (W) × 65–75 cm (H); knock-down design for compact shipping' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+  'rollator-walker': {
+    productType: '4-Wheel Folding Aluminum Rollator Walker with Seat & Brakes',
+    application: 'Assisted Walking Mobility, Rest Seating & Rehabilitation Support',
+    clinicalUse: 'Physiotherapy, Post-Op Ward Ambulation, Geriatric Care & Home Mobility',
+    manufacturer: 'FAB Medical Rehabilitation & Mobility Partners',
+    overview: 'A lightweight anodized red aluminum 4-wheel rollator walker engineered with a hinged X-brace folding frame, star-knob height-adjustable handles, dual-function loop handbrakes (squeeze to slow, push down to park-lock rear wheels), a thick water-resistant black vinyl padded flip-up seat with curved foam backrest bar, and a removable under-seat coated steel wire storage basket.',
+    howItWorks: 'Swivel front solid castors steer smoothly around indoor corridors and outdoor walkways while cable-actuated loop handbrakes engage rear wheel brake shoes—squeezing upward modulates walking speed, and pushing downward locks both rear wheels securely before the user sits onto the padded vinyl seat and curved backrest.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Unfold Frame & Customize Handle Height',
+        desc: 'Open the anodized red aluminum X-brace frame until it locks flat, hang the coated steel wire basket under the flip-up seat frame, and loosen/tighten the star-shaped locking knobs to match ergonomic wrist height.',
+      },
+      {
+        num: '02',
+        title: 'Guided Walking & Squeeze Braking',
+        desc: 'Walk upright behind the ergonomic grips as the front swivel castors steer smoothly and fixed rear castors track straight, pulling the dual-function loop levers upward whenever you need controlled deceleration.',
+      },
+      {
+        num: '03',
+        title: 'Park-Lock Rear Wheels & Rest Seated',
+        desc: 'Before sitting, push both loop handbrakes firmly downward until they click to lock the rear wheels in place, then rest safely on the water-resistant black vinyl cushion against the curved foam-padded backrest.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Hospital Ward & Rehab Ambulation: Supports supervised post-operative walking recovery, balance training, and physiotherapy gait practice.',
+      'Built-In Rest Stops Anywhere: Lets elderly or fatigued users lock the rear brakes downward and sit comfortably on the padded vinyl seat and curved backrest.',
+      'Personal & Clinic Transport: Carries groceries, oxygen accessories, medical charts, or personal bags in the removable coated wire basket under the flip-up seat.',
+      'Travel & Compact Home Storage: Collapses flat via the hinged X-brace frame for effortless placement into car trunks, hospital closets, or bedside corners.',
+    ],
+    highlights: [
+      {
+        title: 'Dual-Function Loop Handbrakes',
+        description: 'Equipped with ergonomic handles and dual-action loop brake levers—pull upward to slow down while walking, or push downward to lock the rear wheels securely in place before sitting.',
+      },
+      {
+        title: 'Padded Seat & Curved Backrest',
+        description: 'Features a thick, water-resistant black vinyl seat cushion paired with a curved foam-padded backrest bar so the user can stop and rest comfortably at any time.',
+      },
+      {
+        title: 'Under-Seat Wire Storage Basket',
+        description: 'Includes a removable coated steel wire basket tucked beneath the flip-up seat for carrying groceries, personal bags, or medical essentials.',
+      },
+      {
+        title: 'Height-Adjustable Handles',
+        description: 'Allows easy handle height customization via star-shaped locking knobs on the frame to fit different user heights and maintain proper posture.',
+      },
+      {
+        title: 'Lightweight Folding Aluminum Frame',
+        description: 'Built from anodized red aluminum tubing with a hinged X-brace folding mechanism that collapses flat for car trunks or closet storage, rolling on four smooth-gliding solid castor wheels (swivel front wheels, fixed rear wheels).',
+      },
+    ],
+    features: [
+      {
+        title: 'Dual-Action Loop Handbrakes',
+        description: 'Pull upward to slow while walking; push downward to park-lock rear wheels before sitting.',
+        icon: 'shield',
+      },
+      {
+        title: 'Padded Vinyl Seat & Curved Backrest',
+        description: 'Thick water-resistant black vinyl flip-up cushion with curved foam backrest bar.',
+        icon: 'activity',
+      },
+      {
+        title: 'Removable Under-Seat Wire Basket',
+        description: 'Coated steel wire basket neatly carries bags, groceries, and clinical essentials.',
+        icon: 'package',
+      },
+      {
+        title: 'Star-Knob Fit & X-Brace Fold',
+        description: 'Tool-free star locking knobs adjust handle height; red aluminum X-frame folds flat.',
+        icon: 'sliders',
+      },
+    ],
+    specifications: [
+      { label: 'Brake System', value: 'Dual-function loop handbrakes (pull up to slow; push down to lock rear wheels)' },
+      { label: 'Seat & Backrest', value: 'Thick water-resistant black vinyl flip-up padded seat with curved foam-padded backrest bar' },
+      { label: 'Storage Basket', value: 'Removable coated steel wire basket under the flip-up seat' },
+      { label: 'Handle Adjustment', value: 'Ergonomic handles height-adjustable via star-shaped frame locking knobs' },
+      { label: 'Frame & Wheels', value: 'Anodized red aluminum X-brace folding frame; 4 solid castor wheels (swivel front, fixed rear)' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+  'ez-cleanser': {
+    productType: 'IVD Enzymatic Hematology Analyzer Cleaning Reagent (Mindray 3-Part Series)',
+    application: 'Enzymatic Counting Bath, Tubing & Aperture Preventive Cleaning',
+    clinicalUse: 'Hematology Laboratories, Hospital Diagnostic Labs & Primary Care Clinics',
+    manufacturer: 'FAB Medical IVD Reagent Partners',
+    overview: 'E-Z Cleanser is a ready-to-use enzymatic IVD liquid reagent formulated with proteolytic enzymes and surfactants to break down protein buildup, fibrin, and residual hemoglobin inside counting baths and fluidic tubing of Mindray 3-part differential hematology analyzers (BC-10, BC-20, BC-30/BC-30s, BC-2800, BC-3000/BC-3000Plus, BC-3200, and BC-3600 series). Supplied pre-mixed in sealed 50 mL or 100 mL HDPE bottles, it offers a 2-year unopened shelf life at room temperature (2°C–30°C) and up to 60 days of open-bottle stability.',
+    howItWorks: 'Proteolytic enzymes digest denatured blood proteins and fibrin deposits while surfactants lift lipid and hemoglobin residues off internal fluidic lines, sampling probes, and ruby apertures—clearing flow paths without corroding analyzer seals or sensors.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Inspect Stability & Initiate Maintenance Cycle',
+        desc: 'Verify room-temperature storage (2°C–30°C; valid 24 months unopened or up to 60 days once opened) and place the compatible Mindray analyzer (such as BC-10 through BC-3600) into scheduled maintenance or shutdown soak mode.',
+      },
+      {
+        num: '02',
+        title: 'Direct Aspiration or Bath Soaking',
+        desc: 'Present the ready-to-use 50 mL or 100 mL HDPE bottle for direct sample-probe aspiration or dispense into counting baths so proteolytic enzymes and surfactants break down protein buildup, fibrin, and hemoglobin.',
+      },
+      {
+        num: '03',
+        title: 'Flush Clear & Verify Background Counts',
+        desc: 'Allow the analyzer rinse cycle to flush digested residues through the tubing and verify a clean blank background check with crisp histograms before resuming CBC testing.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Periodic Analyzer Maintenance: Supports scheduled preventive cleaning on Mindray BC-10, BC-20, BC-30/BC-30s, BC-2800, BC-3000/BC-3000Plus, BC-3200, and BC-3600 hematology systems.',
+      'Counting Bath & Aperture Protection: Dissolves stubborn protein films, fibrin strands, and residual hemoglobin inside counting chambers and fluid lines.',
+      'Carryover & Drift Prevention: Eliminates micro-clogs and between-sample blood carryover to safeguard clean WBC, RBC, and PLT histograms and cell count repeatability.',
+      'Routine Clinical Lab Shutdowns: Provides fast, pre-mixed end-of-day soaking or aspiration with zero dilution prep from sealed 50 mL or 100 mL HDPE bottles.',
+    ],
+    highlights: [
+      {
+        title: 'Enzymatic Protein & Residue Removal',
+        description: 'Formulated with proteolytic enzymes and surfactants to break down and dissolve stubborn protein buildup, fibrin, and residual hemoglobin inside counting baths and tubing.',
+      },
+      {
+        title: 'Broad Mindray Analyzer Compatibility',
+        description: 'Designed for periodic preventive cleaning across Mindray 3-part differential hematology analyzers, including the BC-10, BC-20, BC-30/BC-30s, BC-2800, BC-3000/BC-3000Plus, BC-3200, and BC-3600 series.',
+      },
+      {
+        title: 'Protects Measurement Accuracy',
+        description: 'Prevents aperture clogging and background carryover between blood samples, helping preserve clean histograms and reliable cell counts over time.',
+      },
+      {
+        title: 'Ready-to-Use Liquid Formula',
+        description: 'Supplied pre-mixed in sealed HDPE bottles (typically 50 mL or 100 mL pack sizes) for direct aspiration or bath soaking during scheduled analyzer shutdown and maintenance cycles.',
+      },
+      {
+        title: '2-Year Unopened Shelf Life',
+        description: 'Offers a 24-month validity when stored at room temperature (2°C–30°C), with up to 60 days of open-bottle stability.',
+      },
+    ],
+    features: [
+      {
+        title: 'Proteolytic Enzymatic Action',
+        description: 'Breaks down fibrin, protein buildup, and hemoglobin inside counting baths and tubing.',
+        icon: 'zap',
+      },
+      {
+        title: 'Mindray BC-10 to BC-3600 Fit',
+        description: 'Compatible across Mindray 3-part analyzers including BC-20, BC-30/30s, BC-2800, and BC-3000/3200/3600.',
+        icon: 'check',
+      },
+      {
+        title: 'Aperture & Histogram Protection',
+        description: 'Stops clogging and sample carryover to preserve clean histograms and accurate cell counts.',
+        icon: 'shield',
+      },
+      {
+        title: '24-Month Room-Temp Stability',
+        description: 'Ready-to-use 50 mL / 100 mL HDPE bottles; 24 months unopened at 2°C–30°C (60 days open).',
+        icon: 'clock',
+      },
+    ],
+    specifications: [
+      { label: 'Active Formulation', value: 'Ready-to-use liquid with proteolytic enzymes and surfactants (IVD)' },
+      { label: 'Compatible Analyzers', value: 'Mindray BC-10, BC-20, BC-30/BC-30s, BC-2800, BC-3000/BC-3000Plus, BC-3200, BC-3600' },
+      { label: 'Packaging Format', value: 'Sealed HDPE bottles (50 mL or 100 mL pack sizes)' },
+      { label: 'Storage Conditions', value: 'Room temperature (2°C–30°C)' },
+      { label: 'Shelf Life & Stability', value: '24 months unopened validity; up to 60 days open-bottle stability' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+  'oxygen-regulator-and-humidifier-kit': {
+    productType: 'Dual-Gauge Chrome-Plated Brass Oxygen Regulator & Bubble Humidifier Kit',
+    application: 'High-Pressure Medical Oxygen Cylinder Regulation & Humidified Gas Delivery',
+    clinicalUse: 'Emergency & ICU, Hospital Wards, Ambulances & Home Oxygen Therapy',
+    manufacturer: 'FAB Medical Critical Care & Respiratory Partners',
+    overview: 'A clinical Oxygen Regulator and Humidifier Kit machined from corrosion-resistant chrome-plated brass with dual analog pressure gauges (0–2,000 PSI cylinder inlet with red low-supply warning zone and 0–15 kg/cm² delivery pressure gauge), a large white OPEN/CLOSE rotary pressure control wheel, an integrated automatic overpressure safety relief valve, and a transparent polycarbonate bubble humidifier bottle with MIN/MAX markings and an internal white porous diffuser stone.',
+    howItWorks: 'High-pressure compressed oxygen enters via the left-hand cylinder inlet nut through a diaphragm-and-spring reducer governed by the rotary control wheel—safeguarded by an automatic overpressure relief valve—before bubbling through distilled water inside the polycarbonate humidifier jar via its porous diffuser stone to deliver moist, breathable oxygen through the green barbed outlet.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Fill Humidifier & Mount Regulator to Cylinder',
+        desc: 'Fill the transparent polycarbonate humidifier bottle between the MIN and MAX marks with sterile or distilled water, tighten the heavy-duty left-hand inlet nut onto the oxygen cylinder valve, and thread the humidifier metal inlet onto the regulator outlet.',
+      },
+      {
+        num: '02',
+        title: 'Monitor Cylinder Pressure & Tune Output Wheel',
+        desc: 'Open the cylinder valve to verify reserve pressure on the 0–2,000 PSI inlet gauge (watching the red low-supply zone), then rotate the ergonomic white OPEN / CLOSE control knob smoothly to set delivery pressure on the 0–15 kg/cm² gauge.',
+      },
+      {
+        num: '03',
+        title: 'Deliver Diffused Humidified Oxygen Safely',
+        desc: 'Attach nasal cannula or mask tubing to the green barbed humidifier outlet so oxygen micro-bubbles pass through the internal white porous diffuser stone while the automatic overpressure safety valve guards downstream respiratory lines.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'High-Pressure Cylinder Regulation: Steps down stored cylinder oxygen safely while displaying reserve volume up to 2,000 PSI and delivery output from 0–15 kg/cm².',
+      'Humidified Nasal & Mask Oxygen: Passes gas through an internal porous diffuser stone submerged in distilled or sterile water to prevent mucosal and airway dryness.',
+      'Ward, Ambulance & ICU Oxygen Supply: Connects rapidly via a threaded chrome-plated brass inlet nut and green barbed tubing port across emergency carts and bedsides.',
+      'Airway Moisture & Safety Protection: Combines clear MIN/MAX water-level monitoring with an automatic overpressure relief valve protecting patients and tubing.',
+    ],
+    highlights: [
+      {
+        title: 'Dual Analog Pressure Gauges',
+        description: 'Includes a high-pressure inlet gauge (measuring up to 2,000 PSI with a red low-supply warning zone) to monitor remaining cylinder oxygen, paired with a low-pressure delivery gauge (0–15 kg/cm²) to track output pressure.',
+      },
+      {
+        title: 'Ergonomic Pressure Control Wheel',
+        description: 'Features a large white rotary adjustment knob with green OPEN / CLOSE directional indicators for smooth, precise pressure tuning.',
+      },
+      {
+        title: 'Chrome-Plated Brass Construction',
+        description: 'Forged from corrosion-resistant chrome-plated brass with a heavy-duty cylinder inlet nut (left) and threaded outlet port (right) built for clinical reliability.',
+      },
+      {
+        title: 'Bubble Humidifier Jar with Diffuser',
+        description: 'Comes with a transparent polycarbonate bottle featuring clear MIN / MAX water-level markings, a threaded metal inlet connector, a green barbed tubing outlet, and an internal white porous diffuser stone that bubbles oxygen through distilled or sterile water to prevent airway dryness.',
+      },
+      {
+        title: 'Integrated Overpressure Safety Valve',
+        description: 'Built with an automatic pressure-relief mechanism on the regulator body to safely vent excess pressure and protect downstream respiratory tubing.',
+      },
+    ],
+    features: [
+      {
+        title: 'Dual 2,000 PSI & 0–15 kg/cm² Gauges',
+        description: 'Simultaneously tracks cylinder oxygen reserve (red warning zone) and regulated delivery pressure.',
+        icon: 'activity',
+      },
+      {
+        title: 'Ergonomic OPEN / CLOSE Control Wheel',
+        description: 'Large white rotary adjustment knob with clear green directional markers for smooth tuning.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Diffuser Stone Bubble Humidifier',
+        description: 'Polycarbonate MIN/MAX jar with metal inlet, barbed green port, and white porous diffuser.',
+        icon: 'check',
+      },
+      {
+        title: 'Brass Body & Overpressure Relief Valve',
+        description: 'Chrome-plated brass housing with automatic pressure-relief valve protecting tubing.',
+        icon: 'shield',
+      },
+    ],
+    specifications: [
+      { label: 'Inlet & Output Gauges', value: 'High-pressure inlet gauge (0–2,000 PSI w/ red warning zone) & low-pressure output gauge (0–15 kg/cm²)' },
+      { label: 'Flow / Pressure Control', value: 'Ergonomic white rotary adjustment wheel with green OPEN / CLOSE directional indicators' },
+      { label: 'Regulator Material & Ports', value: 'Chrome-plated brass body; heavy-duty cylinder inlet nut (left) and threaded outlet port (right)' },
+      { label: 'Humidifier Bottle', value: 'Transparent polycarbonate jar with MIN/MAX markings, metal inlet, green barbed outlet, white porous diffuser' },
+      { label: 'Safety Mechanism', value: 'Integrated automatic overpressure safety relief valve on regulator body' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+  'dental-x-ray': {
+    productType: 'Mobile Stand Intraoral Dental X-Ray System with Integrated Patient Seat',
+    application: 'Chairside Intraoral Dental Radiography (Film & Digital RVG)',
+    clinicalUse: 'Dental Clinics, Outpatient Dental Departments, Endodontics & Oral Surgery',
+    manufacturer: 'FAB Medical Dental Imaging Partners',
+    overview: 'An all-in-one mobile intraoral Dental X-Ray unit built on a 5-star caster stand with an integrated padded backrest and a gas-lift swivel patient stool adjusted via a red-tipped lever. It pairs a counterbalanced scissor arm and 60–70 kVp / 8 mA X-ray tube head (with long collimating cone) with a side-mounted 0.2–4.0s microprocessor LED timer, coiled handheld exposure switch, and full compatibility with both conventional film and digital RVG sensors.',
+    howItWorks: 'Microprocessor timing electronics regulate a 60–70 kVp / 8 mA sealed X-ray tube head for precise 0.2–4.0 second exposures through a long collimating cone while a counterbalanced articulating scissor arm holds exact intraoral alignment and a tethered coiled hand switch lets the clinician trigger exposure from a safe distance.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Seat Patient & Position Tube Head',
+        desc: 'Roll the 5-star stand beside the clinic chair or seat the patient directly on the integrated gas-lift stool (adjusted with the red-tipped lever) against the padded backrest, then glide the counterbalanced scissor arm and long collimating cone smoothly onto the target tooth angle.',
+      },
+      {
+        num: '02',
+        title: 'Select Digital Timer Presets (0.2–4.0s)',
+        desc: 'Use the side-mounted microprocessor LED control panel to choose Adult or Child mode and select the tooth preset (anterior, premolar, or molar) for calibrated 0.2–4.0 second exposure timing with film or RVG.',
+      },
+      {
+        num: '03',
+        title: 'Step Back & Trigger Coiled Remote Switch',
+        desc: 'Extend the tethered coiled exposure switch to stand clear at a safe radiation distance before pressing and holding the trigger to capture crisp intraoral images with ultra-low leakage radiation.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Periapical & Bitewing Imaging: Captures high-contrast root, crown, and alveolar bone views using standard intraoral film or digital RVG sensors.',
+      'Chairside Endodontic Verification: Enables rapid working-length, obturation, and post-treatment root-canal checks without transferring the patient to an imaging room.',
+      'Pediatric & Adult Dental Diagnostics: Adjusts exposure presets cleanly across adult/child modes and anterior, premolar, or molar dentition (0.2–4.0s).',
+      'Multi-Room Clinical Dental Workflows: Rolls smoothly on a 5-star mobile base between operatories complete with integrated padded patient seating.',
+    ],
+    highlights: [
+      {
+        title: 'All-in-One Mobile Stand with Pneumatic Seat',
+        description: 'Features an integrated padded backrest and a gas-lift swivel patient stool (adjusted via the red-tipped lever) mounted on a 5-star rolling base, eliminating the need to move patients to a separate X-ray room.',
+      },
+      {
+        title: 'Articulating Scissor Arm & Tube Head',
+        description: 'Uses a counterbalanced, multi-jointed cantilever arm and a 60–70 kVp / 8 mA X-ray tube head with a long collimating cone for smooth, drift-free positioning around any tooth angle.',
+      },
+      {
+        title: 'Microprocessor Digital Timer Control',
+        description: 'Equipped with a side-mounted LED control panel offering quick preset exposure times (0.2–4.0 seconds) tailored for adult/child modes and anterior, premolar, or molar teeth.',
+      },
+      {
+        title: 'Remote Coiled Exposure Switch',
+        description: 'Includes a tethered handheld exposure trigger with a coiled cord so the clinician can step back to a safe distance before activating the X-ray beam.',
+      },
+      {
+        title: 'Film & Digital RVG Sensor Compatible',
+        description: 'Works seamlessly with both conventional intraoral dental film and modern digital RVG sensors while maintaining ultra-low leakage radiation.',
+      },
+    ],
+    features: [
+      {
+        title: '5-Star Mobile Stand & Gas-Lift Seat',
+        description: 'Integrated padded backrest and red-lever pneumatic patient stool eliminate room transfers.',
+        icon: 'maximize',
+      },
+      {
+        title: '60–70 kVp / 8 mA Scissor-Arm Tube',
+        description: 'Counterbalanced cantilever arm with long collimating cone holds any tooth angle drift-free.',
+        icon: 'activity',
+      },
+      {
+        title: '0.2–4.0s Microprocessor LED Timer',
+        description: 'Adult/child and tooth-type presets plus tethered coiled remote switch for safe distancing.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Film & Digital RVG Compatible',
+        description: 'Captures sharp images on conventional film or digital RVG sensors with ultra-low leakage.',
+        icon: 'shield',
+      },
+    ],
+    specifications: [
+      { label: 'Tube Voltage & Current', value: '60–70 kVp / 8 mA X-ray tube head with long collimating cone' },
+      { label: 'Arm & Stand Structure', value: 'Counterbalanced multi-jointed scissor arm on 5-star mobile caster base' },
+      { label: 'Integrated Patient Seat', value: 'Gas-lift pneumatic swivel stool (red-tipped lever) with padded backrest' },
+      { label: 'Timer & Controls', value: 'Side-mounted microprocessor LED panel (0.2–4.0s presets; adult/child & tooth modes)' },
+      { label: 'Trigger & Safety', value: 'Tethered coiled handheld exposure switch; ultra-low leakage radiation' },
+      { label: 'Receiver Compatibility', value: 'Conventional intraoral dental film and modern digital RVG sensors' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+  'integrated-hospital-anesthesia': {
+    productType: 'Integrated Operating Theatre Anesthesia Workstation & Ventilator Cart',
+    application: 'General Inhalation Anesthesia, Mechanical Ventilation & Perioperative Monitoring',
+    clinicalUse: 'Main Operating Theatres, Day-Surgery Suites, Emergency OR & Recovery Induction',
+    manufacturer: 'FAB Medical Surgical & Anesthesia Partners',
+    overview: 'An Integrated Hospital Anesthesia Workstation uniting dual Selectatec-interlocked Isoflurane (purple) and Sevoflurane (yellow) vaporizers, a 10.4-inch color TFT LCD physiological and ventilator monitor, a visible 300–1,500 mL graduated ascending bellows with quick-release autoclavable CO₂ absorber, a multi-tube glass flowmeter bank with hypoxic guard and dual analog supply gauges, and a 3-drawer lockable mobile theater cart.',
+    howItWorks: 'Pipeline or cylinder medical gases enter through front analog supply gauges into a multi-tube hypoxic-guarded glass flowmeter bank before passing through the single active interlocked vaporizer into the closed breathing circuit, where an autoclavable CO₂ absorber strips exhaled carbon dioxide and the 300–1,500 mL ascending bellows delivers tidal volumes monitored live on the 10.4-inch TFT display.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Lock Trolley & Mount Vaporizers / Circuit',
+        desc: 'Engage the front foot brakes on the 4-caster mobile trolley, verify Selectatec seating of the Isoflurane (purple) and Sevoflurane (yellow) interlocked vaporizers, confirm sodalime inside the quick-release CO₂ absorber, and check pre-use leak tightness on the 300–1,500 mL bellows.',
+      },
+      {
+        num: '02',
+        title: 'Set Carrier Gas & Single-Agent Delivery',
+        desc: 'Confirm supply line pressures on the dual front analog gauges, dial oxygen/carrier gas mixtures smoothly via the hypoxic-guarded glass flowmeter tubes, and open the selected vaporizer—its mechanical interlock automatically prevents dual-agent delivery.',
+      },
+      {
+        num: '03',
+        title: 'Monitor Waveforms & Switch Bag/Ventilator',
+        desc: 'Use the tactile soft-keys and central rotary selector beneath the 10.4-inch TFT screen to tune adult or pediatric ventilator modes, switching cleanly between manual reservoir-bag induction and ascending-bellows mechanical ventilation while watching live ECG, SpO₂, respiration, and pressure-volume loops.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'General Surgical Anesthesia: Delivers precise controlled inhalation anesthesia and mechanical ventilation throughout minor and major operating room procedures.',
+      'Balanced Volatile Agent Delivery: Supports rapid switching between Isoflurane and Sevoflurane via mechanically interlocked Selectatec vaporizer stations.',
+      'Adult & Pediatric Ventilation: Adapts tidal delivery visually via the transparent 300–1,500 mL ascending bellows, manual reservoir bag, and corrugated circuit.',
+      'Live Perioperative Gas Monitoring: Combines multi-tube hypoxic-guarded flowmetering, front pipeline pressure gauges, and 10.4-inch waveform tracking alongside lockable airway drawer storage.',
+    ],
+    highlights: [
+      {
+        title: 'Dual Interlocked Anesthetic Vaporizers',
+        description: 'Features two Selectatec-compatible mounting stations outfitted with Isoflurane (purple) and Sevoflurane (yellow) temperature- and flow-compensated vaporizers, engineered with an automatic mechanical interlock to prevent simultaneous dual-agent delivery.',
+      },
+      {
+        title: 'Integrated Color Monitor & Ventilator Control',
+        description: 'Equipped with a 10.4-inch color TFT LCD screen displaying real-time physiological and respiratory waveforms (ECG, SpO₂, respiration, and pressure-volume loops) alongside tactile soft-key controls and a central rotary selector.',
+      },
+      {
+        title: 'Visible Ascending Bellows & Closed Breathing Circuit',
+        description: 'Uses a transparent 300–1,500 mL graduated bellows (left) paired with a quick-release, autoclavable CO₂ absorber assembly, manual reservoir bag, and corrugated patient tubing supporting adult and pediatric procedures.',
+      },
+      {
+        title: 'Precision Gas Flowmeters & Pipeline Gauges',
+        description: 'Includes a multi-tube mechanical glass flowmeter bank for accurate oxygen/carrier gas mixing (with hypoxic guard protection) and dual front-mounted analog pressure gauges for real-time supply line monitoring.',
+      },
+      {
+        title: 'Mobile Operating Theater Trolley',
+        description: 'Built with a spacious top work shelf, three deep lockable storage drawers for airway tools and medications, and four heavy-duty swivel casters with front foot brakes for stable positioning in surgical suites.',
+      },
+    ],
+    features: [
+      {
+        title: 'Selectatec Isoflurane & Sevoflurane Pair',
+        description: 'Temp/flow-compensated vaporizers with mechanical interlock stopping dual-agent delivery.',
+        icon: 'shield',
+      },
+      {
+        title: '10.4-Inch Color Waveform & Vent Screen',
+        description: 'Live ECG, SpO₂, respiration, and pressure-volume loops via soft-keys and rotary knob.',
+        icon: 'activity',
+      },
+      {
+        title: '300–1,500 mL Bellows & CO₂ Absorber',
+        description: 'Transparent ascending bellows, quick-release autoclavable canister, and manual bag.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Hypoxic Flowmeters & 3-Drawer Cart',
+        description: 'Multi-tube glass flowmeter bank, dual line gauges, top shelf, and lockable casters.',
+        icon: 'maximize',
+      },
+    ],
+    specifications: [
+      { label: 'Anesthetic Vaporizers', value: 'Dual Selectatec stations w/ Isoflurane (purple) & Sevoflurane (yellow), mechanical interlock' },
+      { label: 'Monitor & Interface', value: '10.4-inch color TFT LCD (ECG, SpO₂, respiration, P-V loops), tactile soft-keys & rotary dial' },
+      { label: 'Breathing System & Bellows', value: 'Transparent 300–1,500 mL ascending bellows, quick-release autoclavable CO₂ absorber, manual bag' },
+      { label: 'Gas Delivery & Gauges', value: 'Multi-tube glass flowmeter bank with hypoxic guard protection; dual front analog gauges' },
+      { label: 'Workstation Chassis', value: 'Top work shelf, 3 deep lockable storage drawers, 4 swivel casters with front foot brakes' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+  'electric-icu-hospital-bed': {
+    productType: '5-Function Motorized Electric ICU Hospital Bed (White & Blue ABS)',
+    application: 'Intensive Care Patient Positioning, Ventilated Nursing & Emergency CPR Access',
+    clinicalUse: 'Adult ICU, High-Dependency Units (HDU), Surgical Recovery & Acute Inpatient Wards',
+    manufacturer: 'FAB Medical Critical Care Furniture Partners',
+    overview: 'A 5-function Electric ICU Hospital Bed constructed on a powder-coated cold-rolled steel chassis (200–250 kg safe working load) with silent swivel casters and individual foot brakes. It pairs quiet electric actuators (backrest, knee/leg rest, Hi-Lo height, Trendelenburg, and Reverse Trendelenburg) with 4-section gas-spring tuck-away ABS side rails housing integrated one-touch controls, a perforated molded ABS 4-section mattress deck, and quick-release detachable head/foot boards with blue protective corner bumpers.',
+    howItWorks: 'Smooth electric linear actuators beneath the cold-rolled steel undercarriage articulate the 4-section perforated ABS deck across backrest, knee-gatch, Hi-Lo elevation, Trendelenburg, and Reverse Trendelenburg angles via membrane control panels built right into the split gas-spring ABS side rails.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Lock Casters & Configure Split Guardrails',
+        desc: 'Engage the individual foot brakes on all four silent swivel casters, fold up any of the 4 gas-spring-assisted ABS side rails smoothly into place, and ensure a fitted ICU mattress sits securely across the perforated ABS platform.',
+      },
+      {
+        num: '02',
+        title: 'Execute 5-Function Motorized Adjustments',
+        desc: 'Press the integrated patient/nurse control panels embedded in the head-side ABS rails to activate quiet electric actuators for backrest elevation, knee/leg flexion, low-to-high bed transfer height, Trendelenburg, or Reverse Trendelenburg.',
+      },
+      {
+        num: '03',
+        title: 'Rapid Emergency Access & Sanitization',
+        desc: 'In cardiac or airway emergencies, detach the quick-release ABS head board instantly while blue corner bumpers shield walls during bed movement, and wipe down the ventilated ABS platform and rails cleanly with disinfectants.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Critical Care & ICU Monitoring: Supports semi-Fowler, Trendelenburg, and Reverse Trendelenburg clinical postures cleanly during ventilated and hemodynamic care.',
+      'Post-Operative Recovery Positioning: Lowers smoothly via Hi-Lo electric actuation for safe patient transfers and raises to ergonomic nursing height.',
+      'Rapid CPR & Airway Intervention: Allows clinicians to drop the gas-spring tuck-away side rails and detach the quick-release head panel in seconds.',
+      'Breathable Pressure-Injury Care: Ventilates mattress undersides through the 4-section perforated molded ABS deck to minimize trapped heat and moisture.',
+    ],
+    highlights: [
+      {
+        title: '5-Function Motorized Positioning',
+        description: 'Uses quiet electric actuators to adjust the backrest, knee/leg rest, overall bed height (Hi-Lo), Trendelenburg, and Reverse Trendelenburg angles smoothly for critical care and recovery.',
+      },
+      {
+        title: '4-Section Tuck-Away ABS Side Rails with Integrated Controls',
+        description: 'Features four split, gas-spring-assisted ABS guardrails with built-in patient/nurse control panels embedded directly into the head-side rails for effortless one-touch positioning.',
+      },
+      {
+        title: 'Perforated Molded ABS Mattress Platform',
+        description: 'Constructed with a breathable, ventilated 4-section sleeping deck that prevents moisture buildup, extends mattress hygiene, and wipes down easily with hospital disinfectants.',
+      },
+      {
+        title: 'Detachable Head & Foot Boards with Corner Bumpers',
+        description: 'Equipped with quick-release molded ABS head and foot panels—allowing instant access during emergency airway or CPR procedures—plus blue heavy-duty corner bumpers to protect walls and doorways.',
+      },
+      {
+        title: 'Heavy-Duty Steel Frame & Locking Casters',
+        description: 'Built on a powder-coated cold-rolled steel chassis (typically rated for a 200–250 kg safe working load) rolling on four silent swivel casters with individual foot brakes.',
+      },
+    ],
+    features: [
+      {
+        title: '5-Function Quiet Electric Actuators',
+        description: 'Motorized backrest, knee/leg rest, Hi-Lo height, Trendelenburg & Reverse Trendelenburg.',
+        icon: 'sliders',
+      },
+      {
+        title: '4 Split Rails w/ Embedded Controls',
+        description: 'Gas-spring tuck-away ABS side rails with one-touch head-rail patient and nurse panels.',
+        icon: 'activity',
+      },
+      {
+        title: 'Ventilated ABS Deck & Detachable Ends',
+        description: 'Perforated 4-section deck plus quick-release CPR head/foot boards and blue corner bumpers.',
+        icon: 'shield',
+      },
+      {
+        title: '200–250 kg Steel Chassis & Brakes',
+        description: 'Powder-coated cold-rolled steel frame rolling on 4 silent casters with foot brakes.',
+        icon: 'maximize',
+      },
+    ],
+    specifications: [
+      { label: 'Motorized Functions', value: '5-function electric: backrest, knee/leg rest, Hi-Lo height, Trendelenburg, Reverse Trendelenburg' },
+      { label: 'Side Rails & Controls', value: '4-section gas-spring tuck-away ABS guardrails with embedded patient/nurse control panels' },
+      { label: 'Mattress Deck', value: 'Perforated molded ABS 4-section breathable sleeping platform' },
+      { label: 'Head/Foot Boards & Bumpers', value: 'Quick-release detachable ABS panels with blue heavy-duty corner bumpers' },
+      { label: 'Chassis & Safe Load', value: 'Powder-coated cold-rolled steel frame (200–250 kg safe working load); 4 locking silent casters' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
+  'faithful-laboratory-incubator': {
+    productType: 'Benchtop Microcomputer PID Constant-Temperature Laboratory Incubator',
+    application: 'Controlled Thermal Incubation for Microbiology, Clinical Diagnostics & Culture Growth',
+    clinicalUse: 'Clinical Microbiology Labs, Hospital Pathology, Agricultural Research & Teaching Labs',
+    manufacturer: 'FAITHFUL Laboratory Instrument Partners',
+    overview: 'A compact Faithful Desktop Constant-Temperature Laboratory Incubator built with an electrostatically sprayed cold-rolled steel body on non-slip rubber feet and a rounded corrosion-resistant stainless steel chamber with top circulation fan and adjustable wire grid shelves. Controlled via a dual-row red LED microcomputer PID panel (PV/SV, 0.1°C resolution across RT+5°C to 65°C), it features an insulated double-seal tempered-glass viewing window, ergonomic teal anti-scalding handle, sensor deviation correction, and independent over-temperature protection.',
+    howItWorks: 'Microcomputer PID auto-tuning reads internal chamber sensors at 0.1°C resolution to modulate heating elements smoothly while an integrated top circulation fan evens temperature across the stainless steel wire shelves and an independent thermal safety circuit guards against over-temperature excursions.',
+    howSteps: [
+      {
+        num: '01',
+        title: 'Arrange Wire Shelves & Load Cultures',
+        desc: 'Place the incubator cleanly on a stable bench supported by its non-slip rubber feet, adjust the wire grid shelves inside the rounded stainless steel chamber, load bacterial plates or culture vessels, and latch the door via the teal anti-scalding handle.',
+      },
+      {
+        num: '02',
+        title: 'Program PID Set Value (e.g. 37.0°C)',
+        desc: 'Use the SET and arrow keys below the dual-row red LED screen to dial your target Set Value (SV) across RT+5°C to 65°C; microcomputer PID auto-tuning stabilizes chamber warmth smoothly while showing live Process Value (PV).',
+      },
+      {
+        num: '03',
+        title: 'Inspect Through Glass & Guard Safety',
+        desc: 'Monitor colony or cell growth visually through the insulated double-seal tempered-glass window without opening the door or losing internal heat, while independent over-temperature cutoff and sensor deviation correction safeguard every run.',
+      },
+    ],
+    whatItIsUsedFor: [
+      'Microbiology & Culture Growth: Maintains stable 37.0°C (or RT+5°C to 65°C) thermal environments for bacterial agar plates, sensitivity testing, and broth incubation.',
+      'Clinical Diagnostics & Assays: Supports specimen incubation, enzyme reactions, and serology tests with even top-fan circulation and minimal thermal drift.',
+      'Agricultural & Seed Testing: Delivers reliable constant-temperature incubation for germination assays, soil microbiology, and plant pathology research.',
+      'Academic & Teaching Labs: Fits neatly onto standard benchtops with clear PV/SV LED readouts, tempered-glass inspection window, and front safety notices.',
+    ],
+    highlights: [
+      {
+        title: 'Microcomputer PID Temperature Control',
+        description: 'Features a dual-row red LED digital display showing both Process Value (PV) and Set Value (SV) (set to 37.0°C here) with 0.1°C resolution and auto-tuning stability across a typical RT+5°C to 65°C range.',
+      },
+      {
+        title: 'Double-Seal Viewing Window & Anti-Hot Handle',
+        description: 'Built with an insulated tempered-glass observation window in the door so technicians can inspect bacterial or cell cultures without opening the chamber and disrupting internal heat, paired with an ergonomic teal anti-scalding handle.',
+      },
+      {
+        title: 'Corrosion-Resistant Stainless Steel Chamber',
+        description: 'Houses a smooth, easy-to-sanitize stainless steel interior with rounded corners, an integrated top circulation fan/vent, and adjustable wire grid shelves.',
+      },
+      {
+        title: 'Built-In Safety & Over-Temperature Protection',
+        description: 'Equipped with an independent over-temperature alarm/cutoff system, sensor deviation correction, and clear front-panel safety warning labels.',
+      },
+      {
+        title: 'Compact Benchtop Footprint',
+        description: 'Constructed with an electrostatically sprayed cold-rolled steel exterior and non-slip rubber feet, ideal for microbiology, clinical diagnostics, agriculture, and educational laboratories.',
+      },
+    ],
+    features: [
+      {
+        title: 'Microcomputer PID (PV/SV 0.1°C)',
+        description: 'Dual red LED display with auto-tuning stability across RT+5°C to 65°C.',
+        icon: 'sliders',
+      },
+      {
+        title: 'Double-Seal Glass & Anti-Hot Handle',
+        description: 'Tempered viewing window prevents heat loss during checks; teal anti-scalding door handle.',
+        icon: 'activity',
+      },
+      {
+        title: 'Rounded Stainless Steel Interior',
+        description: 'Top circulation fan/vent, adjustable wire shelves, and wipe-clean rounded corners.',
+        icon: 'maximize',
+      },
+      {
+        title: 'Over-Temp Cutoff & Benchtop Steel',
+        description: 'Independent over-temp alarm/cutoff, deviation correction, and sprayed steel chassis.',
+        icon: 'shield',
+      },
+    ],
+    specifications: [
+      { label: 'Temperature Control', value: 'Microcomputer PID with dual red LED PV/SV readout, 0.1°C resolution, auto-tuning (RT+5°C to 65°C)' },
+      { label: 'Observation & Door Handle', value: 'Insulated double-seal tempered-glass window with ergonomic teal anti-scalding handle' },
+      { label: 'Chamber & Shelving', value: 'Corrosion-resistant rounded stainless steel interior, top circulation fan/vent, wire grid shelves' },
+      { label: 'Safety Features', value: 'Independent over-temperature alarm/cutoff, sensor deviation correction, warning labels' },
+      { label: 'Exterior Construction', value: 'Electrostatically sprayed cold-rolled steel housing with non-slip rubber feet' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+  },
 };
 
 /**

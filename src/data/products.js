@@ -83,6 +83,15 @@ import suctionMachineDoubleBottleImg from '../assets/products/suction_machine_do
 import mindrayBc10Img from '../assets/products/mindray_bc10_hematology_analyzer.webp';
 import absEmergencyCrashCartImg from '../assets/products/abs_emergency_crash_cart_trolley.webp';
 import centrifuge801BenchtopImg from '../assets/products/centrifuge_80_1_benchtop.webp';
+import modernNeonatalCareStationImg from '../assets/products/modern_neonatal_care_station.webp';
+import stainlessSteelExamCouchImg from '../assets/products/stainless_steel_examination_couch.webp';
+import rollatorWalkerRedImg from '../assets/products/rollator_walker_red.webp';
+import ezCleanserReagentImg from '../assets/products/ez_cleanser_reagent.webp';
+import oxygenRegulatorHumidifierKitImg from '../assets/products/oxygen_regulator_humidifier_kit.webp';
+import dentalXrayMobileStandImg from '../assets/products/dental_xray_mobile_stand.webp';
+import anesthesiaWorkstationCartImg from '../assets/products/anesthesia_workstation_cart.webp';
+import electricIcuHospitalBedImg from '../assets/products/electric_icu_hospital_bed.webp';
+import faithfulLabIncubatorImg from '../assets/products/faithful_laboratory_incubator.webp';
 
 
 export const categories = [
@@ -245,6 +254,23 @@ export const products = [
     summary: 'Adjustable clinical examination and treatment couch.',
     specifications: [],
     image: null,
+  },
+  {
+    id: 'stainless-steel-medical-examination-couch',
+    name: 'Stainless Steel Medical Examination Couch',
+    categoryId: 'opd-consultation',
+    categoryName: 'Outpatient Department (OPD) and Consultation Room',
+    summary: 'Heavy-duty square stainless steel frame examination couch with multi-angle ratchet backrest (0° to 60°–70°), waterproof easy-clean padded PU/PVC mattress, non-slip rubber feet, and knock-down frame design rated up to 150–200 kg.',
+    specifications: [
+      'Frame: Square stainless steel tubing (Grade 201 or 304) with welded H-frame crossbars',
+      'Load Capacity: 150–200 kg',
+      'Backrest Adjustment: Manual mechanical ratchet bar (0° to 60°–70°)',
+      'Mattress: Two-piece high-density foam in waterproof black PU/PVC leather',
+      'Dimensions: 180–190 cm (L) × 60–65 cm (W) × 65–75 cm (H), knock-down design',
+      'Feet: Non-slip heavy-duty protective rubber end caps',
+    ],
+    image: stainlessSteelExamCouchImg,
+    isReal: true,
   },
   {
     id: 'otoscopes',
@@ -637,6 +663,23 @@ export const products = [
     image: oxygenRegulatorJapanTechImg,
   },
   {
+    id: 'oxygen-regulator-and-humidifier-kit',
+    isReal: true,
+    name: 'Oxygen Regulator and Humidifier Kit',
+    categoryId: 'emergency-icu',
+    categoryName: 'Emergency and ICU (Critical Care)',
+    summary: 'Chrome-plated brass dual-gauge medical oxygen regulator (0–2,000 PSI inlet gauge with red low-supply zone and 0–15 kg/cm² outlet gauge), ergonomic OPEN/CLOSE pressure control wheel, automatic overpressure relief valve, and transparent polycarbonate bubble humidifier jar with MIN/MAX markings and porous diffuser stone.',
+    specifications: [
+      { label: 'Dual Analog Pressure Gauges', value: 'High-pressure inlet gauge (up to 2,000 PSI with red warning zone) paired with low-pressure delivery gauge (0–15 kg/cm²)' },
+      { label: 'Pressure Control Wheel', value: 'Ergonomic white rotary knob with green OPEN / CLOSE directional indicators for smooth pressure tuning' },
+      { label: 'Body Construction & Ports', value: 'Corrosion-resistant chrome-plated brass with heavy-duty cylinder inlet nut (left) and threaded outlet port (right)' },
+      { label: 'Bubble Humidifier Jar', value: 'Transparent polycarbonate bottle with MIN/MAX water markings, metal inlet connector, green barbed outlet, and white porous diffuser stone' },
+      { label: 'Overpressure Safety Valve', value: 'Automatic pressure-relief mechanism on regulator body safely vents excess pressure' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+    image: oxygenRegulatorHumidifierKitImg,
+  },
+  {
     id: 'compressor-nebulizer',
     isReal: true,
     name: 'Compressor Nebulizer',
@@ -739,6 +782,26 @@ export const products = [
     summary: 'For maintaining warm environments for newborns.',
     specifications: [],
     image: null,
+  },
+  {
+    id: 'modern-neonatal-care-station',
+    isReal: true,
+    name: 'Modern Neonatal Care Station',
+    categoryId: 'maternity-pediatrics',
+    categoryName: 'Maternity and Pediatrics',
+    summary: 'Open-to-closed neonatal care system pairing an Infant Radiant Warmer (15 kg bed, 4 fold-down acrylic guardrails, Trendelenburg crank, APGAR timer, exam light, X-ray cassette tray) with a closed Neonatal Incubator (clear acrylic canopy, 2 elbow hand ports, servo Air/Manual/Baby temperature control, IV pole, monitor shelf, and lockable mobile carts).',
+    specifications: [
+      'Complete Open-to-Closed Neonatal Workflow: Combines an overhead Infant Radiant Warmer for immediate delivery-room resuscitation with an enclosed Neonatal Incubator for sustained intensive thermal care.',
+      'Microprocessor Servo Temperature Control: Both units feature intuitive digital LED controllers offering Air, Manual, and Baby (skin-sensor) modes to maintain precise, stable warmth.',
+      'Comprehensive Safety Alarm System: Built-in audible and visual alerts immediately notify staff of over-temperature conditions, sensor disconnections, airflow deviations, or power failures.',
+      'Unobstructed Resuscitation & Tilt Bed: Warmer features a 15 kg capacity waterproof mattress, four fold-down acrylic guardrails, and a manual hand-crank wheel for effortless Trendelenburg/anti-Trendelenburg bed tilting.',
+      'Heat-Retaining Incubator Hood & Access Ports: Incubator uses a clear acrylic canopy with two elbow-operated front hand ports and tubing grommets so clinicians can handle the infant without losing internal heat or humidity.',
+      'Built-In APGAR Timer & Examination Light: Integrated overhead examination lighting and a dedicated APGAR timer on the warmer streamline critical newborn assessments right after birth.',
+      'Clinical Mounting & Diagnostic Convenience: Equipped with a stainless-steel IV pole, a swivel side monitor tray, and an under-bed X-ray cassette tray to perform procedures and imaging without moving the baby.',
+      'Heavy-Duty Mobile Ward Design: Both units sit on powder-coated steel carts with spacious lower storage shelves and four lockable swivel casters for smooth, stable movement across maternity and NICU wards.',
+      'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
+    ],
+    image: modernNeonatalCareStationImg,
   },
   {
     id: 'radiant-warmer',
@@ -899,6 +962,23 @@ export const products = [
     image: mobilityWalkerImg,
   },
   {
+    id: 'rollator-walker',
+    isReal: true,
+    name: '4-Wheel Folding Rollator Walker',
+    categoryId: 'specialized-departments',
+    categoryName: 'Specialized Departments',
+    summary: 'Lightweight anodized red aluminum folding X-brace 4-wheel rollator walker with dual-function loop handbrakes, thick padded black vinyl seat, curved foam backrest bar, under-seat coated steel wire basket, and star-knob height-adjustable handles.',
+    specifications: [
+      { label: 'Dual-Function Loop Handbrakes', value: 'Ergonomic handles with dual-action loop brake levers—pull up to slow while walking, push down to lock rear wheels before sitting' },
+      { label: 'Padded Seat & Curved Backrest', value: 'Thick water-resistant black vinyl flip-up seat cushion paired with a curved foam-padded backrest bar' },
+      { label: 'Under-Seat Wire Storage Basket', value: 'Removable coated steel wire basket beneath the flip-up seat for groceries, bags, or medical essentials' },
+      { label: 'Height-Adjustable Handles', value: 'Star-shaped locking knobs on the frame customize handle height for proper user posture' },
+      { label: 'Lightweight Folding Aluminum Frame', value: 'Anodized red aluminum tubing with hinged X-brace folding mechanism on 4 solid castors (swivel front, fixed rear)' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+    image: rollatorWalkerRedImg,
+  },
+  {
     id: 'knee-brace',
     isReal: true,
     name: 'Knee Brace',
@@ -938,6 +1018,23 @@ export const products = [
       'Supply & Verification: Procured and verified through FAB Medical Supplies Ltd.',
     ],
     image: dentalUnitPortableImg,
+  },
+  {
+    id: 'dental-x-ray',
+    isReal: true,
+    name: 'Dental X-Ray',
+    categoryId: 'specialized-departments',
+    categoryName: 'Specialized Departments',
+    summary: 'All-in-one mobile dental X-ray system with 5-star caster stand, integrated padded backrest, and pneumatic red-lever patient stool. Features a counterbalanced scissor arm, 60–70 kVp / 8 mA tube head with long collimating cone, 0.2–4.0s microprocessor LED timer, coiled remote exposure switch, and film/RVG compatibility.',
+    specifications: [
+      { label: 'Mobile Stand & Pneumatic Seat', value: '5-star rolling base with integrated padded backrest and gas-lift swivel stool (red-tipped height lever)' },
+      { label: 'Articulating Arm & Tube Head', value: 'Counterbalanced multi-jointed scissor arm with 60–70 kVp / 8 mA X-ray tube head and long collimating cone' },
+      { label: 'Microprocessor Digital Timer', value: 'Side-mounted LED panel with 0.2–4.0s preset exposure times for adult/child and anterior/premolar/molar teeth' },
+      { label: 'Remote Exposure Switch', value: 'Tethered handheld trigger with coiled cord allowing safe clinician distance before beam activation' },
+      { label: 'Imaging Compatibility', value: 'Compatible with conventional intraoral dental film and digital RVG sensors with ultra-low leakage radiation' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+    image: dentalXrayMobileStandImg,
   },
   {
     id: 'ent-unit',
@@ -1230,6 +1327,23 @@ export const products = [
     image: hospitalBedOrdinaryNoWheelsImg,
   },
   {
+    id: 'electric-icu-hospital-bed',
+    isReal: true,
+    name: 'Electric ICU White and Blue Hospital Bed',
+    categoryId: 'hospital-furniture',
+    categoryName: 'General Hospital Furniture',
+    summary: '5-function motorized ICU hospital bed on a powder-coated cold-rolled steel chassis (200–250 kg capacity) with quiet electric actuators for backrest, knee rest, Hi-Lo height, Trendelenburg & Reverse Trendelenburg, 4-section tuck-away ABS guardrails with embedded controls, perforated ABS sleeping deck, detachable boards with blue corner bumpers, and locking swivel casters.',
+    specifications: [
+      { label: '5-Function Positioning', value: 'Quiet electric actuators adjust backrest, knee/leg rest, overall height (Hi-Lo), Trendelenburg & Reverse Trendelenburg' },
+      { label: 'Tuck-Away ABS Rails & Controls', value: '4 split gas-spring ABS side rails with embedded patient/nurse control panels on head-side guardrails' },
+      { label: 'Mattress Platform', value: 'Perforated molded ABS 4-section sleeping deck providing ventilation and fast wipe-down disinfection' },
+      { label: 'Head/Foot Boards & Bumpers', value: 'Quick-release detachable ABS head and foot boards for CPR/airway access plus blue heavy-duty wall bumpers' },
+      { label: 'Steel Chassis & Casters', value: 'Powder-coated cold-rolled steel frame (200–250 kg safe working load) on 4 silent casters with foot brakes' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+    image: electricIcuHospitalBedImg,
+  },
+  {
     id: 'iv-stand',
     isReal: true,
     name: 'IV Stand',
@@ -1377,6 +1491,23 @@ export const products = [
       { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
     ],
     image: ultrasoundProbeCleanserImg,
+  },
+  {
+    id: 'ez-cleanser',
+    isReal: true,
+    name: 'E-Z Cleanser',
+    categoryId: 'laboratory',
+    categoryName: 'Laboratory',
+    summary: 'Ready-to-use enzymatic cleaning reagent with proteolytic enzymes and surfactants for Mindray 3-part differential hematology analyzers (BC-10, BC-20, BC-30/BC-30s, BC-2800, BC-3000/BC-3000Plus, BC-3200, BC-3600) in sealed 50 mL or 100 mL HDPE bottles with 24-month room-temperature validity.',
+    specifications: [
+      { label: 'Enzymatic Protein & Residue Removal', value: 'Proteolytic enzymes and surfactants dissolve protein buildup, fibrin, and residual hemoglobin in counting baths and tubing' },
+      { label: 'Broad Mindray Analyzer Compatibility', value: 'Mindray BC-10, BC-20, BC-30/BC-30s, BC-2800, BC-3000/BC-3000Plus, BC-3200, and BC-3600 series' },
+      { label: 'Measurement Accuracy', value: 'Prevents aperture clogging and sample carryover to keep histograms clean and cell counts reliable' },
+      { label: 'Ready-to-Use Packaging', value: 'Pre-mixed liquid in sealed HDPE bottles (50 mL or 100 mL) for direct aspiration or bath soaking' },
+      { label: 'Shelf Life & Stability', value: '24 months unopened at room temperature (2°C–30°C); up to 60 days open-bottle stability' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+    image: ezCleanserReagentImg,
   },
   {
     id: 'purple-top',
@@ -1619,6 +1750,23 @@ export const products = [
     specifications: [],
     image: null,
   },
+  {
+    id: 'faithful-laboratory-incubator',
+    isReal: true,
+    name: 'Faithful Desktop Constant-Temperature Laboratory Incubator',
+    categoryId: 'laboratory',
+    categoryName: 'Laboratory',
+    summary: 'Benchtop constant-temperature Faithful laboratory incubator with microcomputer PID controller (dual red PV/SV LED readout, 0.1°C resolution, RT+5°C to 65°C), double-seal tempered-glass observation window with teal anti-scalding handle, corrosion-resistant stainless steel chamber with top circulation fan and wire grid shelves, over-temperature alarm/cutoff, and cold-rolled steel housing.',
+    specifications: [
+      { label: 'Temperature Control & Range', value: 'Microcomputer PID controller with dual PV/SV red LED display, 0.1°C resolution, auto-tuning across RT+5°C to 65°C' },
+      { label: 'Observation Window & Handle', value: 'Insulated double-seal tempered-glass door window paired with ergonomic teal anti-scalding handle' },
+      { label: 'Interior Chamber & Airflow', value: 'Corrosion-resistant rounded stainless steel interior with top circulation fan/vent and adjustable wire grid shelves' },
+      { label: 'Safety & Protection', value: 'Independent over-temperature alarm/cutoff system, sensor deviation correction, and front warning labels' },
+      { label: 'Housing & Footprint', value: 'Electrostatically sprayed cold-rolled steel exterior with compact benchtop profile and non-slip rubber feet' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+    image: faithfulLabIncubatorImg,
+  },
 
   // 9. Theatre Room
   {
@@ -1629,6 +1777,23 @@ export const products = [
     summary: 'Operating theatre anesthesia workstation with integrated ventilator.',
     specifications: [],
     image: null,
+  },
+  {
+    id: 'integrated-hospital-anesthesia',
+    isReal: true,
+    name: 'Integrated Hospital Anesthesia',
+    categoryId: 'theatre-room',
+    categoryName: 'Theatre Room',
+    summary: 'Operating theatre anesthesia workstation featuring dual interlocked Selectatec Isoflurane & Sevoflurane vaporizers, 10.4-inch color TFT waveform/ventilator monitor, transparent 300–1,500 mL ascending bellows with autoclavable CO₂ absorber, multi-tube glass flowmeter bank with hypoxic guard, and 3-drawer lockable mobile trolley.',
+    specifications: [
+      { label: 'Dual Interlocked Vaporizers', value: 'Two Selectatec stations with Isoflurane (purple) & Sevoflurane (yellow) temperature/flow-compensated vaporizers & automatic mechanical interlock' },
+      { label: 'Integrated Monitor & Control', value: '10.4-inch color TFT LCD showing real-time ECG, SpO₂, respiration & P-V loops with tactile soft-keys and central rotary selector' },
+      { label: 'Bellows & Breathing Circuit', value: 'Transparent 300–1,500 mL graduated ascending bellows (left), quick-release autoclavable CO₂ absorber, manual bag & tubing (adult/pediatric)' },
+      { label: 'Flowmeters & Supply Gauges', value: 'Multi-tube mechanical glass flowmeter bank with hypoxic guard protection plus dual front-mounted analog pipeline gauges' },
+      { label: 'Mobile Operating Trolley', value: 'Spacious top work shelf, 3 deep lockable airway/medication drawers, and 4 heavy-duty swivel casters with front foot brakes' },
+      { label: 'Supply & Verification', value: 'Procured and verified through FAB Medical Supplies Ltd.' },
+    ],
+    image: anesthesiaWorkstationCartImg,
   },
   {
     id: 'theatre-ceiling-lights',
